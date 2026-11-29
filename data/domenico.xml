@@ -354,59 +354,59 @@
 			<line><lb/></line>
 			<line><add place="margin left">s</add></line>
 			<line rend="indent(8)"><add place="margin left">1</add> <handShift new="#mainA"/>RENGRATIANDO</line>
-			<line rend="indent(4)">elgrande e triumfante idio de liintelecti che p{er}</line>
+			<line rend="indent(4)">elgrande e triumfante idio de liintelecti che p<seg><expan>er</expan></seg></line>
 			<line rend="indent(4)">gratia da lui sono imfusi, et alui solo dato li</line>
-			<line rend="indent(4)">sia honore et gloria de tutte le operatione <seg><sic>i{n}</sic></seg></line>
+			<line rend="indent(4)">sia honore et gloria de tutte le operatione <seg><sic>i<expan>n</expan></sic></seg></line>
 			<line rend="indent(4)">intelectuale e moralle. E uogliando el</line>
-			<line>Spectable e nobele caualiero mess{er} Domenigino piacentino tra</line>
-			<line>ctar{e} <metamark function="insertion" place="below" target="#add_del_moto_corporeo">‸</metamark><add place="margin left" xml:id="add_del_moto_corporeo">del moto<lb/>corporeo</add> cum grande reuerentia: impetra a quello che semp{re} p{er} sua sancta</line>
-			<line>humanitade se dignato de soccorer{e} el dicto op<seg><expan>er</expan></seg>ante e tractante de</line>
-			<line>questa materia abonfine: E pur uolendo molti opponer{e} a questo m</line>
-			<line>oto azele e pelegrino opera<del>n</del>do c{u}m grande subtilitade e fatica che sia</line>
-			<line>uenerea ede p<seg><expan>er</expan></seg>ditione de tempo/. Lop{er}ante argumenta in lo 2° del heticha <metamark target="#add_delhetica" function="insertion">}</metamark><add place="margin right" xml:id="add_delhetica"> in 2° delhetica</add></line>
-			<line>contra di questo, dicendo lui che tutte le cosse se corompono e guastase se</line>
-			<line>le sono conducte e menate in<unclear cert="low">divi</unclear>se cioè per le operatione extreme,</line>
-			<line>e la mezanitade conserva. E bene ch’el savio Aristotele tractasse del motto <metamark target="#add_aristotele" function="insertion">}</metamark> <add place="margin right" xml:id="add_aristotele">Aristotele</add></line>
-			<line>alquanto in lo X° del heticha, in altre parte non poté mai cum sua subtilitade</line>
-			<line>saper cavare el subtille del subtille de questo motto corporalle mosso da</line>
-			<line>luoco a luoco cum mexura, memoria, agilitade e mainera: Mexura de</line>
-			<line>terreno, porzando aiuto, spirando el corpo per fantaxmata dicendo lui e</line>
-			<line>opponendo per argumenti boni e veri essere questa arte e demostratione zentille</line>
-			<line>de tanto intelecto e fatica quanto ritrovare se possa. E nota ti <del>galante</del> che</line>
-			<line>vogliando operare questo motto per modo che tu nol condugi per li extremi, dico</line>
+			<line>Spectable e nobele caualiero mess<seg><expan>er</expan></seg>Domenigino piacentino tra</line>
+			<line>ctar<seg><expan>e</expan></seg> <metamark function="insertion" place="below" target="#add_del_moto_corporeo">‸</metamark><add place="margin left" xml:id="add_del_moto_corporeo">del moto<lb/>corporeo</add> cum grande reuerentia: impetra a quello che semp<seg><expan>e</expan>re</seg> p<seg><expan>er</expan></seg> sua sancta</line>
+			<line>humanitade se dignato de soccorer<seg><expan>e</expan></seg> eldicto op<seg><expan>er</expan></seg>ante e tractante de</line>
+			<line>questa materia abonfine: E pur uolendo molti opponer<seg><expan>e</expan></seg> a questo m</line>
+			<line>oto azele e pelegrino opera<del>n</del>do cu<seg><expan>e</expan>m</seg> grande subtilitade e fatica che sia</line>
+			<line>uenerea ede p<seg><expan>er</expan></seg>ditione de tempo/. Lop<seg><expan>er</expan></seg>ante argumenta in lo 2° del heticha <metamark target="#add_delhetica" function="insertion">}</metamark><add place="margin right" xml:id="add_delhetica"> in 2° delhetica</add></line>
+			<line>contra di q<seg><expan>es</expan></seg>to, dicendo lui ch<seg><expan>e</expan></seg> tutte le cosse se corompono e guastase se</line>
+			<line>le sono conducte e menate indi<seg><unclear><expan>vi</expan></unclear></seg>se cioè p<seg><expan>er</expan></seg> le op<seg><expan>er</expan></seg>atione extreme : E la</line>
+			<line>mezanitade conserua : E bene chel sauio Aristotel tractasse del motto <metamark target="#add_aristotele" function="insertion">}</metamark> <add place="margin right" xml:id="add_aristotele">Aristotele</add></line>
+			<line>alquanto i<seg><expan>n</expan></seg> lo X° delheticha : in altre p<seg><expan>ar</expan></seg>te no<seg><expan>n</expan></seg> pote mai cu<seg><expan>m</expan></seg> sua subtilitade</line>
+			<line>saper cauar<seg><expan>e</expan></seg> el subtille del subtille de q<seg><expan>ue</expan></seg>sto motto corporalle mosso da</line>
+			<line>luoco aluoco cu<seg><expan>m</expan></seg>, mexura, memoria, agilitade, e mainera: Mexura de</line>
+			<line>terreno - porzando aiuto - spira<seg><expan>n</expan></seg>do el corpo p<seg><expan>er</expan></seg> fantaxmata dicendo lui e</line>
+			<line>opponendo p<seg><expan>er</expan></seg> argumenti boni e ueri ess<seg><expan>ere</expan></seg> questa arte e demostratio<seg><expan>n</expan></seg>e zentille</line>
+			<line>de tanto intelecto e fatica quanto ritrouar<seg><expan>e</expan></seg> se possa. E nota ti <gap quantity="7" unit="letter"/>  ch<seg><expan>e</expan></seg></line>
+			<line>uogliando operar<seg><expan>e</expan></seg> q<seg><expan>ue</expan></seg>sto motto p<seg><expan>er</expan></seg> modo che tu nolcondugi p<seg><expan>er</expan></seg> li extremi, dico</line>
 		</surface>
 		<surface facs="#f007">
-			<line>questa arte zentille havere in sé buntade <add place="above">per</add> natura e molte <add place="overleaf">per azidenzia</add></line>
-			<line>in sua operatione.</line>
+			<line>questa arte zentille hauere inse buntade <add place="above">p<seg><expan>er</expan></seg></add> <add>n</add>atur<add>a</add> e molte <add place="overleaf">p<seg><expan>er</expan></seg> azidenzia</add></line>
+			<line>insua operatione.</line>
 			<line><lb/></line>
-			<line rend="indent"><add place="margin left" rend="small">2</add> Ota che niuna creatura creata che habia in sé de <add>n</add>atur<add>a</add> man-</line>
-			<line>camento, de questo motto zentille capace sia, digando lui che</line>
-			<line>zopi, gobi, guerci de tutti li ministerii aprensivi sono, saluo che de</line>
-			<line>questo <gap quantity="3" unit="letter"/> operandose seria frusta. Adomque li bisogna prosperità</line>
-			<line>de fortuna che è beleza, imperò dice el proverbio : chi Idio fece</line>
-			<line>bello non fece tutto povero. Adomque bisogna che la natura</line>
+			<line rend="indent"><add place="margin left" rend="small">2</add> Ota che niuna creatura creata che habia inse de natura man</line>
+			<line>camento, de questo motto zentille capace sia <gap quantity="3" unit="letter"/> : Digando lui che</line>
+			<line>zopi gobi guerci, de tutti li ministerij aprensiui sono : saluo che de</line>
+			<line>questo <gap quantity="3" unit="letter"/> operandose seria frusta : Adomque li bisogna prosperita</line>
+			<line>de fortuna che e beleza :- impero dice el prouerbio, chi idio fece</line>
+			<line>bello non fece tutto pouero : Adomque bisogna che la natura</line>
 			<line>habia adoptado e scolpido lo operante de questo mestiero da li</line>
-			<line>pedi fino a lo capo, digando però questa belleza non satisfare la</line>
-			<line>virtù de questa zentile arte.</line>
+			<line>pedi fino a lo capo, digando pero questa belleza non satisfare la</line>
+			<line>uirtu de questa zentile arte.</line>
 			<line><lb/></line>
-			<line rend="indent"><add place="margin left" rend="small">3</add> Ota per Dio e non esser ingnorante de lo intelecto da Dio datto,</line>
-			<line>che oltra sii adoptado per natura de beleza, vogliando ti imparare</line>
-			<line>e cavare el constructo de questo zentille mestiero, lui dice che el</line>
-			<line>fondamento de questo si è mexura, la quale mexura <del>è</del> tutte preste-</line>
-			<line>ze e tardeze segondo muxica. Oltra di questo è neccessario havere</line>
-			<line>una grande e perfonda memoria, la quale è texorera de tutti li</line>
-			<line>motti corporali naturali e accidentali <add place="overleaf">che</add> apertene a tutti li operanti</line>
-			<line>segondo la forma de la compositione de le danze. Et nota che oltra</line>
-			<line>a tutte queste cosse è bisogno havere una grandissima e zentile azi-</line>
-			<line>litade e mainera corporea. E nota che questa agilitade e mainera</line>
-			<line>per niuno modo vole esser adoperata per li estremi, ma tenire el mezo</line>
-			<line>del tuo movimento che non sia ni tropo ni poco, <add place="above">ma</add> cum tanta suavi-</line>
+			<line rend="indent"><add place="margin left" rend="small">3</add> Ota p<seg><expan>er</expan></seg>dio e non ess<seg><expan>er</expan></seg> ingnorante delo intelecto da dio datto</line>
+			<line>che oltra sij adoptado p<seg><expan>er</expan></seg> natura de beleza - uogliando ti imparare</line>
+			<line>e cauare el constructo de questo zentille mestiero - lui dice ch<seg><expan>e</expan></seg> el</line>
+			<line>fondamento de questo sie mexura laquale mexura <gap extent="1" unit="letter"/> tutte preste-</line>
+			<line>ze e tardeze segondo muxica. Oltra di questo è neccess<seg><expan>ar</expan></seg>io hauere</line>
+			<line>una grande e perfonda memoria laquale e texorera de tutti li</line>
+			<line>motti corporali Naturali e Accidentali <add place="overleaf">che</add> ap<seg><expan>er</expan></seg>tene atutti li operanti</line>
+			<line>segondo la forma de la compositione de le danze. E nota che oltra</line>
+			<line>a tutte queste cosse e bisogno havere una grandissima e zentile azi</line>
+			<line>litade e mainera corporea. E nota ch<seg><expan>e</expan></seg> questa agilitade e mainera</line>
+			<line>p<seg><expan>er</expan></seg> niuno modo uole ess<seg><expan>er</expan></seg> adoperata per li estremi; Ma tenir<seg><expan>e</expan></seg> el mezo</line>
+			<line>del tuo mouimento che non sia ni tropo ni poco, <add place="above">ma</add><metamark function="insertion" place="below">‸</metamark> cum tanta suaui</line>
 			<line>tade che pari una gondola che da dui rimi spinta sia per quelle</line>
 			<line>undicelle quando el mare fa quieta segondo sua natura,</line>
-			<line>alçando le dicte undicelle cum tardeza e asbasan-</line>
-			<line>dosse cum presteza, sempre operando el fondamento</line>
-			<line>de la causa, cioè mexura, la qualle è tardeza</line>
-			<line>ricoperada cum presteza.</line>
+			<line>Alçando le dicte undicelle cum tardeza e asbasa<seg><expan>n</expan></seg></line>
+			<line>dosse cum presteza Sempre operando el fondamento</line>
+			<line>de La causa, cioè mexura, La qualle è tardeza rico</line>
+			<line>perada cum presteza.</line>
 		</surface>
 		<surface facs="#f008">
 			<line rend="indent"><add place="margin left">4°</add> Ota etiandio e apri lo intelecto. L’è un’altra mexura la quale</line>
@@ -2003,14 +2003,14 @@
 				<p>oto azele e pelegrino opera<corr evidence="internal">do</corr><note xml:id="note_c49cc2d15a0545f9b7dd7df8e7f3d17c">Ms: "n" gratté entre "a" et "d", à comprendre par conséquent comme un participe passé (operato, mais ici avec une orthographe particulière) plus plausible syntaxiquement qu'un gérondif (operando).</note> cum grande subtilitade e fatica che sia</p>
 				<p>venerea e de perditione de tempo, l’operante argumenta <ref target="note_f006_0001">in lo 2° de l’Heticha</ref>  <note xml:id="note_f006_0001">Ms. add. manchette d'autorité en marge de droite de la même main. Probablement pour l'"Ethique à Nicomaque" de Aristote<bibl/></note></p>
 				<p>contra di questo, dicendo lui che tutte le cosse se corompono e guasta[n]se se</p>
-				<p>le sono conducte e menate <unclear cert="medium">indivise</unclear><note target="#note_f1_05" xml:id="note_f1_05">Ms. "indivise"? avec tilde ondulé de forme inhabituelle sur le 2e "i" pour signaler une abréviation ou une omission. Première hypothèse (retenue ici): abréviation inhabituelle pour "indivisamente". Autre hypothèse : abbréviation hâtive pour "in diverse vie" cf <ref target="#Procopio2014">Procopio (2014)</ref>, "in diverse", p.77 ; <bibl/>Neville (2004): "ind(i)verse" (p.112 note 60)</note>, cioè per le operatione extreme,</p>
+				<p>le sono conducte e menate <unclear cert="medium">indivise</unclear><note target="#note_f1_05" xml:id="note_f1_05">Ms. "indivise"? avec tilde ondulé de forme inhabituelle sur le 2e "i" pour signaler une abréviation ou une omission. Première hypothèse (retenue ici): abréviation inhabituelle pour "indivisamente". Autre hypothèse : abbréviation hâtive pour "in diverse vie" cf <ref target="#Procopio2014">Procopio (2014)</ref>, "in diverse", p.77 ; <bibl/>Neville (2004): "ind(i)verse" (p.112 note 60); Wilson (2006): indiverse (vie), p.5</note>, cioè per le operatione extreme,</p>
 				<p>e la mezanitade conserva. E bene ch’el savio <name role="autority">Aristotele</name><note xml:id="note_f1_z">Ms. Manchette d'autorité en marge de droite: Aristote</note> tractasse del motto</p>
 				<p>alquanto in lo X° de l’Heticha, in altre parte non poté mai cum sua subtilitade</p>
 				<p>saper cavare el subtille del subtille de questo motto corporalle mosso da</p>
-				<p>luoco a luoco cum mexura, memoria, agilitade e mainera : mexura de</p>
-				<p>terreno porzando aiuto, spirando el corpo per fantaxmate<note xml:id="note_f01_07">La ponctuation du passage (à partir de "mosso corporale") est problématique. Nous la transcrivons le plus proche possible du ms. Procopio, 2014, p.77 : (...)motto corporale mosso da luoco a luico cum mexura, memoria, agilittade et mainera. Mexura de terreno, porzando aiuto, spirando el corpo (...). Voir aussi la note dans Traduction.</note>, dicendo lui e</p>
+				<p>luoco a luoco cum mexura, memoria, agilitade e mainera ; mexura de</p>
+				<p>terreno, porzando aiuto, spirando el corpo per fantaxmate dicendo lui e</p>
 				<p>opponendo per argumenti boni e veri essere questa arte e demostratione zentille</p>
-				<p>de tanto intelecto e fatica quanto ritrovare se possa. E nota ti<note xml:id="note_f01r_11">Ms: suivi de "galante" effacé mais lisible, présent et effacé aussi aux fol. 2v, 5v, 7r. Le mot n'est conservé par négligence qu'au f.2v l.10. L'interprétation de cet effacement mériterait une étude. Concernant le destinataire visé par "galante", nous ne sommes a priori pas du même avis que Procopio qui considère que cela devait être forcément être une dame, p.28</note> che</p>
+				<p>de tanto intelecto e fatica quanto ritrovare se possa<note xml:id="note_f01_07-copy">La ponctuation du passage (à partir de "mosso corporale") est difficile à interpréter. Nous préférons l'actuel ";" après "maniera" au "." (Procopio 2014, p. 77), considérant le ":" humaniste comme une pause en fin de "comma" (division d'une phrase marquant une légère disjonction de sens, mais sans la compléter cf Parkes, Glossaire p.304) considérant qu'il est suivi d'une dernière partie de phrase dans laquelle l'auteur complète (en montrant et en argumentant) la précédente. Quants aux points "en suspension" après "terreno" et "aiuto" (="distinctiones": points dont la hauteur indique l'importance de la pause, le plus élevè signifiant l'actuel "." final cf Parkes p.303), n'en saisissant pas suffisemment le sens, nous les transcrivons par des virgules. Voir aussi la note dans Traduction.</note>. E nota ti<note xml:id="note_f01r_11">Ms: suivi de "galante" effacé mais lisible, présent et effacé aussi aux fol. 2v, 5v, 7r. Le mot n'est conservé par négligence qu'au f.2v l.10. L'interprétation de cet effacement mériterait une étude. Concernant le destinataire visé par "galante", nous ne sommes a priori pas du même avis que Procopio qui considère que cela devait être forcément une dame, p.28</note> che</p>
 				<p>vogliando operare questo motto per modo che tu nol condugi per li extremi, dico</p>
 			</div>
 			<div>
@@ -2019,11 +2019,11 @@
 				<p>in sua operatione.</p>
 				<p><lb/></p>
 				<p rend="indent(2)">2.<note xml:id="note_f01v_a">Ms. Numéro de paragraphe original en marge de gauche</note> <supplied cert="high" reason="editorial">N</supplied>ota<note xml:id="note_26a145b309864ce886cd7a684cbd51b8">Ms. Initiale d'attente (assurément un "N") omise comme dans le reste du ms, mais place laissée; Ms. Au-dessus du "O" première moitié d'un autre "O", le copiste ayant probablement oublié le saut de ligne.</note> che niuna creatura creata che habia in sé de natura man-</p>
-				<p>camento, de questo motto zentille capace sia. Digando lui che</p>
-				<p>zopi, gobi, guerci de tutti li ministerii aprensivi sono, salvo che de</p>
-				<p>questo <supplied>che</supplied><note xml:id="note_d80b305461dc463cbb8c998c2a6877d3-copy">Ms. che effacé à tort (mais lisible) ; rétabli ici; id. Procopio.</note> operandose seria frusta. Adomque li bisogna prosperità</p>
-				<p>de fortuna che è beleza, imperò dice el proverbio : chi Idio fece</p>
-				<p>bello non fece tutto povero. Adomque bisogna che la natura</p>
+				<p>camento, de questo motto zentille capace sia; digando lui che</p>
+				<p>zopi, gobi, guerci, de tutti li ministerii aprensivi sono, salvo che de</p>
+				<p>questo <supplied>che</supplied><note xml:id="note_d80b305461dc463cbb8c998c2a6877d3-copy">Ms. che effacé à tort (mais lisible) ; rétabli ici; id. Procopio.</note> operandose seria frusta; adomque li bisogna prosperità</p>
+				<p>de fortuna che è beleza, imperò dice el proverbio, chi Idio fece</p>
+				<p>bello non fece tutto povero; adomque bisogna che la natura</p>
 				<p>habia adoptado e scolpido lo operante de questo mestiero da li</p>
 				<p>pedi fino a lo capo, digando però questa belleza non satisfare la</p>
 				<p>virtù de questa zentile arte.</p>
