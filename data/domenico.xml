@@ -343,7 +343,7 @@
 	</facsimile>
 	<sourceDoc xml:id="transcription_diplomatique">
 		<surface facs="#f006">
-			<line rend="indent(3)"><add><hi>De arte saltandj &amp; choreas ducendj</hi>.</add></line>
+			<line rend="indent(3)"><add><hi/></add></line>
 			<line><lb/></line>
 			<line rend="indent(3)"><add><hi>De la arte di ballare et danzare</hi></add>.</line>
 			<line><lb/></line>
@@ -354,7 +354,7 @@
 			<line><lb/></line>
 			<line><add place="margin left">s</add></line>
 			<line rend="indent(8)"><add place="margin left">1</add> <handShift new="#mainA"/>RENGRATIANDO</line>
-			<line rend="indent(4)">elgrande e triumfante idio de liintelecti che p<seg><expan>er</expan></seg></line>
+			<line rend="indent(4)">elgrande e triumfante idio de li intelecti che p<seg><expan>er</expan></seg></line>
 			<line rend="indent(4)">gratia da lui sono imfusi, et alui solo dato li</line>
 			<line rend="indent(4)">sia honore et gloria de tutte le operatione <seg><sic>i<expan>n</expan></sic></seg></line>
 			<line rend="indent(4)">intelectuale e moralle. E uogliando el</line>
@@ -434,7 +434,7 @@
 			<line rend="indent"><add place="margin left">7° o</add>R nocta che uoiando prouar<seg><expan>e</expan></seg> ch<seg><expan>e</expan></seg> questo misterio e virtude p<seg><expan>er</expan></seg></line>
 			<line>acidentia : El sauio Aristotele dice in lo X° ch<seg><expan>e</expan></seg> in tutte le cosse, e</line>
 			<line>alcuna buntade naturalmente, e inteldilecto, e alcuno bene, y</line>
-			<line>adomq<seg><expan>ue</expan></seg> fuçando li extremi e malitia donque, e questa uirtù ; façando</line>
+			<line>adomq<seg><expan>ue</expan></seg> fuçando li extremi e malitia donque, e questa uirtu ; façando</line>
 			<line>ricordo che Aristotle in lo 2° lauda lautrope<add place="above">l</add>ia laquale del mezo</line>
 			<line>tene la uirtu fuçando li estremi de lo forstiero campestre, e</line>
 			<line>di quello che e giugolatore e ministro, operando questo dilecto</line>
@@ -495,23 +495,23 @@
 			<line><lb/></line>
 			<line rend="indent"><add place="margin left">11°</add> Ota e priegoti uogli aprir<seg><expan>e</expan></seg> la uirtu de lo intelecto ad intender<seg><expan>e</expan></seg></line>
 			<line>che cossa e mexura de motto, etiandio como sono compositi li motti</line>
-			<line>sopra le mexur<seg><expan>e</expan></seg>. Mexura çeneralle, segondo canto ouer sono, o</line>
+			<line>sopra le mexur<seg><expan>e</expan></seg>: Mexura çeneralle, segondo canto ouer sono, o</line>
 			<line>mouimento, consiste in mexurar<seg><expan>e</expan></seg> el pieno cum lo vuodo, mexurar<seg><expan>e</expan></seg></line>
 			<line>el tacere cum lo odir<seg><expan>e</expan></seg> del sono, mexurare el mouimento del corpo</line>
 			<line>cum la prompta del pede, altramente non se poteria ritrovar<seg><expan>e</expan></seg></line>
 			<line>principio ni mezo ne fine a questo motto de danzare. E sopra</line>
 			<line>a questa mexura zeneralle se ne caua quatro particulare. La</line>
 			<line>prima, la quale e piu larga dele altre se chiama p<seg><expan>er</expan></seg> nome Basse-</line>
-			<line>danza, de mazor <add place="inspace">im</add>perfecto. La 2a mexura se chiama quaderna</line>
-			<line>ria, de menor<seg><expan>e</expan></seg> imperfecto laquale p<seg><expan>er</expan></seg> distantia de tempo, e piu</line>
+			<line>danza, de mazor <add place="inspace">im</add>perfecto : La 2a mexura se chiama quaderna</line>
+			<line>ria, de menor<seg><expan>e</expan></seg> imperfecto : laquale p<seg><expan>er</expan></seg> distantia de tempo, e piu</line>
 		</surface>
 		<surface facs="#f011">
-			<line>strecta de la bassadanza uno sesto. La 3a mexura se chiama per</line>
+			<line>strecta de la bassadanza uno sesto : La 3a mexura se chiama per</line>
 			<line>nome saltarello, de mazorp<seg><expan>er</expan></seg>fecto, uoi dire passo brebant e questa me</line>
 			<line>xura p<seg><expan>er</expan></seg> distantia de tempo e piu strecta de la quadernaria uno altro se-</line>
-			<line>sto che uene ad ess<seg><expan>er</expan></seg> uno terzo piu strecta de la bassadanza. La 4a et</line>
-			<line>ultima mexura se chiama per lo uulgo piua de menor<seg><expan>e</expan></seg> p<seg><expan>er</expan></seg>fecto. Questa</line>
-			<line>calla del saltarello per distantia de temp uno sesto. Siche adonque</line>
+			<line>sto che uene ad ess<seg><expan>er</expan></seg> uno terzo piu strecta de la bassadanza : La 4a et</line>
+			<line>ultima mexura se chiama per lo uulgo piua de menor<seg><expan>e</expan></seg> p<seg><expan>er</expan></seg>fecto : Questa</line>
+			<line>calla del saltarello per distantia de temp uno sesto./ Siche adonque</line>
 			<line>questa mexura ultima dicta piua vene ad ess<seg><expan>er</expan></seg> piu strecta de la basse-</line>
 			<line>danza tri sesti, che contene la mitade : In queste quatro mexure con</line>
 			<line>siste el motto del danzador<seg><expan>e</expan></seg> e del sonatore piu largo e piu presto. E</line>
@@ -531,41 +531,41 @@
 			<line>la separatione de le mexur<seg><expan>e</expan></seg>, uoria alquanto tractare di modi de le </line>
 			<line>mexur<seg><expan>e</expan></seg>: E se tu <gap/> me dimandi ch<seg><expan>e</expan></seg> differentia de muodo</line>
 			<line>e tra la bassadanza e la quadernaria in la operatione del danzar<seg><expan>e</expan></seg></line>
-			<line>Dirotelo. Nota ch<seg><expan>e</expan></seg> la bassadanza laquale E de mazor <add place="inspace">im</add>perfecto</line>
-			<line>se comenza el suo tempo in lo Uuodo e compisse in lo pieno. La</line>
+			<line>Dirotelo : Nota ch<seg><expan>e</expan></seg> la bassadanza laquale E de mazor <add place="inspace">im</add>perfecto</line>
+			<line>se comenza el suo tempo in lo Uodo e compisse in lo pieno. La</line>
 			<line>quadernaria laquale e de minor<seg><expan>e</expan></seg> imp<seg><expan>er</expan></seg>fecto, e lo contrario che</line>
 			<line>tu principij el suo tempo in lo pieno e compisilo in lo vuodo e</line>
-			<line>prouetello. Nota ti sonator<seg><expan>e</expan></seg>, quando comenci a sonare una</line>
+			<line>prouetello : Nota ti sonator<seg><expan>e</expan></seg>, quando comenci a sonare una</line>
 			<line>mesura de bassedanza sempre comenza el sovrano piutosto che</line>
 		</surface>
 		<surface facs="#f012">
 			<line>che la bota del tenore quello sourano che tu comenci si eluodo e la bo</line>
-			<line>ta del tenor<seg><expan>e</expan></seg> sie lo pino. E in la quadernaria laquale e de menor</line>
+			<line>ta del tenor<seg><expan>e</expan></seg> sie lo pino // E in la quadernaria laquale e de menor</line>
 			<line>imperfecto farae el contrario che tu sonador<seg><expan>e</expan></seg> sempr<seg><expan>e</expan></seg> recomenzarai</line>
-			<line>la bota del tenor<seg><expan>e</expan></seg>, e quella del sourano tutto insieme. Aduisan-</line>
+			<line>la bota del tenor<seg><expan>e</expan></seg>, e quella del sourano tutto insieme./ Aduisan-</line>
 			<line>dote che la quadernaria sonandola, le sue bote del tenore vano</line>
 			<line>piu equale p<seg><expan>er</expan></seg> distantia che quella de la bassadanza, altramente</line>
-			<line>la cauaristi fuora del suo ordine. Ma la bassadanza p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> e</line>
+			<line>la cauaristi fuora del suo ordine // Ma la bassadanza p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> e</line>
 			<line>piu larga como e dicto disopra li poi metter<seg><expan>e</expan></seg> le botte del tenore</line>
 			<line>como te par<seg><expan>e</expan></seg> e piace, pur ch<seg><expan>e</expan></seg> tengi mexura. E tu dançador<seg><expan>e</expan></seg> nota</line>
 			<line>che quando voi comenzar<seg><expan>e</expan></seg> una bassadanza semp<seg><expan>re</expan></seg> fai uno mouimen-</line>
 			<line>to in suso in lo tuo ess<seg><expan>er</expan></seg> inanti che lo passo façi la prompta del pede.</line>
 			<line>Quello mouimento sie el vuodo e lo passo cum la prompta de lo</line>
-			<line>pede sie lo pieno. E in la quadernaria, e lo contrario, che tu</line>
+			<line>pede sie lo pieno // E in la quadernaria, e lo contrario, che tu</line>
 			<line>recomenci cum lo passo promptando lo tuo pede. E questo è lo pieno</line>
-			<line>laltro passo che siegue e lo vuodo. Questa e la differentia del</line>
-			<line>modo del sonar<seg><expan>e</expan></seg> e del danzar<seg><expan>e</expan></seg> de la bassadanza e de la quaderna<seg><expan>r</expan></seg>ia.</line>
-			<line>Manca a dir<seg><expan>e</expan></seg> el muodo del saltarello e de la piua. Nota che</line>
-			<line>lo saltarello ha lo suo nascimento dala bassadanza, p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> se ricome<seg><expan>en</expan></seg>za</line>
+			<line>laltro passo che siegue e lo vuodo./ Questa e la differentia del</line>
+			<line>modo del sonar<seg><expan>e</expan></seg> e del danzar<seg><expan>e</expan></seg> de la bassadanza e de la quaderna<add>r</add>ia.</line>
+			<line>Manca a dir<seg><expan>e</expan></seg> el muodo del saltarello e de la piua/. Nota che</line>
+			<line>lo saltarello ha lo suo nascimento dala bassadanza, p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> se ricome<seg><expan>n</expan></seg>za</line>
 			<line>el suo tempo in lo vuodo como la bassadanza, e de mazore</line>
 			<line>perfecto : ma li e differentia de distantia, como e dicto disopra e</line>
 			<line>piu strecto uno terzo da la bassadanza, e da la quadernaria uno se-</line>
-			<line>sto. E nota che la piua, ch'è de menore <del rend="strikethrough"><unclear>im</unclear></del>perfecto, e el suo nasci-</line>
+			<line>sto/. E nota che la piua, ch'è de menore <del rend="strikethrough"><unclear>im</unclear></del>perfecto, e el suo nasci-</line>
 			<line>mento de la quadernaria, p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> se comenza el suo motto del tempo</line>
 			<line>in lo pieno como la quadernaria: Ma li e differentia de distan</line>
-			<line>tia, che questa mexura dicta piua cala uno terzo da la quaderna<seg><expan>e</expan>r</seg>ia</line>
+			<line>tia, che questa mexura dicta piua cala uno terzo da la quaderna<add>r</add>ia</line>
 			<line>e de la bassadanza cala tri sesti como ho dicto disopra, e viene</line>
-			<line>a calare la mitade, como vidi qui suso questa carta. Laquale</line>
+			<line>a calare la mitade, como vidi qui suso questa carta, laquale</line>
 			<line>carta dimostra le distantie de le mexur<seg><expan>e</expan></seg>, como se dice sonar<seg><expan>e</expan></seg> e da<seg><expan>e</expan>n</seg>zar<seg><expan>e</expan></seg></line>
 			<line>piu presto e piu largo, e per questo modo se fa differente el motto cor</line>
 			<line>poreo</line>
@@ -615,51 +615,51 @@
 			<line rend="indent(6)">Bassa - dança</line>
 		</surface>
 		<surface facs="#f014">
-			<line rend="indent"><add place="margin left">12°</add><handShift new="#mainA"/> Ota e intendi a fine che de ingnorantia non me increpi. Ad</line>
+			<line rend="indent"><add place="margin left">12°</add><handShift new="#mainA"/> Ota e intendi a fine che de ingnorantia non me increpi Ad</line>
 			<line>uisandote che questa a lo intender<seg><expan>r</expan></seg> e subtilissima, uogliando lui che</line>
 			<line>tu sapi e reuolui tutte le mexur<seg><expan>e</expan></seg> a tuo modo cum ragio<seg><expan>n</expan></seg>e p<seg><expan>er</expan></seg> natu<add place="top">r</add>a, on</line>
-			<line>p<seg><expan>e</expan></seg> accidentia. Nota p<seg><expan>er</expan></seg> natura dar<seg><expan>e</expan></seg> el suo ordine a ciascaduna</line>
+			<line>p<seg><expan>e</expan></seg> accidentia./ Nota p<seg><expan>er</expan></seg> natura dar<seg><expan>e</expan></seg> el suo ordine a ciascaduna</line>
 			<line>mexura de la sua distantia, cioè de largeza e de presteza di tempo</line>
 			<line>p<seg><expan>e</expan></seg> accidentia saper seperar<seg><expan>e</expan></seg> tutte le mexur<seg><expan>e</expan></seg>, cioe de dui tempi de pi-</line>
 			<line>ua farne uno de bassadanza, e de uno tempo de bassadanza tempi</line>
 			<line>dui de piua, e de dui tempi de saltarello uno de bassada<seg><expan>n</expan></seg>za,</line>
-			<line>e de uno tempo de bassadanza dui tempi de saltarello; e de uno</line>
-			<line>tempo de saltarello uno tempo de bassedanza; e de uno tempo de</line>
-			<line>bassedanza uno tempo de saltarello. Nota etiandio mettere la</line>
+			<line>e de uno tempo de bassadanza dui tempi de saltarello./ e de uno</line>
+			<line>tempo de saltarello uno tempo de bassedanza/. e de uno tempo de</line>
+			<line>bassedanza uno tempo de saltarello : Nota etiandio mettere la</line>
 			<line>quadernaria in la Bassedanza, e la bassadanza in la quadernaria</line>
-			<line>el saltarello in la quadernaria e la quadernaria in lo saltarello,</line>
+			<line>el saltarello in la quadernaria e la quadernaria in lo saltarello</line>
 			<line>Mettere la piua cum la quadernaria e la quadernaria cu<seg><expan>m</expan></seg></line>
 			<line>la piua : Altramente tutti quilli che se intrometteno de q<seg><expan>ue</expan></seg>sto</line>
 			<line>misterio auoler ess<seg><expan>er</expan></seg> boni, e optimi, e frustra, se lo intelecto suo no<seg><expan>n</expan></seg></line>
 			<line>e capace de tutte queste operatione: p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> ali operanti è necess<seg><expan>ar</expan></seg>io</line>
-			<line>haver<seg><expan>e</expan></seg> la mexura de tutte le mexure; e questo e el primo</line>
+			<line>haver<seg><expan>e</expan></seg> la mexura de tutte le mexure/. e questo e el primo</line>
 			<line>fondamento de questo misterio, como e dicto disopra in lo <add place="right">c<seg><expan>a</expan></seg>p<seg><expan>ito</expan></seg>lo</add></line>
 			<line>terzo, uogliando imprima tractar<seg><expan>e</expan></seg> de la mexura de bassadanza,</line>
 			<line>laquale e de mazor i<seg><expan>m</expan></seg>p<seg><expan>er</expan></seg>fecto quante mexure seli po operar<seg><expan>e</expan></seg> in lo</line>
-			<line>motto corporeo, lequale mexur<seg><expan>e</expan></seg> han<seg><expan>n</expan></seg>o suo ordine p<seg><expan>er</expan></seg> distantia</line>
-			<line>e quelle non hanno suo ordine. Ma p<seg><expan>er</expan></seg> <del rend="strikethrough">distantia</del> accidentia de</line>
+			<line>motto corporeo./ lequale mexur<seg><expan>e</expan></seg> han<seg><expan>n</expan></seg>o suo ordine p<seg><expan>er</expan></seg> distantia</line>
+			<line>e quelle non hanno suo ordine/. Ma p<seg><expan>er</expan></seg> <del rend="strikethrough">distantia</del> accidentia de</line>
 			<line>intelecto se pono operar<seg><expan>e</expan></seg> como e dicto qui disopra.</line>
 			<line><lb/></line>
-			<line rend="indent"><add place="margin left">13</add> O<del>o</del>ta che la bassadanza, la quale è de mazor <add place="inspace">i<seg><expan>m</expan></seg></add>perfecto dico</line>
+			<line rend="indent"><add place="margin left">13</add> O<del>o</del>ta che la bassadanza, laquale è de mazor <add place="inspace">i<seg><expan>m</expan></seg></add>perfecto dico</line>
 			<line>se po danzare p<seg><expan>er</expan></seg> modi cinq<seg><expan>ue</expan></seg>, de li cinq<seg><expan>ue</expan></seg> dui hanno suo ordine</line>
-			<line>p<seg><expan>er</expan></seg> motto de compartitione de tempo, li altri tri p<seg><expan>er</expan></seg> acidentia</line>
-			<line>lo intelecto li po spartirli e danzarli. Ma piu difficille sono</line>
+			<line>p<seg><expan>er</expan></seg> motto de compartitione de tempo ./. li altri tri p<seg><expan>er</expan></seg> acidentia</line>
+			<line>lo intelecto li po spartirli e danzarli : Ma piu difficille sono</line>
 			<line>quisti altri tri motti che li dicti dui impero che li bisogna</line>
 		</surface>
 		<surface facs="#f015">
 			<line>metter<seg><expan>e</expan></seg> una grande p<seg><expan>re</expan></seg>steza e tardeza a quilli motti li quali no hanno</line>
-			<line>suo ordine p<seg><expan>er</expan></seg>che lo intelecto li caua fuora del suo ess<seg><expan>er</expan></seg>. E nota</line>
-			<line>che quilli dui che hanno suo ordine p<seg><expan>er</expan></seg> motto de danzar<seg><expan>e</expan></seg>, lo p<seg><expan>ri</expan></seg>mo ordi<seg><expan>n</expan></seg>e</line>
+			<line>suo ordine p<seg><expan>er</expan></seg>che lo intelecto li caua fuora del suo ess<seg><expan>er</expan></seg>// E nota</line>
+			<line>che quilli dui che hanno suo ordine p<seg><expan>er</expan></seg> motto de danzar<seg><expan>e</expan></seg>/. lo p<seg><expan>ri</expan></seg>mo ordi<seg><expan>n</expan></seg>e</line>
 			<line>de motto sie lo suo ess<seg><expan>er</expan></seg>, cioe che la bassadanza e de mazor imperfecto</line>
-			<line>questo non se po negar<seg><expan>e</expan></seg>; lo segondo ordine p<seg><expan>er</expan></seg> motto si e la mexura</line>
+			<line>questo non se po negar<seg><expan>e</expan></seg>./ lo segondo ordine p<seg><expan>er</expan></seg> motto si e la mexura</line>
 			<line>de menor p<seg><expan>er</expan></seg>fecto laquale è la piua. E nota como dico disopra in lo</line>
 			<line>cap<seg><expan>ito</expan></seg>lo <seg><sic>XII°</sic></seg>, che la mexura de la piua cala sesti tri da la bassadanza</line>
 			<line>p<seg><expan>er</expan></seg> mitade. <del rend="strikethrough">merttando ti</del> Se tu spartirai la mexura de la bassadanza</line>
-			<line>per mitade mettando ti dui tempi de piua in uno de bassadanza,</line>
-			<line>tu ritroverai el tuo ordine p<seg><expan>er</expan></seg> motto, e si tel prouo : che uno tempo de</line>
+			<line>per mitade mettando ti dui tempi de piua in uno de bassadanza</line>
+			<line>/. tu ritroverai el tuo ordine p<seg><expan>er</expan></seg> motto, e si tel prouo : che uno tempo de</line>
 			<line>piua si e uno dopio, metti adonq<seg><expan>ue</expan></seg> dui de quilli dopij in uno de</line>
 			<line>bassadanza ritrouarai el uero del tuo motto, dicendo lui hauerne</line>
-			<line>facto exp<seg><expan>er</expan></seg>ientia grande, laquale produce ellectione. E nota che</line>
+			<line>facto exp<seg><expan>er</expan></seg>ientia grande, laquale produce ellectione./ e nota che</line>
 			<line>voglio diffinir<seg><expan>e</expan></seg> li altri motti tri, liquali sono difficili p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> non hanno</line>
 			<line>suo ordin<seg><expan>e</expan></seg>: el primo chiamato motto quadernario posse danzare</line>
 			<line>su la bassadanza, el quale motto quadernario ge consiste in suo</line>
@@ -671,23 +671,23 @@
 			<line>uadernario, p<seg><expan>er</expan></seg>ché dico serae alquanto largo, et ate parera presto</line>
 			<line>p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> uno tempo de bassadanza ha solo uno dopio naturalmente, e</line>
 			<line>questo ha uno dopio e uno frapamento, imperò te pare piu</line>
-			<line>ueloce : ma uogli te mostri sera largo : va e fa uno dopio de</line>
+			<line>ueloce : ma uogli te mostri sera largo : Va e fa uno dopio de</line>
 			<line>bassadanza, e fali uno e dui frapamenti, uederai chel motto q</line>
 			<line>uadernario sera alquanto largo, advisandote ch<seg><expan>e</expan></seg> lo frapam<seg><expan>en</expan></seg>to</line>
 			<line>de la quadernaria, ponendolo in su la mexura de la basseda<seg><expan>n</expan></seg>za,</line>
 			<line>se fa in su el pieno : e quello de la bassedanza, cioe lo frapa-</line>
 			<line>mento, se fa nel vuodo, e questa differentia e da luno</line>
-			<line>al altro; et hai el primo motto difficile : El segondo</line>
+			<line>al altro/. et hai el primo motto difficile : El segondo</line>
 		</surface>
 		<surface facs="#f016">
 			<line>motto difficile, e che tu poi danzar<seg><expan>e</expan></seg> in dui modi el motto del sal</line>
-			<line>tarello su la bassadanza, el p<seg><expan>ri</expan></seg>mo sie che tu poi metter<seg><expan>e</expan></seg> uno tempo</line>
+			<line>tarello su la bassadanza./ el p<seg><expan>ri</expan></seg>mo sie che tu poi metter<seg><expan>e</expan></seg> uno tempo</line>
 			<line>de saltarello inuno de bassedanza, ma lo saltarello sera largo, p<seg><expan>er</expan></seg>che</line>
 			<line>dico disopra in lo cap<seg><expan>itol</expan></seg>lo XI° ess<seg><expan>er</expan></seg> piu strecto el saltarello uno terzo</line>
 			<line>de la bassadanza, imperò ponendo uno tempo del saltarello <del rend="strikethrough">fer</del> in</line>
 			<line>uno de bassadanza sera largo, et è difficile a farlo ma e de mazore</line>
-			<line>intelecto. Lo segondo modo ch<seg><expan>e</expan></seg> poi danzare lo saltarello su la bassad-</line>
-			<line>anza: tu poi metter<seg><expan>e</expan></seg> dui tempi del saltarello in uno de bassadanza. M</line>
+			<line>intelecto./ Lo segondo modo ch<seg><expan>e</expan></seg> poi danzare lo saltarello su la bassad-</line>
+			<line>anza: tu poi metter<seg><expan>e</expan></seg> dui tempi del saltarello in uno de bassadanza/. M</line>
 			<line>a sia<del rend="pointed">m</del>o p<seg><expan>e</expan></seg>stissimi ponendoli dui tempi, p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> dico qui desopra la piua</line>
 			<line>ess<seg><expan>er</expan></seg> la mitade de bassadanza e lo saltarello e piu largo de la piua</line>
 			<line>uno sesto, adomq<seg><expan>ue</expan></seg> ponendoli dui tempi de saltarello in uno de</line>
@@ -696,52 +696,52 @@
 			<line>Adomq<seg><expan>ue</expan></seg> resta tractar<seg><expan>e</expan></seg> p<seg><expan>er</expan></seg> quanti motti se po danzar<seg><expan>e</expan></seg> su la quadernaria.</line>
 			<line><lb/></line>
 			<line rend="indent"><add place="margin left">14°</add> Ota che la quadernaria dico se pò danzar<seg><expan>e</expan></seg> per modi quatro</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>lo primo modo ha suo ordine danzando ti uno dopio, e uno</line>
+			<line>//lo primo modo ha suo ordine danzando ti uno dopio, e uno</line>
 			<line>frapamento drieto a lo dopio in uno tempo de quadernaria</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>el segondo modo tu poi danzar<seg><expan>e</expan></seg> bassadanza su la quadernaria, cioe</line>
+			<line>//el segondo modo tu poi danzar<seg><expan>e</expan></seg> bassadanza su la quadernaria, cioe</line>
 			<line>metter<seg><expan>e</expan></seg> uno tempo p<seg><expan>er</expan></seg> motto de bassadanza in uno de quaderna<seg><expan>r</expan></seg>ia.</line>
-			<line>Ma la bassadanza non hara suo ordine, p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> in lo cap<seg><expan>itol</expan></seg>lo XI° dico</line>
+			<line>Ma la bassadanza non hara suo ordine./ p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> in lo cap<seg><expan>itol</expan></seg>lo XI° dico</line>
 			<line>la bassadanza ess<seg><expan>er</expan></seg> piu larga de la quadernaria uno sesto ado<seg><expan>m</expan></seg>q<seg><expan>ue</expan></seg></line>
 			<line>dansando tu bassadanza su la quadernaria seria la bassadanza</line>
-			<line>alquanto p<seg><expan>re</expan></seg>sta, e pero non ha suo ordine de motto; ma p<seg><expan>er</expan></seg>che</line>
+			<line>alquanto p<seg><expan>re</expan></seg>sta, e pero non ha suo ordine de motto /. ma p<seg><expan>er</expan></seg>che</line>
 			<line>se muda prolatione, e bello a qui el sa fare : ma no<seg><expan>n</expan></seg> e biaua</line>
-			<line>da bagoni: <space/>El modo terzo posse danzar<seg><expan>e</expan></seg> saltarello, cioe y</line>
+			<line>da bagoni : El modo terzo posse danzar<seg><expan>e</expan></seg> saltarello, cioe y</line>
 			<line>mettere uno tempo per motto de saltarello in uno tempo de </line>
-			<line>quadernaria, ma sera lo saltarello alquanto largo p<seg><expan>er</expan></seg>che lo</line>
+			<line>quadernaria/. ma sera lo saltarello alquanto largo p<seg><expan>er</expan></seg>che lo</line>
 			<line>saltarello in lo cap<seg><expan>itol</expan></seg>lo XI° dico ess<seg><expan>er</expan></seg> piu strecto de la quaderna<add place="inline">r</add>ia</line>
 			<line>uno sesto, siche non haria suo ordine, ricordandote chel moto</line>
 			<line>del saltarello, e uno dopio cum uno salteto, e quello de la</line>
 		</surface>
 		<surface facs="#f017">
 			<line>quadernaria, e uno dopio cum uno frapamento che piu lungo, co-</line>
-			<line>mo e dicto disopra in lo cap<seg><expan>itol</expan></seg>lo XIII°. <space/>El modo quarto se pò dan-</line>
+			<line>mo e dicto disopra in lo cap<seg><expan>itol</expan></seg>lo XIII° // El modo quarto se pò dan-</line>
 			<line>zar su la quadernaria el motto de la piua, cioe che tu poni dui y</line>
 			<line>motti de tempo de piua in uno de quadernario, ma seranno</line>
 			<line>alquanto p<seg><expan>re</expan></seg>sti p<seg><expan>er</expan></seg>ch<seg><expan>m</expan></seg> la piua p<seg><expan>er</expan></seg> motto ritroua el mezo de la</line>
 			<line>bassadanza : e p<seg><expan>er</expan></seg>che la quadernaria e piu strecta de la bassada<seg><expan>n</expan></seg>za</line>
-			<line>uno sesto, non haria dicto motto suo ordine; ma pur spesse volte</line>
+			<line>uno sesto, non haria dicto motto suo ordine : ma pur spesse volte</line>
 			<line>se adopera questo motto su li triumphi, quando li feri sono caldi</line>
 			<line>de la calura de dio baco ponendo la scira fine al danzare.</line>
 			<line><lb/></line>
 			<line rend="indent"><add place="margin left">1<sic>°</sic>5</add> Ota che el saltarello per motto se pò dividir<seg><expan>e</expan></seg> in modi cinq<seg><expan>ue</expan></seg>. El</line>
 			<line>primo motto ha suo ordine de mazor p<seg><expan>er</expan></seg>fecto in lo suo ess<seg><expan>er</expan></seg> de sua</line>
-			<line>mexura:<space/> El motto secondo posse danzar<seg><expan>e</expan></seg> bassadanza cioe che tu</line>
+			<line>mexura : El motto secondo posse danzar<seg><expan>e</expan></seg> bassadanza cioe che tu</line>
 			<line>poi pigliare dui tempi de saltarello, e metterli in uno tempo de</line>
 			<line>bassadanza. Advisandote che ee difficile, e non e biada da bagoni</line>
 			<line>p<seg><expan>er</expan></seg>che e mexura largissima, imperò se cognosce li boni intelecti de</line>
 			<line>coloro che mexurano largo eche sano metter<seg><expan>e</expan></seg> tempi dui p<seg><expan>er</expan></seg> uno</line>
-			<line>ricordan<add place="above">do</add>te che lo motto non vene haver<seg><expan>e</expan></seg> suo ordine. <space/>El terzo</line>
+			<line>ricordan<add place="above">do</add>te che lo motto non vene haver<seg><expan>e</expan></seg> suo ordine : El terzo</line>
 			<line>modo posse danzar<seg><expan>e</expan></seg> ancora el motto de la bassadanza suso lo saltarello</line>
 			<line>cioe che tu poni uno motto de bassadanza in uno tempo de sal</line>
 			<line>tarello: ma sera p<seg><expan>re</expan></seg>stissimo e ueloze dicto motto, fazandote ri</line>
 			<line>cordo che in lo cap<seg><expan>itol</expan></seg>lo XI° dico lo saltarello ess<seg><expan>er</expan></seg> piu strecto de la</line>
 			<line>bassadanza uno terzo, impero lo motto de la bassadanza no<seg><expan>n</expan></seg> hara </line>
-			<line>suo ordine. <space/>El muodo quarto se pò danzar<seg><expan>e</expan></seg> la quadernaria in</line>
+			<line>suo ordine : El muodo quarto se pò danzar<seg><expan>e</expan></seg> la quadernaria in</line>
 			<line>lo saltarello, cioe mettere uno tempo de motto quadernario</line>
 			<line>in uno de saltarello: ma lo motto quadernario sera alqua<seg><expan>n</expan></seg>to</line>
 			<line>p<seg><expan>re</expan></seg>sto ricordante che in lo capitullo XI° dico la quadernaria esser</line>
 			<line>piu larga del saltarello uno sesto adomq<seg><expan>ue</expan></seg> el motto no<seg><expan>n</expan></seg> hara suo or</line>
-			<line>dine. <space/>El quinto modo e ultimo se po danzar<seg><expan>e</expan></seg> el motto de la piua</line>
+			<line>dine : El quinto modo e ultimo se po danzar<seg><expan>e</expan></seg> el motto de la piua</line>
 			<line>de menore perfecto in lo saltarello, cioe poner<seg><expan>e</expan></seg> tempi dui de</line>
 			<line>piua in uno tempo de saltarello: ma lo motto de la piua serae</line>
 		</surface>
@@ -749,32 +749,32 @@
 			<line>prestissimo, ricordante che el cap<seg><expan>itol</expan></seg>lo XI° dice che la piua tene el</line>
 			<line>mezo p<seg><expan>er</expan></seg> distantia de la bassadanza e uogliando tignesse el mezo del sal</line>
 			<line>tarello seriano li tempi dui de piua p<seg><expan>re</expan></seg>stissimi impero non haria</line>
-			<line>suo ordine; ma e bello a saperlo spartir<seg><expan>e</expan></seg>. Resta dir<seg><expan>e</expan></seg> quanti modi</line>
+			<line>suo ordine/. ma e bello a saperlo spartir<seg><expan>e</expan></seg>: Resta dir<seg><expan>e</expan></seg> quanti modi</line>
 			<line>se po operar<seg><expan>e</expan></seg> el motto in la mexura de la piua laquale e de menor</line>
 			<line>p<seg><expan>er</expan></seg>fecto.</line>
-			<line rend="indent"><add place="margin left">16</add> Ota che la piva se pò danzare per motti quatro, lo primo motto</line>
-			<line>ha lo suo ordine in suo esser, el motto segondo ha l’ordine suo de</line>
-			<line>motto, cioè che pigliando dui tempi de piva e farli uno motto de</line>
-			<line>bassadanza suso dicti dui tempi, la bassadanza harà suo ordine</line>
-			<line>per distantia perché è più larga de la piva la mitade. Lo terzo mo-</line>
-			<line>tto posse danzare quadernaria sul tempo de la piva ponendo tu</line>
-			<line>danzatore uno motto quadernario suso dui tempi de piva. Ma</line>
-			<line>serà alquanto presto perché como dico disopra la piva esser el mezo de</line>
+			<line rend="indent"><add place="margin left">16</add> Ota che la piva se po danzar<seg><expan>e</expan></seg> per motti quatro, lo primo motto</line>
+			<line>ha lo suo ordine in suo ess<seg><expan>er</expan></seg>, el motto segondo ha lordine suo de</line>
+			<line>motto, cioe che pigliando dui tempi de piua e farli uno motto de</line>
+			<line>bassadanza suso dicti dui tempi, la bassadanza hara suo ordine</line>
+			<line>p<seg><expan>er</expan></seg> distantia p<seg><expan>er</expan></seg>ch<seg><expan>e</expan></seg> e più larga de la piua la mitade // Lo terzo mo</line>
+			<line>tto posse danzar<seg><expan>e</expan></seg> quadernaria sul tempo de la piua ponendo tu</line>
+			<line>danzator<seg><expan>e</expan></seg> uno motto quadernario suso dui tempi de piua. Ma</line>
+			<line>serà alquanto p<seg><expan>re</expan></seg>sto p<seg><expan>er</expan></seg>che como dico disopra la piua ess<seg><expan>er</expan></seg> el mezo de</line>
 			<line>la bassadanza e la quadernaria calare uno sesto da la bassadanza.</line>
-			<line>Non se poteria <unclear><metamark>t</metamark>uore</unclear> dui tempi per uno adomque non haria suo ordine.</line>
-			<line>El quarto motto se pò danzare saltarello su la mexura de la piva</line>
-			<line>pigliando ti galante dui tempi de piva e farli suso uno motto</line>
-			<line>de saltarello, ma lo saltarello alquanto serà largeto perché cala</line>
+			<line>Non se poteria <unclear><metamark>t</metamark>uor<seg><expan>e</expan></seg></unclear> dui tempi p<seg><expan>er</expan></seg> uno adomq<seg><expan>ue</expan></seg> non haria suo ordine.</line>
+			<line>//El quarto motto se pò danzar<seg><expan>e</expan></seg> saltarello su la mexura de la piua</line>
+			<line>pigliando ti galante dui tempi de piua e farli suso uno motto</line>
+			<line>de saltarello, ma lo saltarello alquanto sera largeto p<seg><expan>er</expan></seg>che cala</line>
 			<line>une terzo da la bassadanza e la piva è lo mezo de la bassadanza</line>
-			<line>imperò non haria suo ordine, ma è zentile a saperlo fare. Po-</line>
-			<line>nendo fine a le dicte mexure e fazandote noto le fabricatione</line>
+			<line>imperò non haria suo ordine, ma è zentile a saperlo fare // Po-</line>
+			<line>nendo fine a le dicte mexure e fazandote noto le fabricatio<seg><expan>n</expan></seg>e</line>
 			<line>de le danze.</line>
 			<line><lb/></line>
-			<line><handShift new="#mainB"/>Le infrascripte dançe sono composte, cusì il canto come le</line>
-			<line>parole, per lo spectabile et egregio cavagliero Misser</line>
-			<line>Domenico da Piasença, salvo che il canto de la figliaguiliel-</line>
-			<line>mino che è ballatta francese, et sopra esso canto el dicto</line>
-			<line>cavagliero ha composti i di<unclear>ct</unclear>i balli.</line>
+			<line><handShift new="#mainB"/>Le infrascripte dançe sono composte cusi il canto come le</line>
+			<line>parole per lo spectabile et egregio cauagliero Misser</line>
+			<line>Domenico da piasença, saluo che il canto de la figliaguiliel</line>
+			<line>mino che e ballatta francese, et sopra esso canto el d<seg><expan>i</expan></seg>c<seg><expan>t</expan></seg>o</line>
+			<line>cauaglier<seg><expan>o</expan></seg> ha composti i di<unclear>ct</unclear>i balli.</line>
 		</surface>
 		<surface facs="#f019">
 			<line>
@@ -788,77 +788,77 @@
 			<line>e fazando fine al drito, e poi fano dupii tri suso el pede sinistro</line>
 			<line>finiando suso dicto pede, e poi sempii dui comenzando cum lo pede</line>
 			<line>drito e fazando fine dal sinistro, e fano dupii tri suso el pè dri-</line>
-			<line>to facendo fine dal dicto pede, poi fano due represe, una suso</line>
-			<line>el pè sinistro e l'altra suso el drito, cum uno movimento, e tempi</line>
-			<line>dui de saltarello largo, comenzando cum lo pè sinistro e facendo</line>
+			<line>to facendo fine dal dicto pede/. poi fano due represe, una suso</line>
+			<line>el pè sinistro e l'altra suso el drito, cu<seg><expan>m</expan></seg> uno movimento, e tempi</line>
+			<line>dui de saltarello largo, comenzando cum lo pè sinistro e face<seg><expan>n</expan></seg>do</line>
 			<line>fine dal drito, cum due represe, una suso el pè sinistro e</line>
-			<line>l'altra suso el drito, e fano uno movimento cum tempi dui de</line>
+			<line>l'altra suso el drito, e fano uno movimento cu<seg><expan>m</expan></seg> tempi dui de</line>
 			<line>saltarello largo comenzando dal pè sinistro e facendo fine dal</line>
-			<line>drito, cum due represe, comenzando sul pè sinistro; e poi fano</line>
-			<line>tempi cinque de bassadanza, cioè passi dui sempii comenzando dal pè</line>
-			<line>sinistro et uno dopio suso dicto pè cum uno poco di reverentia</line>
-			<line>et una represa suso el pè drito, e continentie due comenzando y</line>
-			<line>dal pè sinistro et una reverentia suso dicto pè, dove consiste uno</line>
-			<line>tempo de bassadanza. Fine.</line>
+			<line>drito, cum due represe, comenzando sul pè sinistro : e poi fano</line>
+			<line>tempi cinq<seg><expan>ue</expan></seg> de bassadanza, cioe passi dui sempii comeza<seg><expan>n</expan></seg>do dal pe</line>
+			<line>sinistro et uno dopio suso dicto pe cu<seg><expan>m</expan></seg> uno poco di reverentia</line>
+			<line>et una represa suso el pe drito, e continentie due comenzando y</line>
+			<line>dal pe sinistro et una reverentia suso dicto pe, doue consiste uno</line>
+			<line>tempo de bassadanza. fine.</line>
 		</surface>
 		<surface facs="#f020">
-			<line rend="indent">Belreguardo novo, e va in homini dui et una dona in mezo e</line>
-			<line rend="indent">balasse sul canto del vechio</line>
+			<line rend="indent">Belreguardo nouo, e ua in homini dui et una dona in mezo e</line>
+			<line rend="indent">balasse sul canto del uechio</line>
 			<line rend="indent"><add place="margin left">i</add>Mprima fano tutti tri de compagnia a mano, tempi XI</line>
-			<line>de saltarello, et affermase poi la dona, e nota che tutti dui li homi-</line>
-			<line>ni se parteno ininstante, fazando lo homo denanci dupii dui</line>
-			<line>comenzando cum lo pè sinistro e andagando inanti per mezo la sala</line>
-			<line>a la fila, e lo homo che è dal canto de la man drita de la dona fa</line>
+			<line>de saltarello, et affermase poi la dona, e nota ch<seg><expan>e</expan></seg> tutti dui li homi-</line>
+			<line>ni se parteno ininstante, fazando lo homo denanci dupij dui</line>
+			<line>comenzando cum lo pè sinistro e andagando inanti p<seg><expan>er</expan></seg> mezo la sala</line>
+			<line>a la fila, e lo homo ch<seg><expan>e</expan></seg> e dal canto de la man drita de la dona fa</line>
 			<line>dupii dui comenzando cum lo pè sinistro tornando indriedo, et</line>
 			<line>in capo de dicti dupii se volta cum lo volto verso le spale</line>
 			<line>a la dona et fano dicti dui dupii dicti homini l’uno quando l’altro</line>
 			<line>cioè l’uno inanti e l’altro indrieto.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che tutti tri vengono a remanere a la fila l’uno drieto a</line>
-			<line>l’altro, ritrovandose la dona in mezo, fazando tutti tri de compagnia</line>
-			<line>dupii dui inanti a la fila, comenzando cum lo pè sinisitro; e poi</line>
-			<line>fano dupii tri suso el pè sinistro tutti tri pur inanti a la fila et</line>
-			<line>dano una mezavolta suso el canto sinistro façando continentie due</line>
-			<line>comanzando suso el pè drito, e vano via tutti tri a la fila cum tri</line>
-			<line>dupii suso el pè drito ritornando però indrieto e dagando una</line>
-			<line>mezavolta suso el pè drito, fazando continentie due comenzando sul</line>
-			<line>pè sinistro e una riverentia sul pè sinistro de uno tempo tutti tri.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che tutti tri vengono aremanere a la fila luno drieto a</line>
+			<line>laltro, ritrouandose la dona in mezo; fazando tutti tri de compagnia</line>
+			<line>dupij dui inanti a la fila, comenzando cum lo pe sinisitro./ e poi</line>
+			<line>fano dupij tri suso el pe sinistro tutti tri pur inanti a la fila et</line>
+			<line>dano una mezavolta suso el canto sinistro; façando continentie due</line>
+			<line>comanzando suso el pè drito, e uano uia tutti tri a la fila cum tri</line>
+			<line>dupij suso el pe drito ritornando pero indrieto, e dagando una</line>
+			<line>mezavolta suso el pe drito, fazando continentie due comenzando sul</line>
+			<line>pè sinistro: e una riuerentia sul pe sinistro de uno tempo tutti tri.</line>
 			<line><metamark function="sequence" place="margin left">//</metamark>Apresso se fano tempi dui de saltarello largo fazando tutti tri uno</line>
 			<line>de dicti tempi inanti a la fila e afermase la dona, e li dui homini</line>
-			<line>fano l’altro tempo de compagnia, cioè el primo homo dà una</line>
-			<line>mezavolta sul pè sinistro, tornando indrieto cum lo dicto tempo</line>
+			<line>fano laltro tempo de compagnia, cioe el primo homo da una</line>
+			<line>mezavolta sul pe sinistro, tornando indrieto cum lo dicto tempo</line>
 			<line>de saltarello comenzando cum lo pè drito, dagando una mezavolta</line>
-			<line>sul dicto pè, et afermase equale a la dona dal canto sinistro, et</line>
-			<line>in questo instante l’altro homo che de drieto fa dicto tempo de</line>
-			<line>saltarello comenzando col pè drito, e venendo equale a la dona</line>
+			<line>sul dicto pe, et afermase equale a la dona dal canto sinistro, et</line>
+			<line>in questo instante laltro homo che de drieto fa dicto tempo de</line>
+			<line>saltarello comenzando col pe drito, e uenendo equale a la dona</line>
 			<line>da la sua mane drita affirmandosse tutti dui dicti homini.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Nota che in questo instante che li homini hanno datto <del rend="strikethrough">el dicto</del> eL</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Nota ch<seg><expan>e</expan></seg> in questo instante ch<seg><expan>e</expan></seg> li homini han<seg><expan>n</expan></seg>o datto <del rend="strikethrough">el dicto</del> el</line>
 			<line>dredano boto del dicto segondo tempo de saltarello la dicta dona</line>
 		</surface>
 		<surface facs="#f021">
 			<line>fuze cum uno dopio inanti comenzando cum lo pè drito, e aferma-</line>
 			<line>se, poi tutti dui li homini se moveno cum uno dopio suso el pè drito</line>
 			<line>ritrovandosse in capo de dicto dopio tutti dui equali a la dicta dona</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Apresso se fa tempi dui de saltarello largi cioè uno de dicti tempi</line>
-			<line>tutti tri in compagnia inanti essendo equali; poi la dona sì se</line>
-			<line>aferma, e li dicti dui homini se moveno fa<add place="under">ç</add>ando l’altro tempo</line>
-			<line>cum lo pè drito, e scambiando posta : cioè quello che è da la</line>
-			<line>mano sinistra de la dona va denanci via a la dona : et quello che è</line>
-			<line>da la mano dricta va de drieto a la dona façando una mezavolta</line>
-			<line>sul canto drito e rimanendo equale a la dona: e quello che passa</line>
-			<line>denanti dà una volta tonda suso el canto drito, rimanendo equa-</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Apresso se fa tempi dui de saltarello largi cioè uno de dicti te<seg><expan>m</expan></seg>pi</line>
+			<line>tutti tri in compagnia inanti essendo equali; poi la dona si se</line>
+			<line>aferma, e li dicti dui homini se moueno fa<add place="under">ç</add>ando laltro tempo</line>
+			<line>cum lo pe drito, e scambiando posta : cioe quello che e da la</line>
+			<line>mano sinistra de la dona ua denanci uia a la dona : et quello ch<seg><expan>e</expan></seg> e</line>
+			<line>da la mano dricta ua de drieto a la dona façando una mezauolta</line>
+			<line>sul canto drito e rimanendo equale a la dona: e quello ch<seg><expan>e</expan></seg> passa</line>
+			<line>denanti da una uolta tonda suso el canto drito rimanendo equa-</line>
 			<line>le a la dicta dona, façando tutti tri de compagnia continentie</line>
-			<line>due <del rend="strikethrough">un</del> comenzando sul pè sinistro.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Ancora nota che se fano tempi sei de bassadanza, cioè tutti tri</line>
+			<line>due <del rend="strikethrough">un</del> comenzando sul pe sinistro.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Ancora nota ch<seg><expan>e</expan></seg> se fano tempi sei de bassadanza, cioè tutti tri</line>
 			<line>fano in compagnia dupii dui inanti comenzando cum lo pede</line>
-			<line>sinistro, poi se aferma la dona; e li dui homini se moveno in lo</line>
+			<line>sinistro; poi se aferma la dona/. e li dui homini se moveno in lo</line>
 			<line>instante, cioè lo homo ch’è da la mane sinistra de la dona fa</line>
-			<line>uno dopio sul pè sinistro inanti e l’altro homo fa uno dopedo</line>
-			<line>suso dicto pè indriedo: e poi tutti dui ritornano a le poste sue</line>
-			<line>cum uno dopio suso el pè drito rimanendo equali a la dona</line>
+			<line>uno dopio sul pè sinistro inanti : e laltro homo fa uno dopedo</line>
+			<line>suso dicto pe indriedo: e poi tutti dui ritornano a le poste sue</line>
+			<line>cum uno dopio suso el pe drito rimanendo equali a la dona</line>
 			<line>façando continentie due tutti tri incompagnia comenzando</line>
-			<line>dal pè sinistro, e una reverentia suso dicto pede de uno tempo.</line>
-			<line>E nota che quello che andò inanti nel principio de dicta danza</line>
-			<line>rimane de drieto ne la fine, e volendola rifare el compagno va</line>
+			<line>dal pe sinistro; e una reverentia suso dicto pede de uno tempo.</line>
+			<line>E nota che quello ch<seg><expan>e</expan></seg> ando inanti nel principio de dicta danza</line>
+			<line>rimane de drieto ne la fine; e volendola rifare el compagno ua</line>
 			<line>denanti<metamark> | </metamark>fine a questa danza.</line>
 			<line rend="indent(6)">Leonzello in canto</line>
 			<notatedMusic facs="#f021-zone-1">
@@ -869,79 +869,79 @@
 			<notatedMusic facs="#f022-zone-1">
 				<graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b7200356s/f23/649,1102,2944,730/500,/0/native.jpg"/>
 			</notatedMusic>
-			<line rend="indent(2)">Lionzello vechio a ballo e in uno homo cum la dona</line>
+			<line rend="indent(2)">Lionzello uechio a ballo e in uno homo cum la dona</line>
 			<line rend="indent">Mprima fano tutti dui a mano tempi sei de saltarello, co-</line>
 			<line>menzando cum lo pè sinistro in mexura quadernaria e afermase;</line>
-			<line>poi lo homo fa uno movimento e la dona li responde cum uno altro</line>
-			<line>et l’homo poi passa denanti a la dona cum uno tempo de saltarello largo</line>
+			<line>/.poi lo homo fa uno mouimento e la dona li responde cu<seg><expan>m</expan></seg> uno altro</line>
+			<line>et l’homo poi passa denanti a la dona cu<seg><expan>m</expan></seg> uno tempo de saltarello largo</line>
 			<line>comenzando cum lo pè drito andagando equale a la dona da la sua</line>
-			<line>mano drita dagando una mezavolta e affermase : poi la dona ge</line>
-			<line>risponde cum quello medemo tempo di saltarello et mezavolta</line>
-			<line>ritrovandose equale a la man drita del suo homo, et è tutto questo</line>
-			<line>soprascripto mexura quadernaria, e quest’altra parte seguente.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Nota che l’homo se parte da la dona fazando passi quatro sempii in-</line>
+			<line>mano drita dagando una mezauolta e affermase : poi la do<seg><expan>n</expan></seg>na ge</line>
+			<line>risponde cum quello medemo tempo di saltarello et mezauolta</line>
+			<line>ritrouandose equale a la man drita del suo homo/. et è tutto q<seg><expan>ue</expan></seg>sto</line>
+			<line>sopras<seg><expan>cri</expan></seg>pto mexura quadernaria, e questaltra p<seg><expan>ar</expan></seg>te seguente.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Nota che l’homo se parte da la dona fazando passi quatro sempij in</line>
 			<line>anti e uno dopio comenzando com lo pè sinistro e affermase, poi</line>
-			<line>la dona el siegue facendo li simili passi et <seg><sic>dupii</sic></seg> e afermase.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che l’homo se parte da la dona e va inanti cum dupii</line>
-			<line>tri sul pè sinistro pur in mexura quadernaria, e afermasse, e la</line>
-			<line>dona poi lo siegue cum li simili tri dupii e afermase.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Nota che l’homo se parte da la dona cum tempi tri in mexura de bassa-</line>
-			<line>danza fazando sempi dui e dupii dui comenzando cum lo pede</line>
-			<line>sinistro, e poi la dona siegue dicto homo cum quilli medemi sempii</line>
+			<line>la dona el siegue facendo li simili passi et <seg><sic>dupii</sic></seg>, e afermase.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota ch<seg><expan>e</expan></seg> lhomo se parte da la dona e ua inanti cu<seg><expan>m</expan></seg> dupij</line>
+			<line>tri sul pe sinistro pur in mexura quadernaria, e afermasse, e la</line>
+			<line>dona poi lo siegue cum li simili tri dupij, e afermase.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Nota che lhomo se parte da la dona cum tempi tri in mexura de bassa</line>
+			<line>danza fazando sempi dui e dupij dui comenzando cum lo pede</line>
+			<line>sinistro, e poi la dona siegue dicto homo cum quilli medemi sempij</line>
 			<line>e dupii afirmandose.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Ancora nota, che l’homo piglia la dona per mano fazando insieme</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Ancora nota, che l’homo piglia la dona p<seg><expan>er</expan></seg> mano fazando insieme</line>
 			<line>tempi septe di bassadanza, cio p<add place="above">ri</add>ma represe due comenzando col</line>
-			<line>pede sinistro e sempii dui]e dupii dui e represe due, et afermase fazando l’homo</line>
-			<line>uno movimento e la dona respondendoge cum un altro liquali mo-</line>
-			<line>vimenti sono tempi dui in mexura quadernaria, fine.</line>
+			<line>pede sinistro e sempij dui, e dupij dui e represe due, et afermase fazando lhomo</line>
+			<line>uno mouimento e la dona respondendoge cum un altro liquali mo</line>
+			<line>uimenti sono tempi dui in mexura quadernaria, fine.</line>
 		</surface>
 		<surface facs="#f023">
-			<line>Lionzello novo sul mede<add place="above">s</add>mo canto vechio, e va humini dui cum una dona</line>
+			<line>Lionzello nouo sul mede<add place="above">s</add>mo canto uechio, e ua humini dui cum una dona</line>
 			<line rend="indent">in mezo.</line>
 			<line rend="indent"><add place="margin">i</add>Mprima dicti dui homini cum la dona in mezo fano tempi</line>
-			<line>dui de saltarello in mexura quadernaria e afermase li homini; poi</line>
-			<line>la dona se parte de mezo loro cum uno dopio sul pè sinistro e afer-</line>
-			<line>mase; li dicti dui homini siegueno poi la dona cun uno dopio</line>
-			<line>andagando equale a lei; poi la dona se parte de mezo loro e va</line>
-			<line>inanti cum uno dopio sul pè drito, e afermase, e li dicti dui ho-</line>
-			<line>mini la siegueno cum uno dopio sul pè drito andagando equale</line>
-			<line>a la dona e afirmanse; la dona se parte andagando intorno a</line>
-			<line>quisti dui homini a guisa de uno <hi>S</hi> fazando tempi octo de piva</line>
-			<line>de li quali el quarto e lo octavo se fa im passi dui sempii suso el pè</line>
-			<line>drito e cadauno de dicti dui passi se fanno in mezo de dicti dui homini</line>
+			<line>dui de saltarello in mexura quadernaria e afermase li homini/. poi</line>
+			<line>la dona se parte de mezo loro cum uno dopio sul pe sinistro e afer</line>
+			<line>mase : Li dicti dui homini siegueno poi la dona cun uno dopio</line>
+			<line>andagando equale a lei : poi la dona se parte de mezo loro e ua</line>
+			<line>inanti cum uno dopio sul pe drito, e afermase, e li dicti dui ho</line>
+			<line>mini la siegueno cum uno dopio sul pe drito andagando equale</line>
+			<line>a la dona e afirma<seg><expan>n</expan></seg>se : La dona se parte andagando intorno a</line>
+			<line>quisti dui homini a guisa de uno <hi>S</hi> fazando tempi octo de piua</line>
+			<line>de li quali el quarto e lo octavo se fa im passi dui sempij suso el pe</line>
+			<line>drito e cadauno de dicti dui passi se fan<seg><expan>n</expan></seg>o in mezo de dicti dui homini</line>
 			<line>e afermase poi la dicta dona in mezo loro.</line>
 			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che li homini se parteno tutti dui de compagnia fazando y</line>
-			<line>tempi dui de saltarello comenzando al pè sinistro in mexura quaderna</line>
+			<line>tempi dui de saltarello comenzando al pe sinistro in mexura quaderna</line>
 			<line>ria, cum una volta tonda, comenzando dal pè sinistro unde gli con-</line>
 			<line>siste passi tri sempii e una meza represa afirmandose; poi la dona</line>
-			<line>li siegue cum tempi dui de saltarello comenzando dal pè sinistro</line>
-			<line>e quatro pasi sempii dagando in <add place="above">cho de</add> dicti quatro passi una mezavolta per</line>
-			<line>ritrovarse guardare al contrario de li homini.</line>
+			<line>li siegue cum tempi dui de saltarello comenzando dal pe sinistro</line>
+			<line>e quatro pasi sempii dagando in <add place="above">cho de</add> dicti quatro passi una mezavolta p<seg><expan>er</expan></seg></line>
+			<line>ritrouarse guardar<seg><expan>e</expan></seg> al contrario de li homini.</line>
 			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che tutti tri se moveno in uno instante <del rend="strikethrough">e</del> facendo du-</line>
-			<line>pii tri sul pè sinistro, et in capo del terzo fano una posada suso el drito</line>
-			<line>in tempo vuodo, dagando una mezavolta andagando però la dona al</line>
-			<line>contrario de li homini, cioè loro inanti e lei indrieto; ritornando</line>
+			<line>pij tri sul pe sinistro, et in capo del terzo fano una posada suso el drito</line>
+			<line>in tempo uuodo, dagando una mezavolta andagando però la dona al</line>
+			<line>contrario de li homini, cioè loro inanti e lei indrieto/. ritorna<seg><expan>n</expan></seg>do</line>
 			<line>dicti dui homini et dona cum quilli mede<add place="above">s</add>mi dicti dupii e posada, e</line>
 			<line>ritrovandose la dona in mezo de li homini guardando al contrario loro.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Nota che la dona se parte da li homeni a roverso di loro fazando uno</line>
-			<line>dopio sul pè sinistro, e afermase, li dicti dui homini vano inanti cum</line>
-			<line>uno dopio sul pè sinistro et afermanse; la dona va pur a la sua via</line>
-			<line>cum uno dopio sul pè drito e afermase, poi li dicti dui homini</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Nota che la dona se parte da li homeni a rouerso di loro fazando uno</line>
+			<line>dopio sul pe sinistro, e afermase, li dicti dui homini uano inanti cum</line>
+			<line>uno dopio sul pe sinistro et aferma<seg><expan>n</expan></seg>se; la dona ua pur a la sua uia</line>
+			<line>cum uno dopio sul pe drito e afermase, poi li dicti dui homini</line>
 		</surface>
 		<surface facs="#f024">
-			<line>vano pur a la lor via contrarii de la dona cum uno dopio sul pè drito.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che ininstanti dicti dui homini <del>e </del>dona danno una meza-</line>
-			<line>volta sul pè drito, riguardandose a volto a volto, fazando represe</line>
-			<line>due, comenzando col pè sinistro, continentie due, e riverentia una</line>
+			<line>vano pur a la lor uia contrarij de la dona cum uno dopio sul pe drito.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota ch<seg><expan>e</expan></seg> ininstanti dicti dui homini <del>e </del>dona dan<seg><expan>n</expan></seg>no una meza-</line>
+			<line>volta sul pè drito, riguardandose a volto a uolto, fazando represe</line>
+			<line>due, comenzando col pe sinistro, continentie due, e riverentia una</line>
 			<line>suso el sinistro afermandose dicti dui homini.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che la dona se muove e va incontra li homini cum uno</line>
-			<line>dopio sul pè sinistro e afermase; poi li homini vano incontra</line>
-			<line>la dona cum uno dopio sul pè sinistro, e afermanse, e la dona</line>
-			<line>vene incontra li homini cum uno dopio sul pè drito, e afermase.</line>
-			<line>Li homini vano incontra a la dona cum uno dopio sul pè dri-</line>
-			<line>to dagando una mezavolta suso dicto pè e t<add place="above">r</add>ovandose havere la</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che la dona se muoue e ua incontra li homini cum uno</line>
+			<line>dopio sul eè sinistro, e afermase : poi li homini uano incontra</line>
+			<line>la dona cum uno dopio sul pe sinistro, e aferma<seg><expan>n</expan></seg>se, e la dona</line>
+			<line>vene incontra li homini cum uno dopio sul pe drito, e afermase.</line>
+			<line>Li homini uano incontra a la dona cum uno dopio sulpe dri-</line>
+			<line>to dagando una mezauolta suso dicto pè e t<add place="above">r</add>ouandose havere la</line>
 			<line>dona equale in mezo loro, fazando tutti inseme una riverentia</line>
-			<line>sul pè sinistro; poi la dona si fa uno movimento de mezo tempo</line>
+			<line>sul pè sinistro : poi la dona si fa uno movimento de mezo tempo</line>
 			<line>e li homini ge respondeno cum uno altro et è fine.</line>
 			<line/>
 			<line rend="indent(3)">La ingrata in canto</line>
@@ -2029,8 +2029,8 @@
 				<p>virtù de questa zentile arte.</p>
 				<p><lb/></p>
 				<p rend="indent(2)">3. <supplied cert="high" reason="editorial">N</supplied>ota <note xml:id="note_f01v_b">Ms. Initiale d'attente omise mais place laissée.</note> per Dio e non esser ingnorante de lo intelecto da Dio datto,</p>
-				<p>che oltra sii adoptado per natura de beleza, vogliando ti imparare</p>
-				<p>e cavare el constructo de questo zentille mestiero, lui dice che el</p>
+				<p>che oltra sii adoptado per natura de beleza - vogliando ti imparare</p>
+				<p>e cavare el constructo de questo zentille mestiero - lui dice che el</p>
 				<p>fondamento de questo si è mexura, la quale mexura <supplied reason="deleted">è</supplied><note xml:id="note_f01v_c">Ms. "e" supprimé (mais lisible) sans doute à tort, la même construction se retrouve à la fin de ce même paragraphe. Omis par Procopio.</note> tutte preste-</p>
 				<p>ze e tardeze segondo muxica. Oltra di questo è neccessario havere</p>
 				<p>una grande e perfonda memoria, la quale è texorera de tutti li</p>
@@ -2202,7 +2202,7 @@
 				<p>pede si è lo pieno. E in la quadernaria è lo contrario, che tu</p>
 				<p>recomenci cum lo passo promptando lo tuo pede, e questo è lo pieno,</p>
 				<p>l'altro passo che siegue è lo vuodo. Questa è la differentia del</p>
-				<p>modo del sonare e del danzare de la bassadanza e de la quadernaria.</p>
+				<p>modo del sonare e del danzare de la bassadanza e de la quadernaria<note xml:id="note_f012_0001">Ms. "quadernaia", add. supralin. du 2e "r", à moins qu'il ne s'agisse d'un signe d'abbrév. peu habituel. cf id. f.6r</note>.</p>
 				<p>Manca a dire el muodo del saltarello e de la piva. Nota</p>
 				<p>che lo saltarello ha lo suo nascimento da la bassadanza, perché se ricomenza</p>
 				<p>el suo tempo in lo vuodo como la bassadanza. E de mazore</p>
@@ -2211,7 +2211,7 @@
 				<p>sto. E nota che la piva, ch'è de menore perfecto<note xml:id="note_f4r21">Ms. "imperfecto" avec le "im" souligné en pointillé pour signaler une erreur (avec hésitation?). Il est dit plus haut en effet que la piva est mineure parfaite</note>, <corr evidence="conjecture" resp="editeur">ha</corr><note xml:id="note_f4r22">Ms. "è" : probable erreur, le verbe avoir correspond mieux à la construction grammaticale de la phrase</note> el suo nasci-</p>
 				<p>mento de la quadernaria, perché se comenza el suo motto del tempo</p>
 				<p>in lo pieno como la quadernaria; ma li è differentia de distan-</p>
-				<p>tia, che questa mexura dicta piva cala uno terzo da la quadernaria</p>
+				<p>tia, che questa mexura dicta piva cala uno terzo da la quadernaria<note xml:id="note_f012_0001-copy">Ms. "quadernaia", add. supralin. du 2e "r", id. note plus haut.</note></p>
 				<p>e de la bassadanza cala tri sesti como ho dicto disopra, e viene</p>
 				<p>a calare la mitade, como vidi qui suso questa carta. La quale</p>
 				<p>carta dimostra le distantie de le mexure, como se dice sonare e danzare</p>
@@ -2263,7 +2263,7 @@
 				<p><pb facs="#f014"/></p>
 				<p rend="indent(2)"><ref target="note_551ed62a4dca406883bd75255194ee39">12°</ref><note xml:id="note_551ed62a4dca406883bd75255194ee39">Numéro "12" en marge de gauche.</note> <handShift/><supplied>N</supplied>ota<note xml:id="note_286d1d1628d04ab2b8d02b430b40f12c">Ms. Initiale d'attente "N" omise mais espace laissé</note> e intendi, a fine che de ingnorantia non me increpi. Ad-</p>
 				<p>visandote che questa a lo intendere è subtilissima, vogliando lui che</p>
-				<p>tu sapi e revolvi tutte le mexure a tuo modo, cum ragione, per natura<note xml:id="note-5r_1">Ms.  "r" omis, indiqué par un tilde ondulé supralinéaire</note> on</p>
+				<p>tu sapi e revolvi tutte le mexure a tuo modo, cum ragione, per natura<note xml:id="note-5r_1">Ms.  "natua", add. supralin. du "r" à moins qu'il s'agisse d'un signe d'abbrév. peu commun (tilde ondulé). cf id. f. 4r et 6r.</note> on</p>
 				<p>per accidentia. Nota per natura dare el suo ordine a ciascaduna</p>
 				<p>mexura de la sua distantia, cioè de largeza e de presteza di tempo;</p>
 				<p>per accidentia saper seperare tutte le mexure, cioè de dui tempi de pi-</p>
@@ -2358,7 +2358,7 @@
 				<p>da bagoni. El modo terzo: posse danzare saltarello, cioè<note xml:id="note_f6r_a">Ms. suivi d'un signe de remplissage de ligne "y"</note></p>
 				<p>mettere uno tempo per motto de saltarello in uno tempo de quadernaria</p>
 				<p>ma serà lo saltarello alquanto largo perché lo</p>
-				<p>saltarello in lo capitolo XI° dico esser più strecto de la quadernaria<note xml:id="note_901be0942819447b96d714d5034c8d07">Ms. 2e "r" ajouté au dessus de la ligne.</note></p>
+				<p>saltarello in lo capitolo XI° dico esser più strecto de la quadernaria<note xml:id="note_901be0942819447b96d714d5034c8d07">Ms. "quadernaia" add. supral. du 2e "r", à moins qu'il s'agisse d'un signe d'abbr. peu commun (tilde ondulé), cf. id. f.4r, 5r.</note></p>
 				<p>uno sesto, sì che non haria suo ordine; ricordandote ch’el moto</p>
 				<p>del saltarello è uno dopio cum uno salteto, e quello de la</p>
 			</div>
@@ -3691,12 +3691,12 @@
 		<body>
 			<div>
 				<p><pb facs="#f006"/>De l'art de danser et de mener les danses<note xml:id="note_f006_0005">Ndtr. Le double titre (ajouté plus tard, au 16e s. probablement) en latin et en italien n'induit pas tout à fait la même chose dans l'une et l'autre langue. En italien, il amène la distinction complexe entre "ballare" et "danzare". Pour ce questionnement, voir glossaire. Nous choisissons de réduire à un titre unique, en restant plus proche du latin, qui nous semble plus simple à traduire et correspondre au contenu du texte.</note></p>
-				<p>1. Rendant toujours grâces au grand et triomphant Dieu des intellects<note xml:id="note_f006_0004">En lien soit avec la théorie aristotelitienne qui distingue les différentes formes d'intellects (agent et patient), voir Aristote, De l'âme, cf Procopio, p.129; et ou du débat sur l'unité de l'intellect qui au XIIIe s. qui opposa les partisans du  monopsychisme d'Averroes (l'idée d'un intellect unique, séparé, commun à tous les hommes, avec la conséquence théologique de détruire la possibilité d'une âme individuelle immortelle) à Thomas d'Aquin (ce dernier considère l'intellect comme une partie de l'âme unie au corps individuel à titre de forme, rendant possible son immortalité). Or ce débat resurgit au début du XVe s. dans le sillage du philosophe Gaetano de Thiene et l'école de Padoue. Il est possible que l'école de philosophie humaniste dirigée par Guarino da Verone à Ferrare, en ait fait écho, se rengeant, à la différence de l'école padouane, du côté de la position de l'aquinate, contre l'averroisme. Sur l'unité de l'intellect, voir De Libera, 2004.</note> qui sont infus par sa grâce et qu'à lui seul soient rendus honneur et gloire de toutes les opérations intellectuelles et morales. Et voulant traiter avec grande révérence du mouvement corporel, l'honorable et noble chevalier messer Domenico de Plaisance invoque Celui qui toujours, par sa sainte humanité, a daigné venir en aide audit praticien et théoricien de cette matière à bonne fin. Et bien que beaucoup veuillent reprocher à ce mouvement agile et recherché opéré avec grande subtilité et effort, d'être une licencieuse perte de temps, le praticien allègue au contraire le livre II de l'Éthique<note xml:id="note_f006_0007">Certainement l'"Ethica nicomachea" ("Ethique a Nicomaque") d'Aristote, dont la cour des Este possède des traductions et commentaires en italien dans sa bibliothèque (pour l'inventaire de la bibliothèque, voir Cremoni, 2013). Le livre II traite de la vertu, et le §4.2 de sa préservation par l'exercice de la modération.</note>, disant que toutes choses se corrompent et se gâtent si elles sont menées sans distinction<note xml:id="note_f006_0002">NdTrad : trad. sur base de la transcription "indivise" retenue ici (voir Transcript. annotée). Autres traductions: Neville, «in a different manner» ; Smith, «if they go astray».</note>, à savoir par des opérations extrêmes, mais que le juste milieu préserve. Et bien que le sage Aristote ait traité quelque peu du mouvement au livre X de <title type="work">l'Éthique</title><note xml:id="note_f006_0006">Voir note plus haut. Le livre X traite du plaisir, du bonheur et des activités rendant l'homme vertueux.</note> par ailleurs il n'a jamais réussi avec toute sa subtilité, à savoir extraire le subtil du subtil de ce mouvement corporel déplacé de lieu en lieu avec mesure, mémoire, agilité et manière; aidé de la mesure de terre et en animant le corps par <term>fantasmata</term><note xml:id="note_f006_0003">Ndtr. Pour la ponctuation de ce passage (à partir de "mouvement corporel") qui annonce en synthèse les différentes "parties" ou caractéristiques du mouvement corporel (qui seront développées dans les § suivants : 3 à 7), voir aussi Transcription annotée. Smith : "With misura, memoria, agilitade, maniera, misura di terreno, aided by placing the body with fantasmate", p.11</note>, [l'auteur]<note xml:id="note_f006_0008">Ndtr. Ms. "lui"</note> disant et répondant par arguments bons et vrais que ceci est l'art et l'expression aimable de tant d'intellect et d'effort qu'on puisse trouver. Et note que, voulant opérer ce mouvement de manière à ne pas le mener vers les extrêmes, je dis</p>
+				<p>1. Rendant toujours grâces au grand et triomphant Dieu des intellects<note xml:id="note_f006_0004">En lien soit avec la théorie aristotelitienne qui distingue les différentes formes d'intellects (agent et patient), voir Aristote, De l'âme, cf Procopio, p.129; et ou du débat sur l'unité de l'intellect qui au XIIIe s. qui opposa les partisans du  monopsychisme d'Averroes (l'idée d'un intellect unique, séparé, commun à tous les hommes, avec la conséquence théologique de détruire la possibilité d'une âme individuelle immortelle) à Thomas d'Aquin (ce dernier considère l'intellect comme une partie de l'âme unie au corps individuel à titre de forme, rendant possible son immortalité). Or ce débat resurgit au début du XVe s. dans le sillage du philosophe Gaetano de Thiene et l'école de Padoue. Il est possible que l'école de philosophie humaniste dirigée par Guarino da Verone à Ferrare, en ait fait écho, se rengeant, à la différence de l'école padouane, du côté de la position de l'aquinate, contre l'averroisme. Sur l'unité de l'intellect, voir De Libera, 2004.</note> qui sont infus par sa grâce et qu'à lui seul soient rendus honneur et gloire de toutes les opérations intellectuelles et morales. Et voulant traiter avec grande révérence du mouvement corporel, l'honorable et noble chevalier messer Domenico de Plaisance invoque Celui qui toujours, par sa sainte humanité, a daigné venir en aide audit praticien et théoricien de cette matière à bonne fin. Et bien que beaucoup veuillent reprocher à ce mouvement agile et recherché opéré avec grande subtilité et effort, d'être une licencieuse perte de temps, le praticien allègue au contraire le livre II de l'Éthique<note xml:id="note_f006_0007">Certainement l'"Ethica nicomachea" ("Ethique a Nicomaque") d'Aristote, dont la cour des Este possède des traductions et commentaires en italien dans sa bibliothèque (pour l'inventaire de la bibliothèque, voir Cremoni, 2013). Le livre II traite de la vertu, et le §4.2 de sa préservation par l'exercice de la modération.</note>, disant que toutes choses se corrompent et se gâtent si elles sont menées sans distinction<note xml:id="note_f006_0002">NdTrad : trad. sur base de la transcription "indivise" retenue ici (voir Transcript. annotée). Autres traductions: Neville, «in a different manner» ; Smith, «if they go astray».</note>, à savoir par des opérations extrêmes, mais que le juste milieu préserve. Et bien que le sage Aristote ait traité quelque peu du mouvement au livre X de <title type="work">l'Éthique</title><note xml:id="note_f006_0006">Voir note plus haut. Le livre X traite du plaisir, du bonheur et des activités rendant l'homme vertueux.</note> par ailleurs il n'a jamais réussi avec toute sa subtilité, à savoir extraire le subtil du subtil de ce mouvement corporel déplacé de lieu en lieu avec mesure, mémoire, agilité et manière; aidé de la mesure de terre et en animant le corps par <term>fantasmata</term><note xml:id="note_f006_0003">Ndtr. Pour la ponctuation de ce passage (à partir de "mouvement corporel") qui annonce en synthèse les différentes "parties" ou caractéristiques du mouvement corporel (qui seront développées dans les § suivants : 3 à 7), voir aussi Transcription annotée. Smith : "With misura, memoria, agilitade, maniera, misura di terreno, aided by placing the body with fantasmate", p.11</note>, lui disant et répondant par arguments bons et vrais que ceci est l'art et l'expression aimable de tant d'intellect et d'effort qu'on puisse trouver. Et note que, voulant opérer ce mouvement de manière à ne pas le mener vers les extrêmes, je dis</p>
 			</div>
 			<div>
 				<p><pb facs="#f007"/>que cet art aimable a de la bonté<note xml:id="note_f007_0007">Ndt. ms "buntade". Bonté au sens vieilli lié à la fonction: "caractère de ce qui est apte à remplir un rôle déterminé, de ce qui produit l'effet attendu" (https://www.cnrtl.fr/definition/bont%C3%A9; consulté le 24/11/26)</note> par nature et beaucoup<note xml:id="note_f007_0001">Casazza interprète (à tort à notre avis) "molte" comme signifiant "multe" (pénalités), conséquemment de sa mélecture d’azidenzia [https://sfdh.us/encyclopedia/smith_a.html].</note> par accidents dans son opération.</p>
-				<p>2. Note qu'aucune créature créée ayant en soi par nature quelque défaut, n'est capable de ce mouvement aimable; [l'auteur]<note xml:id="note_f007_0002">Ndtr. Ms. "lui".</note>disant que boiteux, bossus, bigleux sont capables d'apprendre tous les métiers, excepté celui-ci qui serait opéré en vain. Il faut donc cette faveur de la fortune qu'est la beauté et c'est pourquoi le proverbe dit : celui que Dieu a fait beau il ne l'a pas fait tout à fait pauvre. Il faut donc que la nature ait doté<note xml:id="note_f007_0003">NdTrad : Le verbe "adoptare" est utilisé, ici comme plus loin, au sens de "dotare"</note> et sculpté le praticien de ce métier des pieds jusqu'à la tête, [l'auteur]<note xml:id="note_f007_0006">Ndtr. Pour "lui" dans le ms.</note> disant cependant que cette beauté ne suffit pas à la vertu de cet art aimable.</p>
-				<p>3. Note par Dieu et ne sois pas ignorant de l'intellect donné par Dieu, que en sus d'être doté par nature de beauté, voulant apprendre et extraire la substance de cet aimable métier, [l'auteur] dit que le fondement de celui-ci est la mesure, laquelle mesure est toutes rapidités et lenteurs selon la musique. Outre ceci il est nécessaire d'avoir une grande et profonde mémoire, laquelle est le trésor de tous les mouvements corporels naturels et accidentels qui appartient<note xml:id="note_f007_0004">Ndtr. Sur la portée du pron. «qui» ("che") voir Transcription annotée. La traduction ici suppose le renvoi à « trésor » (ou à « mémoire »). Smith: "that are required", réfère lui le "che" aux « mouvements », et ce malgré le verbe au singulier ; notons à ce titre que ce genre d’accord irrégulier n’est pas impossible.</note> à tous les praticiens en suivant la forme de la composition des danses. Et note qu'outre toutes ces choses, il faut avoir une très grande et élégante agilité et manière corporelle. Et note que cette agilité et manière ne doit en aucun cas être menée vers les extrêmes, mais tenir le milieu de ton mouvement qui ne doit être ni trop ni trop peu mais d'une telle suavité qu'il ressemble à une gondole qui serait poussée à deux rames parmi des vaguelettes lorsque la mer est calme selon sa nature; s'élevant<note xml:id="note_f007_0005">Ndtr. Le sujet de « élevant » ("alçando") est ambigu. A la forme transitive il pourrait s’agir des rames qui soulèvent lentement les vaguelettes avant de s’abaisser rapidement. Nous considérons ici qu'il s'agit des vaguelettes elles-mêmes qui s’élèvent et se rabaissent, envisageant la « contamination » de la forme pronominale du second gérondif sur le premier, ceci aussi à la faveur de la majuscule de Alçando dans le ms, qui invite à une rupture syntaxique, rendue ici comme dans la Tr. annotée par le ";". cf Smith fait deux phrases : « The said waves rise with slowness and fall with quickness ». D’autres interprétations font de la gondole le sujet de alçando, ce qui grammaticalement est peu défendable, même si l’image tient. Acone:  « qu'elle ressemble à une gondole poussée par ses deux rames sur les ondes calmes de la mer, s'élevant lentement sur la vague et redescendant rapidement » (p.110), Guerero: « ressemble à une gondole poussée par ses deux rames sur les ondes calmes de la mer, s’élevant lentement sur la vague et redescendant ».</note> lesdites vaguelettes avec lenteur et en s'abaissant vite, toujours par l'opération du fondement de la chose, à savoir la mesure laquelle est lenteur récupérée avec promptitude.</p>
+				<p>2. Note qu'aucune créature créée ayant en soi par nature quelque défaut, n'est capable de ce mouvement aimable; lui disant que boiteux, bossus, bigleux sont capables d'apprendre tous les métiers, excepté celui-ci qui serait opéré en vain. Il faut donc cette faveur de la fortune qu'est la beauté et c'est pourquoi le proverbe dit : celui que Dieu a fait beau il ne l'a pas fait tout à fait pauvre. Il faut donc que la nature ait doté<note xml:id="note_f007_0003">NdTrad : Le verbe "adoptare" est utilisé, ici comme plus loin, au sens de "dotare"</note> et sculpté le praticien de ce métier des pieds jusqu'à la tête, lui disant cependant que cette beauté ne suffit pas à la vertu de cet art aimable.</p>
+				<p>3. Note par Dieu et ne sois pas ignorant de l'intellect donné par Dieu, que en sus d'être doté par nature de beauté, voulant apprendre et extraire la substance de cet aimable métier, lui dit que le fondement de celui-ci est la mesure, laquelle mesure est toutes rapidités et lenteurs selon la musique. Outre ceci il est nécessaire d'avoir une grande et profonde mémoire, laquelle est le trésor de tous les mouvements corporels naturels et accidentels qui appartient<note xml:id="note_f007_0004">Ndtr. Sur la portée du pron. «qui» ("che") voir Transcription annotée. La traduction ici suppose le renvoi à « trésor » (ou à « mémoire »). Smith: "that are required", réfère lui le "che" aux « mouvements », et ce malgré le verbe au singulier ; notons à ce titre que ce genre d’accord irrégulier n’est pas impossible.</note> à tous les praticiens en suivant la forme de la composition des danses. Et note qu'outre toutes ces choses, il faut avoir une très grande et élégante agilité et manière corporelle. Et note que cette agilité et manière ne doit en aucun cas être menée vers les extrêmes, mais tenir le milieu de ton mouvement qui ne doit être ni trop ni trop peu mais d'une telle suavité qu'il ressemble à une gondole qui serait poussée à deux rames parmi des vaguelettes lorsque la mer est calme selon sa nature; s'élevant<note xml:id="note_f007_0005">Ndtr. Le sujet de « élevant » ("alçando") est ambigu. A la forme transitive il pourrait s’agir des rames qui soulèvent lentement les vaguelettes avant de s’abaisser rapidement. Nous considérons ici qu'il s'agit des vaguelettes elles-mêmes qui s’élèvent et se rabaissent, envisageant la « contamination » de la forme pronominale du second gérondif sur le premier, ceci aussi à la faveur de la majuscule de Alçando dans le ms, qui invite à une rupture syntaxique, rendue ici comme dans la Tr. annotée par le ";". cf Smith fait deux phrases : « The said waves rise with slowness and fall with quickness ». D’autres interprétations font de la gondole le sujet de alçando, ce qui grammaticalement est peu défendable, même si l’image tient. Acone:  « qu'elle ressemble à une gondole poussée par ses deux rames sur les ondes calmes de la mer, s'élevant lentement sur la vague et redescendant rapidement » (p.110), Guerero: « ressemble à une gondole poussée par ses deux rames sur les ondes calmes de la mer, s’élevant lentement sur la vague et redescendant ».</note> lesdites vaguelettes avec lenteur et en s'abaissant vite, toujours par l'opération du fondement de la chose, à savoir la mesure laquelle est lenteur récupérée avec promptitude.</p>
 			</div>
 			<div>
 				<p><pb facs="#f008"/>4. Note encore et ouvre ton intellect. Il est une autre mesure laquelle est composée avec la grâce de la manière du port<note xml:id="note_f008_0007">Ndtr. ms. "de el deportamento". Litt. déportement (déplacement). Ce qui n'est pas impossible. Procopio transcrit "del portamento". Nous adoptons comme elle l'interprétation de "port" (et non déplacement), au vu du reste du § où il est moins question de trajet que de maintient de soi en hauteur. </note> de toute la personne, laquelle est séparée des mesures musicales dites ci-dessus. Celle-ci mesure<note xml:id="note_f008_0001">Ndtr. Voir note Transcription annotée.</note> la terre et mesure l'air et celle-ci est celle qui [te] fait tenir le milieu de ton mouvement de la tête aux pieds, lequel n'est ni trop ni trop peu et [te] fait fuir les extrêmes suivant ce que lui a dit ci-dessus.</p>
@@ -3706,12 +3706,12 @@
 			</div>
 			<div>
 				<p><pb facs="#f009"/>pour fuir la tristesse et l'ennui, c'est donc une vertu. Mais ne savons-nous pas que la mesure fait partie de la prudence et appartient aux arts libéraux? Ne savons-nous pas que la mémoire est mère de la prudence, qui est acquise par longue expérience? Ne savons-nous pas que cette vertu fait partie de l'harmonie et de la musique ? Rappelant le sage Aristote au livre I qu'il est permis aux princes et aux monarques d'avoir leurs divertissements convenables et décents; concluant que l'opération du mouvement, en l'opérant à bonne fin, est aimable, recherchée et noble, en respect du fait qu'il est doté<note xml:id="note_f009_0001">Ndtrad. Il y a dans le texte italien confusion du sujet de cette phrase. Grammaticalement cela doit être « l’opération », d’où notre accord féminin ici « recherchée ». Néanmoins la phrase italienne (et le sens) semble indiquer qu’il s’agit en réalité du « mouvement » vu les accords des adjectifs et participes au masculin, d’où le rétablissement du masculin pour adoptato dont le sens exclu lui par contre avec l’ « opération »</note> de nombreuses parties. Et que par ta propre modération, galant<note xml:id="note_f009_0004">Ndtr. "galante": destinataire/lecteur du traité laissé (par négligence) ici, alors que partout ailleurs dans ce ms le terme est effacé.</note>, soit conduite cette singulière vertu.</p>
-				<p>8. Note maintenant que, pour t'exposer pleinement l'être de ce mouvement, l'auteur dit qu'il y a douze mouvements dans l'opération de cet art, desquels il en dégage neuf naturels et trois accidentels. Les neuf naturels sont opérés sur le plein et les trois accidentels sur le vide. Et le Philosophe disant bien que le vide ne peut exister, je dis "vide" le silence et "plein" le son; je dis "vide" entre un temps et l'autre, je dis "plein" sur le temps instantanément ; et par ce qui suit je te fais connaître la nature et les accidents<note xml:id="note_f009_0002">Ndtr. "Accidentia", dérivé d’un pluriel latin. En général dans le ms il est cependant utilisé pour un singulier (le plus souvent dans l'expression "par nature ou par accident"). Ici dans cette construction directe nous gardons le pluriel, jugeant qu'il s'agit des différents mouvements accidentels décrits dans le § suivant.</note> de ces mouvements.</p>
-				<p>9. Maintenant écoute et ouvre les yeux, [l'auteur] disant que les [mouvements] suivants sont tous naturels, à savoir: simple, double, <term>represa</term>, <term>continentia</term>, <term>mezzavolta</term>, <term>volta tonda</term>, <term>movimento</term>, saut; disant [aussi] que la nature en elle-même les opère tous nécessairement<note xml:id="note_f009_0003">Ntrad. La portée de l'adverbe est ambigue. Faut il l'associer au verbe "opera" (ce que nous faisons ici, au moyen de la virgule). Ou à "senza mesure"?</note>, sans mesure. Les trois par accident sont les suivants: <term>frapamento</term>, <term>scorsa</term> et <term>cambiamente</term> ; ces trois-là s'acquièrent par accident parce qu'ils ne sont pas nécessaires selon la nature.</p>
-				<p>10. Note que [l'auteur] dit que le double, la <term>represa</term> et la <term>reverentia</term> sont d'un temps; le simple, la <term>continentia</term>, la <term>mezzavolta</term>, le <term>movimento</term> et le saut sont d'un demi-temps; la <term>volta tonda</term> consiste en deux temps; et cela selon le vrai mouvement de <term>bassadanza</term>, mesuré majeur imparfait; concluant</p>
+				<p>8. Note maintenant que, pour t'exposer pleinement l'être de ce mouvement, lui dit qu'il y a douze mouvements dans l'opération de cet art, desquels il en dégage neuf naturels et trois accidentels. Les neuf naturels sont opérés sur le plein et les trois accidentels sur le vide. Et le Philosophe disant bien que le vide ne peut exister, je dis "vide" le silence et "plein" le son; je dis "vide" entre un temps et l'autre, je dis "plein" sur le temps instantanément ; et par ce qui suit je te fais connaître la nature et les accidents<note xml:id="note_f009_0002">Ndtr. "Accidentia", dérivé d’un pluriel latin. En général dans le ms il est cependant utilisé pour un singulier (le plus souvent dans l'expression "par nature ou par accident"). Ici dans cette construction directe nous gardons le pluriel, jugeant qu'il s'agit des différents mouvements accidentels décrits dans le § suivant.</note> de ces mouvements.</p>
+				<p>9. Maintenant écoute et ouvre les yeux, lui disant que les [mouvements] suivants sont tous naturels, à savoir: simple, double, <term>represa</term>, <term>continentia</term>, <term>mezzavolta</term>, <term>volta tonda</term>, <term>movimento</term>, saut; disant [aussi] que la nature en elle-même les opère tous nécessairement<note xml:id="note_f009_0003">Ntrad. La portée de l'adverbe est ambigue. Faut il l'associer au verbe "opera" (ce que nous faisons ici, au moyen de la virgule). Ou à "senza mesure"?</note>, sans mesure. Les trois par accident sont les suivants: <term>frapamento</term>, <term>scorsa</term> et <term>cambiamente</term> ; ces trois-là s'acquièrent par accident parce qu'ils ne sont pas nécessaires selon la nature.</p>
+				<p>10. Note que lui dit que le double, la <term>represa</term> et la <term>reverentia</term> sont d'un temps; le simple, la <term>continentia</term>, la <term>mezzavolta</term>, le <term>movimento</term> et le saut sont d'un demi-temps; la <term>volta tonda</term> consiste en deux temps; et cela selon le vrai mouvement de <term>bassadanza</term>, mesuré majeur imparfait; concluant</p>
 			</div>
 			<div>
-				<p><pb facs="#f010"/>que <term>frapamento</term>, <term>scorsa</term> et <term>scambiamento</term> sont d'un quart de temps, en en opérant toutefois qu'un seul par temps et pas plus. Et si, par intellect, tu étais doté de cette vertu, tu peux en mettre deux par temps, et en en mettant deux, chacun desdits [mouvements] contiendra un huitième de temps; disant toutefois que chacun des mouvements naturels doit avoir son ordre de mesures et de manières<note xml:id="note_f010_0001">Ndtr. "ordre de mesures et de manières": cela peut sembler sibyllin mais sera expliqué en détail plus bas aux §11 et 12</note>, te rappelant que ces trois mouvements lesquels s'acquièrent par accident, à savoir <term>frapamento</term>, <term>scorsa</term> et <term>scambiamento</term>, sont ceux qui donnent de la variété aux mouvements naturels et principalement aux suivants, à savoir le simple, le double, la <term>represa</term>, la <term>volta tonda</term>. Et note que le <term>frapamento</term> s'emploie plus que les autres, parce que dans tous les quatre nommés ci-dessus on l'emploie tout le temps, sauf quand tu fais une <term>mezzavolta</term> à la fin<note xml:id="note_f010_0002">Ndtr. ms. "in cavo" : Procopio: in cavo = al posto di (p.149, 2-3). Nous considérons "in cavo" une variation graphique de "in capo". Chorégraphiquement cela semble logique: si le frapamento est un genre de frappé dans le sol, son exécution à l'issue d'un double juste avant un demi tour est assez périlleuse</note> d'un double, tu peux utiliser la <term>scorsa</term>. Et note que le <term>cambiamento</term> ne s'utilise que dans les compositions de <term>bassadanze</term> comme tu le verras ensuite dans une de celles-ci qui est nommée <title type="work">Corona</title>; [l'auteur] disant qu'on ne pourra jamais trouver un excellent maître du métier qui n'opérerait pas la variété de la manière (ce qui est très difficile), tout en l'opérant toutefois toujours en même temps que la mesure, mesure à propos de laquelle nous ferons différentes démonstrations.</p>
+				<p><pb facs="#f010"/>que <term>frapamento</term>, <term>scorsa</term> et <term>scambiamento</term> sont d'un quart de temps, en en opérant toutefois qu'un seul par temps et pas plus. Et si, par intellect, tu étais doté de cette vertu, tu peux en mettre deux par temps, et en en mettant deux, chacun desdits [mouvements] contiendra un huitième de temps; disant toutefois que chacun des mouvements naturels doit avoir son ordre de mesures et de manières<note xml:id="note_f010_0001">Ndtr. "ordre de mesures et de manières": cela peut sembler sibyllin mais sera expliqué en détail plus bas aux §11 et 12</note>, te rappelant que ces trois mouvements lesquels s'acquièrent par accident, à savoir <term>frapamento</term>, <term>scorsa</term> et <term>scambiamento</term>, sont ceux qui donnent de la variété aux mouvements naturels et principalement aux suivants, à savoir le simple, le double, la <term>represa</term>, la <term>volta tonda</term>. Et note que le <term>frapamento</term> s'emploie plus que les autres, parce que dans tous les quatre nommés ci-dessus on l'emploie tout le temps, sauf quand tu fais une <term>mezzavolta</term> à la fin<note xml:id="note_f010_0002">Ndtr. ms. "in cavo" : Procopio: in cavo = al posto di (p.149, 2-3). Nous considérons "in cavo" une variation graphique de "in capo". Chorégraphiquement cela semble logique: si le frapamento est un genre de frappé dans le sol, son exécution à l'issue d'un double juste avant un demi tour est assez périlleuse</note> d'un double, tu peux utiliser la <term>scorsa</term>. Et note que le <term>cambiamento</term> ne s'utilise que dans les compositions de <term>bassadanze</term> comme tu le verras ensuite dans une de celles-ci qui est nommée <title type="work">Corona</title>; lui disant qu'on ne pourra jamais trouver un excellent maître du métier qui n'opérerait pas la variété de la manière (ce qui est très difficile), tout en l'opérant toutefois toujours en même temps que la mesure, mesure à propos de laquelle nous ferons différentes démonstrations.</p>
 				<p>11. Note et veuille, je te prie, ouvrir la vertu de [ton] intellect pour comprendre ce qu'est la mesure de mouvement et aussi comment les mouvements sont composés sur les mesures. La mesure générale, selon la musique ou le son ou le mouvement, consiste à mesurer le plein avec le vide, à mesurer le taire avec l'ouïr du son, à mesurer le mouvement du corps<note xml:id="note_f010_0003">Ndtrad. "movimento del corpo": sans doute comprendre comme "mouvement-ou déplacement- du haut du corps”, opposé ici au posé du pied. En ce sens il rejoint le "movimento", un des neuf pas naturels de Domenico, qui est un petit ébranlement du haut du corps</note> avec l'appui du pied; autrement on ne pourrait retrouver ni le début ni le milieu ni la fin de ce mouvement de danse. Et de cette mesure générale, on en tire quatre particulières. La première, laquelle est plus longue<note xml:id="note_f010_0004">Ndtrad. "larga". voir Glossaire.</note> que les autres, s'appelle du nom de <term>bassadanza</term>, de majeur imparfait. La deuxième mesure s'appelle <term>quadernaria</term>, de mineur imparfait, laquelle est, en <term>distance de temps</term> de temps, plus</p>
 			</div>
 			<div>
@@ -3734,11 +3734,11 @@
 				<p>Fin - <term>Bassadanza</term></p>
 			</div>
 			<div>
-				<p><pb facs="#f014"/>12. Note et écoute afin que tu ne me blâmes pas d'ignorance. T'avertissant que ceci est très subtil à comprendre, l'[auteur]<note xml:id="note_f014_0004">Ndtr. ms: "lui"</note> veut que tu connaisses et puisses intervertir toutes les mesures à ta manière de raison, par nature ou par accident. Saches par nature donner à chaque mesure son ordre [à partir] de sa <term>distance</term> à savoir de sa longueur et de sa rapidité de temps ; par accident, diviser toutes les mesures, à savoir de deux temps de <term>piva</term><note xml:id="note_f014_0003">Ndtr. "tempo de piva" (ou de bassadaza, saltarello...) cette formulation sera déclinée de différentes manières dans les § suivants. Ici il s'agit de la formulation "classique", raccourcie, pour désigner un "temps de mouvement" de piva (une unité chorégraphie qui lie une durée et un mouvement)</note> en faire un de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> deux temps de <term>piva</term>, et de deux temps de <term>saltarello</term> un de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> deux de <term>saltarello,</term> et d'un temps de <term>saltarello</term> un temps de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> un temps de <term>saltarello</term>. Saches aussi mettre la <term>quadernaria</term> dans la <term>bassadanza</term> et la <term>bassadanza</term> dans la <term>quadernaria</term>, le <term>saltarello</term> dans la <term>quadernaria</term> et la <term>quadernaria</term> dans le <term>saltarello</term>, mettre la <term>piva</term> avec la <term>quadernaria</term> et la <term>quadernaria</term> avec la <term>piva</term>. Autrement il est vain à tous ceux qui se mêlent de ce métier de vouloir être bons et meilleurs si leur intellect n'est pas capable de toutes ces opérations : parce qu'il est nécessaire aux praticiens d'avoir la mesure de toutes les mesures; et ceci est le premier fondement de ce métier, comme il est dit plus haut dans le chapitre trois. [L'auteur] voulant d'abord traiter de la mesure de <term>bassadanza</term>, laquelle est de majeur imparfait, combien de mesures on peut y opérer dans le mouvement corporel, lesquelles [de ces] mesures ont leur ordre par <term>distance</term> et [les]quelles n'ont pas leur ordre mais par accident, on peut les opérer grâce à l'intellect, comme il est dit ici plus haut.</p>
+				<p><pb facs="#f014"/>12. Note et écoute afin que tu ne me blâmes pas d'ignorance. T'avertissant que ceci est très subtil à comprendre, lui veut que tu connaisses et puisses intervertir toutes les mesures à ta manière de raison, par nature ou par accident. Saches par nature donner à chaque mesure son ordre [à partir] de sa <term>distance</term> à savoir de sa longueur et de sa rapidité de temps ; par accident, diviser toutes les mesures, à savoir de deux temps de <term>piva</term><note xml:id="note_f014_0003">Ndtr. "tempo de piva" (ou de bassadaza, saltarello...) cette formulation sera déclinée de différentes manières dans les § suivants. Ici il s'agit de la formulation "classique", raccourcie, pour désigner un "temps de mouvement" de piva (une unité chorégraphie qui lie une durée et un mouvement)</note> en faire un de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> deux temps de <term>piva</term>, et de deux temps de <term>saltarello</term> un de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> deux de <term>saltarello,</term> et d'un temps de <term>saltarello</term> un temps de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> un temps de <term>saltarello</term>. Saches aussi mettre la <term>quadernaria</term> dans la <term>bassadanza</term> et la <term>bassadanza</term> dans la <term>quadernaria</term>, le <term>saltarello</term> dans la <term>quadernaria</term> et la <term>quadernaria</term> dans le <term>saltarello</term>, mettre la <term>piva</term> avec la <term>quadernaria</term> et la <term>quadernaria</term> avec la <term>piva</term>. Autrement il est vain à tous ceux qui se mêlent de ce métier de vouloir être bons et meilleurs si leur intellect n'est pas capable de toutes ces opérations : parce qu'il est nécessaire aux praticiens d'avoir la mesure de toutes les mesures; et ceci est le premier fondement de ce métier, comme il est dit plus haut dans le chapitre trois. Lui voulant d'abord traiter de la mesure de <term>bassadanza</term>, laquelle est de majeur imparfait, combien de mesures on peut y opérer dans le mouvement corporel, lesquelles [de ces] mesures ont leur ordre par <term>distance</term> et [les]quelles n'ont pas leur ordre mais par accident, on peut les opérer grâce à l'intellect, comme il est dit ici plus haut.</p>
 				<p>13. Note que la <term>bassadanza</term>, dis-je, qui est de majeur imparfait, peut se danser en cinq modes. Des cinq, deux ont leur ordre pour le mouvement [issu] de <note xml:id="note_f014_0001">Ndtrad. "per motto de": trad. conjecturelle. Construction de phrase alambiquée dans le ms. , nous ajoutons le "issu" dans l'idée que le "de" indique ici l'origine, ce qui est possible (dérivé du latin)</note> la division du temps; les trois autres, par accident, l'intellect peut les diviser et les danser. Mais ces trois autres mouvements<note xml:id="note_f014_0002">Il s’agit des types de mouvement relatifs à telle ou telle mesure ; le § commence en parlant des 5 modes (ou manières) de danser la mesure de bassadanza (modi cinque), et se poursuit en parlant de leur actualisation en 5 mouvements concrets (5 motti).</note> sont plus difficiles que les deux susdits puisqu'il faut</p>
 			</div>
 			<div>
-				<p><pb facs="#f015"/>mettre une grande rapidité et lenteur à [l'exécution de] ces mouvements qui n'ont pas leur ordre parce que l'intellect les tire en dehors de leur être. Et note que, des deux qui ont leur ordre de mouvement de danse, le premier ordre de mouvement est son propre être, à savoir que la <term>bassadanza</term> est de majeur imparfait, ceci ne peut se nier; le second ordre de mouvement est la mesure de mineur parfait, laquelle est la <term>piva</term>. Et note, comme dit plus haut dans le chapitre XI, que la mesure de <term>piva</term> diminue de trois sixièmes la <term>bassadanza</term>, [soit] de moitié. Si tu divisais la mesure de la <term>bassadanza</term>en moitié, mettant deux temps de <term>piva</term> dans un de <term>bassadanza</term>, tu retrouverais ton ordre de mouvement, et je te le prouve : qu'un temps de <term>piva</term> soit un double, mets donc deux de ces doubles dans un de <term>bassadanza</term>, tu retrouveras exactement ton mouvement; [l'auteur] disant en avoir fait grande expérience, laquelle produit l'élection. Et note que je veux définir les trois autres mouvements, lesquels sont difficiles parce qu'ils n'ont pas leur ordre. Le premier, appelé <term>mouvement <term>quadernario</term></term> peut se danser sur la <term>bassadanza</term>, lequel <term>mouvement quadernario</term> consiste, dans son accomplissement, en un double accompagné d'un <term>frapamento</term> en un temps. Et tu peux, <term>galant</term>, mettre ce mouvement dans un <term>temps de <term>bassadanza</term></term> mais il sera plutôt un petit peu<note xml:id="note_f015_0001">"Alquanto un poco" : redondant</note> lent : comme je dis plus haut dans le chapitre XI, la <term>quadernaria</term> est plus courte d'un sixième que la <term>bassadanza</term>. Mais pour éloigner tous les doutes, note que ce <term>mouvement quadernario</term>, même si je dis qu'il sera assez lent, à toi il paraîtra rapide : parce qu'un <term>temps de bassadanza</term> a seulement un double naturellement, et celui-ci a un double et un <term>frapamento</term>, et par conséquent il te paraît plus rapide. Mais je veux te montrer qu'il sera lent : vas et fais un double de <term>bassadanza</term>, et fais-y un et deux <term>frappamenti</term>, tu verras que le <term>mouvement quadernario</term> sera plutôt lent ; te prévenant que le <term>frapamento</term> de la <term>quadernaria</term>, en le posant sur la mesure de la <term>bassadanza</term> se fait sur le plein, et celui de la <term>bassadanza</term>, à savoir le <term>frapamento</term>, se fait sur le vide<note xml:id="note_f015_0002" type="choreography">ceci donne une variante de l'explication du §11: le frapamento (qui se rencontre donc aussi dans la bassadanza, contrairement à ce qui semble dit quelques lignes plus haut), serait un mouvement vers le haut, une sorte de prise d'élan en marquant le pied dans le sol suivi petit saut. Dans la bassadanza la prise d'appui suivi du mouvement en haut se ferait dans le vide (sur le "et"avant le temps), dans la quadernaria, sur le temps.</note>, et ceci différencie l'une et l'autre. Et tu as le premier mouvement difficile. Le deuxième</p>
+				<p><pb facs="#f015"/>mettre une grande rapidité et lenteur à [l'exécution de] ces mouvements qui n'ont pas leur ordre parce que l'intellect les tire en dehors de leur être. Et note que, des deux qui ont leur ordre de mouvement de danse, le premier ordre de mouvement est son propre être, à savoir que la <term>bassadanza</term> est de majeur imparfait, ceci ne peut se nier; le second ordre de mouvement est la mesure de mineur parfait, laquelle est la <term>piva</term>. Et note, comme dit plus haut dans le chapitre XI, que la mesure de <term>piva</term> diminue de trois sixièmes la <term>bassadanza</term>, [soit] de moitié. Si tu divisais la mesure de la <term>bassadanza</term>en moitié, mettant deux temps de <term>piva</term> dans un de <term>bassadanza</term>, tu retrouverais ton ordre de mouvement, et je te le prouve : qu'un temps de <term>piva</term> soit un double, mets donc deux de ces doubles dans un de <term>bassadanza</term>, tu retrouveras exactement ton mouvement; lui disant en avoir fait grande expérience, laquelle produit l'élection. Et note que je veux définir les trois autres mouvements, lesquels sont difficiles parce qu'ils n'ont pas leur ordre. Le premier, appelé <term>mouvement <term>quadernario</term></term> peut se danser sur la <term>bassadanza</term>, lequel <term>mouvement quadernario</term> consiste, dans son accomplissement, en un double accompagné d'un <term>frapamento</term> en un temps. Et tu peux, <term>galant</term>, mettre ce mouvement dans un <term>temps de <term>bassadanza</term></term> mais il sera plutôt un petit peu<note xml:id="note_f015_0001">"Alquanto un poco" : redondant</note> lent : comme je dis plus haut dans le chapitre XI, la <term>quadernaria</term> est plus courte d'un sixième que la <term>bassadanza</term>. Mais pour éloigner tous les doutes, note que ce <term>mouvement quadernario</term>, même si je dis qu'il sera assez lent, à toi il paraîtra rapide : parce qu'un <term>temps de bassadanza</term> a seulement un double naturellement, et celui-ci a un double et un <term>frapamento</term>, et par conséquent il te paraît plus rapide. Mais je veux te montrer qu'il sera lent : vas et fais un double de <term>bassadanza</term>, et fais-y un et deux <term>frappamenti</term>, tu verras que le <term>mouvement quadernario</term> sera plutôt lent ; te prévenant que le <term>frapamento</term> de la <term>quadernaria</term>, en le posant sur la mesure de la <term>bassadanza</term> se fait sur le plein, et celui de la <term>bassadanza</term>, à savoir le <term>frapamento</term>, se fait sur le vide<note xml:id="note_f015_0002" type="choreography">ceci donne une variante de l'explication du §11: le frapamento (qui se rencontre donc aussi dans la bassadanza, contrairement à ce qui semble dit quelques lignes plus haut), serait un mouvement vers le haut, une sorte de prise d'élan en marquant le pied dans le sol suivi petit saut. Dans la bassadanza la prise d'appui suivi du mouvement en haut se ferait dans le vide (sur le "et"avant le temps), dans la quadernaria, sur le temps.</note>, et ceci différencie l'une et l'autre. Et tu as le premier mouvement difficile. Le deuxième</p>
 			</div>
 			<div>
 				<p><pb facs="#f016"/>mouvement difficile est que tu peux danser en deux modes le mouvement de <term>saltarello</term> sur la <term>bassadanza</term>. Le premier est que tu peux mettre un temps de <term>saltarello</term> dans un de <term>bassadanza</term>, mais le <term>saltarello</term> sera lent, parce que je dis plus haut dans le chapitre XI que le <term>saltarello</term> est plus court d'un tiers que la <term>bassadanza</term>, par conséquent en posant un temps de <term>saltarello</term> dans un de <term>bassadanza</term> il sera lent ; et c'est difficile à faire mais de grand intellect. Le second mode pour danser le <term>saltarello</term> sur la <term>bassadanza</term> est que tu peux mettre deux temps de <term>saltarello</term> dans un de <term>bassadanza</term>, mais en en posant deux ils seront très pressés, parce que je dis plus haut que la <term>piva</term> est la moitié de la <term>bassadanza</term>et le <term>saltarello</term> est plus lent que la piva d'un sixième, donc en posant deux temps de <term>saltarello</term> dans un de <term>bassadanza</term>, ils seront très rapides ; mais c'est d'un aimable intellect de savoir le faire. Et tu as le cinquième mode qui peut se danser sur la <term>bassadanza</term>. Il reste donc à traiter par combien de mouvements on peut danser la <term>quadernaria</term>.</p>
