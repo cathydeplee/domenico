@@ -1271,73 +1271,73 @@
 			<notatedMusic facs="#f036-zone-1">
 				<graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b7200356s/f37/621,949,3227,1749/500,/0/native.jpg"/>
 			</notatedMusic>
-			<line rend="indent(2)"><handShift new="#mainC"/>Anello a balo, e va homini dui e done doe</line>
-			<line rend="indent">Mprima fano diti homeni e done moti oto di saltarelo</line>
-			<line>in mexura de piva, andagando in ciope doe large l'una da l'altra</line>
-			<line>per spacio de pasi quatro, e in c[ap]o de diti tienpi li homeni lasa le</line>
-			<line>done rimanendo in quadro, zoè che cascaduno de loro se guardi</line>
-			<line>ne lo volto, e cosi le done afirmandose.</line>
-			<line><handShift new="#mainA"/>Nota che tutti dui li homini in instante fano uno movimento</line>
-			<line>e le done ge rispondeno como uno altro poi li homini vano l'uno</line>
-			<line>contra di l'altro fazando tempi dui de saltarello comenzando col</line>
-			<line>pè sinistro finiendo cum lo drito cum mezavolta suso dicto pè ri-</line>
-			<line>trovandose haver cambiato posta, afirmandose. Poi le done fano</line>
-			<line>uno movimento, e li homini li respondeno como uno altro, scambi-</line>
-			<line>andose poi dicte done per quello modo feçeno li homini, aferm-</line>
+			<line rend="indent(2)"><handShift new="#mainC"/>Anello abalo, e ua homini dui e done doe</line>
+			<line rend="indent">Mprima fano diti homeni edone moti oto di saltarelo</line>
+			<line>in mexura de piva, andagando in ciope doe, large luna dalaltra</line>
+			<line>p<seg><expan>er</expan></seg> spacio de pasi quatro, e in co de diti tienpi li homeni lasa le</line>
+			<line>done rimanendo in quadro, zoe che cascaduno de loro se guardi</line>
+			<line>ne lo uolto, e cosi le done afirmandose.</line>
+			<line><handShift new="#mainA"/>Nota che tutti dui li homini in instante fano uno mouimento</line>
+			<line>e le done ge rispondeno como uno altro : poi li homini uano l'uno</line>
+			<line>contra di laltro fazando tempi dui de saltarello comenzando col</line>
+			<line>pe sinistro finiendo cum lo drito cum mezavolta suso dicto pe, ri-</line>
+			<line>trouandose haver cambiato posta afirmandose : poi le done fano</line>
+			<line>uno mouimento e li homini li respondeno como uno altro : scambi-</line>
+			<line>andose poi dicte done p<seg><expan>er</expan></seg> quello modo feçeno li homini aferm-</line>
 			<line>andose.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che li homini fano uno movimento, e le done</line>
-			<line>ge rispondeno como uno altro. Poscia , li homini dano una volta</line>
-			<line>tonda ne li logi suoi, dove consiste uno dopio, afirmandose. Le</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che li homini fano uno mouimento, e le done</line>
+			<line>ge rispondeno como uno altro; possa li homini dano una uolta</line>
+			<line>tonda neli logi suoi, dove consiste uno dopio; afirmandose : Le</line>
 			<line>done fano uno movimento rispondandoge li homini como uno</line>
 		</surface>
 		<surface facs="#f037">
-			<line>altro, facendo dicte done la simel volta che feceno li homini, afir-</line>
+			<line>altro, facendo dicte done la simel volta ch<seg><expan>e</expan></seg> feceno li homini, afir-</line>
 			<line>mandose.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Ancora nota che li homini fano tempi quatro de piva movandose</line>
-			<line>suso lo lato drito andagando de drieto a le done scambiando</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Ancora nota ch<seg><expan>e</expan></seg> li homini fano tempi quatro de piva moua<seg><expan>n</expan></seg>dose</line>
+			<line>suso lo lato drito andagando dedrieto a le done scambiando</line>
 			<line>posta afirmandose, e le done li respondeno cum lo simele scambi-</line>
-			<line>ando posta e afirmandose.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che li homini fano uno movimento e le done li rispon-</line>
-			<line>deno como uno altro, fazando li homini pur uno altro movimento</line>
-			<line>rispondandoge le done como uno altro, facendo dicti homini</line>
-			<line>una ripresa sul canto drito , pigliando le lor done per mano</line>
-			<line>como de prima et è finito.</line>
+			<line>ando posta, e afirmandose.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che li homini fano uno mouimento e le done li rispon-</line>
+			<line>deno como uno altro ; fazando li homini pur uno altro movim<seg><expan>en</expan></seg>to</line>
+			<line>./. rispondandoge le done como uno altro, facendo dicti homini <metamark function="fill">y</metamark></line>
+			<line>una ripresa sul canto drito , pigliando lelor done p<seg><expan>er</expan></seg> mano</line>
+			<line>como de prima et, e finito.</line>
 			<line rend="indent(3)"><handShift new="#mainC"/>Marchexana <del rend="underlined">a ballo</del> in canto</line>
 			<notatedMusic facs="#f037-zone-1">
 				<graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b7200356s/f38/1320,2570,3113,1393/500,/0/native.jpg"/>
 			</notatedMusic>
-			<line rend="indent(3)">Marchexana a ballo, e va in uno homo e una dona</line>
+			<line rend="indent(3)">March<seg><expan>e</expan></seg>xana a ballo, e ua in uno homo e una dona</line>
 			<line rend="indent">Mprima fano a mano tienpi oto de <add place="above">saltarelo</add> mexura quadernaria come-</line>
-			<line>nça<add place="top">n</add>do cun lo pè sinistro afirmandose la dona. E lo homo va in-</line>
-			<line>anti cun frapaminti tri de piedi suxo el pè sinistro et uno tempo</line>
-			<line>di saltarelo facando fine cun lo pè drito. Poi la dona sie<del rend="strikethrough">g</del>que</line>
-			<line>dito homo cun quello medesmo, afermandosse apreso lui.</line>
-			<line>Ora nota che el sa a fare tienpi XII e mezo de basadanza zoe</line>
+			<line>nça<add place="top">n</add>do cun lo pè sinistro afirmandose la dona. E lo homo va in</line>
+			<line>anti cun frapaminti tri de piedi suxo el pe sinistro et uno te<seg><expan>m</expan></seg>po</line>
+			<line>disaltarelo facando fine cun lo pe drito, poi la dona sie<del rend="strikethrough">g</del>que</line>
+			<line>dito homo cun quello medesmo afermandosse ap<seg><expan>re</expan></seg>eso lui.</line>
+			<line>Ora nota ch<seg><expan>e</expan></seg> el sa a fare tienpi XII e mezo de basadanza zoe</line>
 		</surface>
 		<surface facs="#f038">
-			<line>che lo homo e la dona se pigliano per man façando reprexe doe co-</line>
-			<line>mencando su lo pè sinistro. Poi se lasano per la mano, piglian-</line>
-			<line>dose per la man drita facendo pasi dui sienpi e uno dopio come-</line>
-			<line>ncando cun lo pede sinistro e finendo cun dito pè andagando d'in-</line>
-			<line>torno, lasendose per dita man<metamark function="delimitation" target="#sic_pigliandosif_17r"> / </metamark><seg><sic xml:id="sic_pigliandosif_17r" resp="relecteur XVe">e pigliandose par la sinistra</sic></seg> <metamark function="delimitation" target="#sic_pigliandosif_17r">/ </metamark>facendo</line>
+			<line>che lo homo e la dona se pigliano p<seg><expan>er</expan></seg> man façando reprexe doe co-</line>
+			<line>mencando su lo pe sinistro, poi se lasano p<seg><expan>er</expan></seg> la mano, piglian-</line>
+			<line>dose p<seg><expan>er</expan></seg> la man drita facendo pasi dui sienpi e uno dopio come-</line>
+			<line>ncando cun lo pede sinistro e finendo cu<seg><expan>n</expan></seg> dito pe andagando din-</line>
+			<line>torno, lasendose p<seg><expan>er</expan></seg> dita man<metamark function="delimitation" target="#sic_pigliandosif_17r"> / </metamark><seg><sic xml:id="sic_pigliandosif_17r" resp="relecteur XVe">e pigliandose par la sinistra</sic></seg> <metamark function="delimitation" target="#sic_pigliandosif_17r">/ </metamark>facendo</line>
 			<line>una reprexa su lo pede drito, e <metamark target="#sic_pigliandosif_17r" function="insertion">/</metamark> pasi dui sienpi e uno dopio com-</line>
-			<line>encando cun lo pede sinistro, andagando pure a l'intorno, e lasen-</line>
-			<line>dose per la man, facendo paso uno senpio, zoè lo homo a la via dr-</line>
-			<line>ita e la dona a la via de drieto facendo pure al cuntrario</line>
-			<line>l'uno de l'altro dupii dui comencando cun lo pè sinistro dagan-</line>
-			<line>do una meza volta suxo lo lato drito per guardarse nel volto facen-</line>
+			<line>encando cun lo pede sinistro, andagando pure alintorno, e lasen-</line>
+			<line>dose per la man, facendo paso uno senpio, zoe lo homo a la uia dr-</line>
+			<line>ita e la dona a la via de drieto facendo pure alcuntrario</line>
+			<line>luno de laltro dupij dui comencando cun lo pe sinistro dagan-</line>
+			<line>do una meza volta suxo lo lato drito p<seg><expan>er</expan></seg> guardarse nel uolto face<seg><expan>n</expan></seg>-</line>
 			<line>do reprexe doe e cuntinentie doe comencando cun lo pede</line>
 			<line>sinistro firmandose.</line>
 			<line>Ora nota che questa sie mexura quadernaria zoè che l'homo fa uno</line>
 			<line>movimento ne lo suo luogo, la dona ge risponde cun uno altro</line>
-			<line>facendo poi tuti dui in uno instante uno dopio su lo pè sinistro</line>
-			<line>a lo incuntro l'uno a l'altro, afirmandosse. Poi la dona fa uno</line>
-			<line>movimento, l'homo gie risponde cun uno altro, andagandose pure</line>
-			<line>a l'incuntro cun uno dopio suxo el pè sinistro, ritrovandose apre-</line>
-			<line>so e volto cun volto, zoè la dona da lo lato drito de l'homo, facen-</line>
-			<line>do tuti dui in uno in instante uno dopio su lo pè sinistro <metamark target="#add_a_lintorno_f17r" function="insertion">/</metamark><add place="above" xml:id="add_a_lintorno_f17r">a l'intorno</add>, saltando</line>
-			<line>su lo drito facendo una posada, et è fine, ritrovandosse esser</line>
-			<line>dito homo e dona a lato a lato chome nel principio de la danza.</line>
+			<line>facendo poi tuti dui in uno instante uno dopio su lo pè sinist<seg><expan>r</expan></seg>o</line>
+			<line>alo in cuntro luno a laltro, afirmandosse; poi la dona fa uno</line>
+			<line>movimento, l'homo gie risponde cun uno altro, andagandose pu<seg><expan>r</expan></seg>e</line>
+			<line>alincuntro cun uno dopio suxo el pe sinistro, ritrovandose apre-</line>
+			<line>so e volto cun uolto, zoe la dona da lo lato drito de lhomo, face<seg><expan>n</expan></seg>-</line>
+			<line>do tuti dui i<seg><expan>n</expan></seg> uno in i<seg><expan>n</expan></seg>stante uno dopio su lo pè sinistro <metamark target="#add_a_lintorno_f17r" function="insertion">/</metamark><add place="above" xml:id="add_a_lintorno_f17r">a l'intorno</add>, saltando</line>
+			<line>su lo drito facendo una posada; et e fine, ritrovandosse es<seg><expan>ser</expan></seg></line>
+			<line>dito homo e dona alato alato chome nel principio de la danza.</line>
 			<line><lb/></line>
 			<line rend="indent(3)">Iupiter in canto a sonare</line>
 			<notatedMusic facs="#f038-zone-1">
@@ -1348,77 +1348,77 @@
 			<notatedMusic facs="#f039-zone-1">
 				<graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b7200356s/f40/1368,765,3019,941/500,/0/native.jpg"/>
 			</notatedMusic>
-			<line rend="indent(2)">Iupiter a balo e va in homeni dui e una dona</line>
-			<line rend="indent"><handShift new="#mainA"/>Mprima va uno de li homini inanti e la dona li va driedo</line>
-			<line>e l'altro homo va driedo a la dona andagando largi l'uno da l'altro</line>
-			<line>a drito filo passi tri.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che tutti inseme a la fila fanno tempi tri de <add place="above">moto</add> <del>saltarello</del> in</line>
-			<line>mexura quadernaria fazando dicti tri tempi cum passi tri et uno</line>
-			<line>afrapamento uno poco in traverso, comenzando dal pè sinistro, e poi</line>
+			<line rend="indent(2)">Iupiter abalo eua in homeni dui e una dona</line>
+			<line rend="indent"><handShift new="#mainA"/>Mprima va uno de li homini inanti e la dona li ua driedo <metamark function="fill">y</metamark></line>
+			<line>e laltro homo va driedo a la dona andagando largi luno dalaltro</line>
+			<line>adrito filo passi tri.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che tutti inseme a la fila fanno tempi tri de <add place="above">moto</add> <del>saltarello</del> i<seg><expan>n</expan></seg></line>
+			<line>mexura quadernaria fazando dicti tri tempi cu<seg><expan>m</expan></seg> passi tri et uno</line>
+			<line>afrapamento uno poco in traverso, comenzando dal pe sinistro, e poi</line>
 			<line>tutti tri inseme dano una volta tonda de bassadanza in lo luogo suo</line>
-			<line>mede<add place="above"><sic>m</sic></add>mo donde li consiste passi dui sempii et una represa de tempi</line>
-			<line>dui, e tutta questa parte sopradicta se <add place="top">fa</add> due volte in compagnia.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che l'homo che inanti<handShift new="#mainC"/> si retorna indriedo cun uno</line>
-			<line>dopio comenzando dal pè drito, piando la man drita de la dona e</line>
-			<line>andagando ne la posta soa, et in quelo instante, la dita dona va</line>
-			<line>ne la posta de lo dito homo cun uno dopio su lo pè drito afi-</line>
-			<line>rmandose. Poi tuti dui li homeni se moveno andagandose a lo</line>
-			<line>incuntro cun uno dopio su lo pè sinistro, pigliandose per la man si-</line>
-			<line>nistra chanbiando posta, riservando che quelo che ariva de dr-</line>
-			<line>ie dà una meza volta afirmandose, e quello che è in mezo</line>
-			<line>e la dona che è in anti, se moveno tuti dui fazando la dona</line>
-			<line>dopio uno in drieto cun lo pè drito e tocando la man drita a lo homo</line>
-			<line>de mezo e ritornando ne lo suo luogo de prima, e l'homo di mezo</line>
+			<line>mede<add place="above"><sic>m</sic></add>mo donde li consiste passi dui sempij et una rep<seg><expan>re</expan></seg>sa de te<seg><expan>m</expan></seg>pi</line>
+			<line>dui, e tutta questa parte sopradicta se <add place="top">fa</add> due uolte in compagnia.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che lhomo che inanti<handShift new="#mainC"/> si retorna indriedo cun uno</line>
+			<line>dopio comenzando dal pe drito, piando la man drita de la dona, e</line>
+			<line>andagando ne la posta soa, et in quelo instante, la dita dona ua</line>
+			<line>ne la posta de lo dito homo cun uno dopio su lo pe drito afi-</line>
+			<line>rmandose./ poi tuti dui li homeni se moueno andagandose a lo</line>
+			<line>incuntro cun uno dopio su lo pè sinistro, pigliandose p<seg><expan>er</expan></seg> la man si-</line>
+			<line>nistra chanbiando posta, riseruando che quelo ch<seg><expan>e</expan></seg> ariva de dr-</line>
+			<line>ie da una meza volta afirmandose; e quello che e in mezo</line>
+			<line>e la dona che e in anti, se moueno tuti dui fazando la dona</line>
+			<line>dopio uno in drieto cun lo pè drito e tocando la man drita a lo ho<seg><expan>mo</expan></seg></line>
+			<line>de mezo e ritornando ne lo suo luogo de prima./ e lhomo di mezo</line>
 			<line>in quelo instante pasa inanti a la dona cun uno dopio su lo pede</line>
 			<line>drito tocando la man drita a dita dona, ritrovandose denanti</line>
-			<line>e fazando tuti tri inseme pasi dui sienpi et uno dopio a la fila in-</line>
-			<line>anti comenzando cun lo pè sinistro, e fase questa parte volte doe</line>
+			<line>e fazando tuti tri inseme pasi dui sienpi et uno dopio a la fila in</line>
+			<line>anti comenzando cun lo pè sinistro; e fase questa parte volte doe</line>
 		</surface>
 		<surface facs="#f040">
-			<line>dunde gie cunsiste tienpi diexe de basadanza zoè cinque per volta</line>
-			<line>ritrovandose tuti tri a le poste soe de prima in l'ultima volta.</line>
-			<line>Nota che poi se fano tienpi nove de piva, butandose tuti su lo pè</line>
-			<line>drito dagando l'homo denanti meza volta ne lo vuodo e fazan-</line>
-			<line>do dupii dui presto su lo pede sinistro andagando per mezo a la dona</line>
-			<line>e l'homo che ge erano de drie, e in questo instanti dita dona e ho-</line>
-			<line>mo de drie vagino inanti zoè la dona dupii dui e l'homo dupii IIII</line>
-			<line>su lo pede sinistro, e ritrovandose l'homo de prima de rieto dagando</line>
-			<line>una meza volta su lo lato sinistro, butandose su lo pede drito seq-</line>
-			<line>uendo l'altro homo cun dupii dui su lo pede sinistro et in inst-</line>
-			<line>ante la dona dà una mezavolta su lo lato sinistro butandose</line>
-			<line>su lo pede drito tornando in drie per mezo li homeni cun dupii dui</line>
-			<line>su lo pede sinistro dagando pure un altra meza volta simele a l'a-</line>
-			<line>ltra sequendo l'homo che ge denanti cun altri dui dupii suxo di-</line>
-			<line>to pede e rimanendo in mezo diti homeni ricordandote che l'homo</line>
+			<line>dunde gie cunsiste tienpi diexe de basadanza zoè cinque p<seg><expan>er</expan></seg> uolta</line>
+			<line>ritrovandose tuti tri aleposte soe de prima in lultima volta.</line>
+			<line>Nota ch<seg><expan>e</expan></seg> poi se fano tienpi nove de piva butandose tuti su lo pe</line>
+			<line>drito dagando lhomo denanti meza volta ne lo vuodo e fazan-</line>
+			<line>do dupii dui presto su lo pede sinistro andagando per mezo a la do<seg><expan>n</expan></seg>a</line>
+			<line>e lhomo ch<seg><expan>e</expan></seg> ge erano de drie, e in questo instanti dita dona e ho<seg><expan>mo</expan></seg></line>
+			<line> de drie uagino inanti zoe la dona dupii dui e l'homo dupii iiij</line>
+			<line>su lo pede sinistro, e ritrova<seg><expan>n</expan></seg>dose lhomo de prima de rieto dagando</line>
+			<line>una meza uolta su lo lato sinistro butandose su lo pede drito seq-</line>
+			<line>uendo laltro homo cun dupii dui su lo pede sinistro, et in inst-</line>
+			<line>ante la dona da una mezavolta su lo lato sinistro butandose</line>
+			<line>su lo pede drito tornando in drie per mezo li homeni cun dupij dui</line>
+			<line>su lo pede sinistro dagando pure un altra meza volta simele ala</line>
+			<line>ltra sequendo lhomo ch<seg><expan>e</expan></seg> ge denanti cun altri dui dupij suxo di-</line>
+			<line>to pede e rimanendo in mezo diti homeni ricorda<seg><expan>n</expan></seg>dote che l'homo</line>
 			<line>antedito va inanti a dita dona cun altri dui dupii ritrovandose</line>
-			<line>denanti. E l'homo che era de rieto che se retrova al presente denanti</line>
-			<line>dà una meza volta su lo lato stanco, butandose su lo pè drito</line>
-			<line>e tornando in drie cun dupii dui su lo pede sinistro per mezo dito</line>
-			<line>homo e dita dona dagando una meza volta su lo lato sinistro</line>
-			<line>afirmanose ne lo luogo so de drie.<handShift new="#mainA"/> E nota che tutta questa</line>
-			<line>parte sopradicta se fa per questo modo cioè l'homo denanti fa dupii dui</line>
-			<line>indrieto e quatro inanti e la dona ne fa dui inanti e dui indreto</line>
-			<line>e dui inanti e l'homo de drieto ne fa quatro inanti e dui indrieto</line>
-			<line>fazandoli tutti in uno instante e andagando cadauno per mezo loro una</line>
-			<line>volta, ritrovandose ne le poste loro de prima.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che se fa tempi quatro de saltarello e dui de bassadanza</line>
-			<line>cioè fanno tutti inseme a la fila tempi dui de saltarello inanti co-</line>
-			<line>menzando col pè sinistro poi se aferma la dona. Et l'homo ch'è de-</line>
+			<line>denanti. E lhomo che era de rieto che se retroua al p<seg><expan>re</expan></seg>sente denanti</line>
+			<line>da una meza volta su lo lato stanco, butandose su lo pe drito</line>
+			<line>e tornando in drie cun dupii dui su lo pede sinistro p<seg><expan>er</expan></seg> mezo dito</line>
+			<line>homo e dita dona dagando una meza volta su lo lato sinist<seg><expan>r</expan></seg>o</line>
+			<line>afirmanose ne lo luogo so de drie.<handShift new="#mainA"/> /. E nota che tutta questa</line>
+			<line>parte sopradicta se fa p<seg><expan>er</expan></seg> questo modo, cioe lhomo denanti fa dupij dui</line>
+			<line>indrieto, e quatro inanti, e la dona ne fa dui inanti e dui indreto</line>
+			<line>e dui inanti, e l'homo de drieto ne fa quatro inanti e dui indrieto; <metamark function="fill">y</metamark></line>
+			<line>fazandoli tutti in uno instante e andagando cadauno p<seg><expan>er</expan></seg> mezo loro una</line>
+			<line>volta, ritrouandose ne le poste loro de prima.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che se fa tempi quatro de saltarello e dui de bassadanza,</line>
+			<line>cioe fanno tutti inseme a la fila tempi dui de saltarello inanti co-</line>
+			<line>menzando col pe sinistro, poi se aferma la dona : Et lhomo ch<seg><expan>e</expan></seg>e de-</line>
 			<line>nanti dà una mezavolta in lo segondo boto de dicto saltarello fazandone</line>
-			<line>dui altri indrieto uno equale a la mane drita de la dona e l'altro</line>
+			<line>dui altri indrieto, uno equale a la mane drita de la dona e laltro</line>
 		</surface>
 		<surface facs="#f041">
-			<line>ne la posta del compagno, et in quello instante el dicto suo compagno</line>
-			<line>ne fa dui inanti uno equale a la mane sinistra de la dona e l'altro</line>
-			<line>ne la posta del compagno suo, e afermanse tutti dui dicti hommi,</line>
-			<line>poi la dona dà una volta tonda de bassedanza, comenzando cun lo pè</line>
-			<line>drito. E fasse dicta parte volte due ritrovandosse cadauno a le</line>
+			<line>ne la posta del compagno, et inquello instante el dicto suo compagno</line>
+			<line>ne fa dui inanti, uno equale a la mane sinistra de la dona elaltro</line>
+			<line>ne la posta del compagno suo; e afermanse tutti dui dicti homini</line>
+			<line>poi la dona da una volta tonda de bassedanza, comenzando cun lo pe</line>
+			<line>drito // e fasse dicta parte volte due ritrovandosse cadauno a le</line>
 			<line>suo poste como de prima.</line>
-			<line>Nota che el primo homo dà una mezavolta sul lado <del rend="strikethrough">primo</del> drieto tocando</line>
-			<line>la mane drita a la dona e la dona a lui como una riverentia sul</line>
-			<line>pè sinistro poi la dona se volta sul la<seg><sic>c</sic></seg>to drito tocando la mane y</line>
-			<line>a l'homo de drieto, e l'homo a lei per quello modo che feze cun l'altro</line>
-			<line>poi l'homo denanti e dicta dona dano una mezavolta ritornando</line>
+			<line>Nota che el primo homo da una mezavolta sul lado <del rend="strikethrough">primo</del> drieto toca<seg><expan>n</expan></seg>do</line>
+			<line>la mane drita a la dona, e la dona a lui como una riuerentia sul</line>
+			<line>pe sinistro, poi la dona se volta sul lacto drito tocando la mane <metamark function="fill">y</metamark></line>
+			<line>a lhomo de drieto, e lhomo alei p<seg><expan>er</expan></seg> quello modo che feze cun laltro</line>
+			<line><metamark function="sequence"><sic>//</sic></metamark>poi lhomo denanti, e dicta dona dano una mezavolta ritornando</line>
 			<line>ne li luogi sui primi et è fine.</line>
 			<line rend="indent(3)"><handShift new="#mainC"/>La fia guilmin in canto</line>
 			<notatedMusic facs="#f041-zone-1">
@@ -1429,63 +1429,63 @@
 			<notatedMusic facs="#f042-zone-1">
 				<graphic url="https://gallica.bnf.fr/iiif/ark:/12148/btv1b7200356s/f43/542,1103,3026,571/500,/0/native.jpg"/>
 			</notatedMusic>
-			<line rend="indent"><handShift new="#mainA"/>Questa è una dança chiamata la fiaguielmina laquale foe</line>
-			<line rend="indent">facta el canto suo in franza e suzo dicto canto messer domenego</line>
-			<line>gli fece <del rend="strikethrough">canti</del> <add place="above">balli </add>dui de liquali questo ne uno e va im persone quatro in</line>
-			<line>chiope due, cioè uno homo et una dona.</line>
-			<line rend="indent">Mprima fanno tempi dui a guisa de saltarello in mexura qua-</line>
-			<line>dernaria cioè l'homo cun la dona per mano, e fanno dicti dui tempi</line>
-			<line>cum passi quatro per tempo començando dal pè sinistro e dagando el</line>
-			<line>boto sul pè drito; poi fano dupii tri sul pè sinsitro e una riverentia.</line>
-			<line>E fano questa parte volte due stangando large l'una chiopa da</line>
-			<line>l'altra passi quatro infino al fine de dicta danza.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che fanno tutti in mexura de bassadanza uno sempio et</line>
-			<line>uno dopio comenzando dal pè sinistro, afirmandose tutti per spatio</line>
+			<line rend="indent"><handShift new="#mainA"/>Questa è una dança chiamata la fiaguielmina, laquale foe</line>
+			<line rend="indent">facta el canto suo infranza, e suzo dicto canto mess<seg><expan>er</expan></seg> domenego</line>
+			<line>gli fece <del rend="strikethrough">canti</del> <add place="above">balli </add>dui deliquali questo ne uno, e ua imp<seg><expan>er</expan></seg>sone quatro i<seg><expan>n</expan></seg></line>
+			<line>chiope due, cioe uno homo et una dona.</line>
+			<line rend="indent">Mprima fan<seg><expan>n</expan></seg>o tempi dui aguisa de saltarello in mexura qua</line>
+			<line>dernaria cioe lhomo cun la dona p<seg><expan>er</expan></seg> mano, e fan<seg><expan>n</expan></seg>o dicti dui tempi</line>
+			<line>cum passi quatro per tempo començando dal pe sinistro, e dagando el</line>
+			<line>boto sul pè drito, poi fano dupii tri sul pe sinsitro e una riuere<seg><expan>n</expan></seg>tia.</line>
+			<line>E fano questa p<seg><expan>ar</expan></seg>te uolte due stangando large luna chiopa da</line>
+			<line>laltra passi quatro infino alfine de dicta danza.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che fan<seg><expan>n</expan></seg>o tutti in mexura de bassadanza uno sempio,&amp; </line>
+			<line>uno dopio comenzando dal pè sinistro, afirmandose tutti p<seg><expan>er</expan></seg> spatio</line>
 			<line>de mezo tempo.</line>
-			<line>Apresso nota che qui se fano tempi octo de bassadanza cioè tutti</line>
-			<line>quatro inseme fano una reverentia, poi li homini lassano le done</line>
-			<line>fazando sempii dui e dupii quatro comenzando dal pè sinistro</line>
-			<line>e passando cadauno di loro denanti via a la sua dona ritrovandose</line>
-			<line>nel fine de dicti sempii e dupii esser equali a le done e habiando</line>
-			<line>cambiato dona, cioè quello denanti de drieto, e quello de drieto</line>
-			<line>denanti pigliando le done per mano, façando passi dui sempii et</line>
+			<line>Apresso nota, che qui se fano tempi octo de bassadanza, cioe tutti</line>
+			<line>quatro inseme fano una reuerentia, poi li homini lassano le done</line>
+			<line>fazando sempii dui, e dupii quatro comenzando dal pe sinistro</line>
+			<line>e passando cadauno di loro denanti via a la sua dona ritrova<seg><expan>n</expan></seg>dose</line>
+			<line>nel fine de dicti sempii e dupii ess<seg><expan>er</expan></seg> equali a le done, e habiando</line>
+			<line>cambiato dona - cioe quello denanti de drieto, e quello de drieto</line>
+			<line>denanci - pigliando le done p<seg><expan>er</expan></seg> mano façando passi dui sempii, et</line>
 			<line>uno dopio, comenzando dal pè sinistro.</line>
-			<line>Ancora nota che qui se fa mexura quadernaria in la quale li</line>
-			<line>homini e le done incontinente se butano sul pè drito in tempo</line>
-			<line>vuodo, lasandose per mano, façando dicti homini inanti passi</line>
-			<line>dui sempii comenzando al pè sinistro e una represa inanti</line>
-			<line>sul galono sinistro et le done ininstanti tornano indriedo</line>
+			<line>Ancora nota che qui se fa mexura quadernaria inla quale li</line>
+			<line>homini, e le done incontinente se butano sul pe drito i<seg><expan>n</expan></seg> tempo</line>
+			<line>vuodo, lasandose p<seg><expan>er</expan></seg> mano façando dicti homini inanti passi</line>
+			<line>dui sempii comenzando al pe sinistro, e una represa inanti</line>
+			<line>sul galono sinistro, et le done ininstanti tornano indriedo</line>
 		</surface>
 		<surface facs="#f043">
-			<line>cum quello medemo che feceno li homini inanti; poi ininstante</line>
-			<line>dicti homini e done tornano a li lor logi in dicta mexura tornan-</line>
-			<line>do dicte done como uno tempo a guisa de saltarello e fermanse,</line>
-			<line>et li homini tornati che siano cum quello medemo, dano una meza</line>
-			<line>volta sul pè drito essendo equali a le done.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Nota che in dicta mexura incontinente li homini dano una meza</line>
-			<line>volta sul canto sinistro, ritrovandose guardare li homini indrieto et</line>
-			<line>le done inanti. Poi la dona ch'è denanti fa uno movimento soleta</line>
+			<line>cum quello medemo che feceno li homini inanti : poi ininstante</line>
+			<line>dicti homini e done tornano a li lor logi in dicta mexura, tornan-</line>
+			<line>do dicte done como uno tempo aguisa de saltarello, e fermanse</line>
+			<line>, et li homini tornati che siano cum quello medemo, dano una meza</line>
+			<line>volta sul pe drito essendo equali a le done.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Nota ch<seg><expan>e</expan></seg> in dicta mexura incontinente li homini dano una meza</line>
+			<line>volta sul canto sinistro, ritrovandose guardar<seg><expan>e</expan></seg> li homini indrieto et</line>
+			<line>le done inanti, poi la dona che denanti fa uno movimento soleta</line>
 			<line>de uno tempo de quadernaria, e la dona de drieto li responde como</line>
 			<line>uno altro simele a quello.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che poi tutti dui li homini se moveno in uno instante in</line>
-			<line>dicta mexura cioè l'homo che disopra va como uno tempo de</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Or nota che poi tutti dui li homini se moveno in uno instante i<seg><expan>n</expan></seg></line>
+			<line>dicta mexura, cioe l'homo che disopra va como uno tempo de</line>
 			<line>saltarello comenzando col pè drito in lo luogo del compagno de</line>
 			<line>sopto zetandose sul pè sinistro como una mezavolta. Et lo</line>
-			<line>compagno de sopto, cioè de drieto passa drieto via a la dona</line>
-			<line>equale a lui cum quello medemo tempo facto per lo compagno</line>
+			<line>compagno de sopto, cioè de drieto passa drieto uia a la dona</line>
+			<line>equale a lui cum quello medemo tempo facto p<seg><expan>er</expan></seg> lo compagno</line>
 			<line>incomenzando col pè sinistro e zetandosse sul drito equale a</line>
-			<line>la dona, ritrovandosse la dona de drieto in mezo de li dicti dui</line>
-			<line>homini, e l'altra dona se ritrovi inanti passi quatro, soleta.</line>
-			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota che li dicti dui homini e dona de drieto se move-</line>
+			<line>la dona ritrovandosse la dona de drieto in mezo de li dicti dui</line>
+			<line>homini, e laltra dona se ritroui inanti passi quatro soleta.</line>
+			<line><metamark function="sequence" place="margin left">//</metamark>Apresso nota ch<seg><expan>e</expan></seg> li dicti dui homini e dona de drieto se move-</line>
 			<line>no ininstante, cioè dicta dona va equale a quella denanti</line>
 			<line>a la sua mano sinistra, et li homini se strengono cum represe tre</line>
 			<line>suso uno pede, cioè quello disopra sul drito, et quello disopto sul stanco.</line>
-			<line>Ancora nota che incontinente la dona che è a la mane drita de</line>
-			<line>l'altra, et cossi l'homo che è a la man drita de l'altro fano uno mo-</line>
-			<line>vimento et uno tempo di saltarello cioè dicta dona passa de-</line>
-			<line>nanti a l'altra equale a lei, e dicto homo ininstante passa de drieto</line>
-			<line>a l'altro homo, e fermase equale a lui, façendo fine <unclear>per</unclear> lui. Ma</line>
-			<line>dicta dona se aferma tanto che l'altro homo che è de drieto fa uno</line>
+			<line>Ancora nota ch<seg><expan>e</expan></seg> incontinente la dona ch<seg><expan>e</expan></seg> e a la mane drita de</line>
+			<line>l'altra, et cossi l'homo ch<seg><expan>e</expan></seg> e a la man drita de laltro, fano uno mo-</line>
+			<line>vimento et uno tempo di saltarello cioe dicta dona passa de-</line>
+			<line>nanti a laltra equale a lei, e dicto homo ininstante passa de drieto</line>
+			<line>a laltro homo, e fermase equale a lui façendo fine p<seg><expan>er</expan></seg> lui : Ma</line>
+			<line>dicta dona se aferma tanto ch<seg><expan>e</expan></seg> laltro homo che e de drieto fa uno</line>
 			<line>salto de mezo tempo de piva, e movesse lui et dicta dona</line>
 		</surface>
 		<surface facs="#f044">
@@ -2962,7 +2962,7 @@
 				<p rend="indent(2)"><handShift new="#mainC"/>Anello a balo, e va homini dui e done doe</p>
 				<p rend="indent"><supplied>I</supplied>mprima<note xml:id="note_f036_0002">Ms. Initiale d'attente "i" omise</note> fano diti homeni e done moti oto di saltarelo</p>
 				<p>in mexura de piva, andagando in ciope doe large l'una da l'altra</p>
-				<p>per spacio de pasi quatro, e in c[ap]o de diti tienpi li homeni lasa le</p>
+				<p>per spacio de pasi quatro, e in c<supplied>ap</supplied>o de diti tienpi li homeni lasa le</p>
 				<p>done rimanendo in quadro, zoè che cascaduno de loro se guardi</p>
 				<p>ne lo volto, e cosi le done afirmandose.<lb/><handShift new="#mainA"/>Nota che tutti dui li homini in instante fano uno movimento</p>
 				<p>e le done ge rispondeno como uno altro poi li homini vano l'uno</p>
