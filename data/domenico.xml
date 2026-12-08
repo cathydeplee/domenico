@@ -355,11 +355,11 @@
 	</facsimile>
 	<sourceDoc xml:id="transcription_diplomatique">
 		<surface facs="#f006">
-			<line><fw type="shelfmark" place="top"><del rend="strikethrough">MMCCCCXVI</del></fw></line>
+			<line rend="indent(8)"><fw type="shelfmark" place="top"><del rend="strikethrough">MMCCCCXVI</del></fw></line>
 			<line rend="indent(3)"><add><hi/></add></line>
 			<line><lb/></line>
 			<line rend="indent(3)"><add><hi>De la arte di ballare et danzare</hi></add>. <fw type="shelfmark" place="right">923</fw></line>
-			<line><fw type="shelfmark" place="right">7747</fw></line>
+			<line rend="indent(10)"><fw type="shelfmark" place="right">7747</fw></line>
 			<line><lb/></line>
 			<line><lb/></line>
 			<line><lb/></line>
