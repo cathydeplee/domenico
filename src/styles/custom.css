@@ -151,7 +151,7 @@ tei-fw {
 }
 
 /* A gap left blank by the scribe: as wide as the letters it would hold
-   (quantity, or extent, with unit="letter"), each 0.45em, the average width
+   (quantity, with unit="letter"), each 0.45em, the average width
    of a character of the text, so that it takes the same share of the line
    as on the page (seven letters, about an eighth of a full line). */
 tei-gap {
@@ -159,63 +159,43 @@ tei-gap {
   width: calc(var(--gap-letters, 0) * 0.45em);
 }
 tei-gap[quantity="1"],
-tei-gap[data-tei-quantity="1"],
-tei-gap[extent="1"],
-tei-gap[data-tei-extent="1"] {
+tei-gap[data-tei-quantity="1"] {
   --gap-letters: 1;
 }
 tei-gap[quantity="2"],
-tei-gap[data-tei-quantity="2"],
-tei-gap[extent="2"],
-tei-gap[data-tei-extent="2"] {
+tei-gap[data-tei-quantity="2"] {
   --gap-letters: 2;
 }
 tei-gap[quantity="3"],
-tei-gap[data-tei-quantity="3"],
-tei-gap[extent="3"],
-tei-gap[data-tei-extent="3"] {
+tei-gap[data-tei-quantity="3"] {
   --gap-letters: 3;
 }
 tei-gap[quantity="4"],
-tei-gap[data-tei-quantity="4"],
-tei-gap[extent="4"],
-tei-gap[data-tei-extent="4"] {
+tei-gap[data-tei-quantity="4"] {
   --gap-letters: 4;
 }
 tei-gap[quantity="5"],
-tei-gap[data-tei-quantity="5"],
-tei-gap[extent="5"],
-tei-gap[data-tei-extent="5"] {
+tei-gap[data-tei-quantity="5"] {
   --gap-letters: 5;
 }
 tei-gap[quantity="6"],
-tei-gap[data-tei-quantity="6"],
-tei-gap[extent="6"],
-tei-gap[data-tei-extent="6"] {
+tei-gap[data-tei-quantity="6"] {
   --gap-letters: 6;
 }
 tei-gap[quantity="7"],
-tei-gap[data-tei-quantity="7"],
-tei-gap[extent="7"],
-tei-gap[data-tei-extent="7"] {
+tei-gap[data-tei-quantity="7"] {
   --gap-letters: 7;
 }
 tei-gap[quantity="8"],
-tei-gap[data-tei-quantity="8"],
-tei-gap[extent="8"],
-tei-gap[data-tei-extent="8"] {
+tei-gap[data-tei-quantity="8"] {
   --gap-letters: 8;
 }
 tei-gap[quantity="9"],
-tei-gap[data-tei-quantity="9"],
-tei-gap[extent="9"],
-tei-gap[data-tei-extent="9"] {
+tei-gap[data-tei-quantity="9"] {
   --gap-letters: 9;
 }
 tei-gap[quantity="10"],
-tei-gap[data-tei-quantity="10"],
-tei-gap[extent="10"],
-tei-gap[data-tei-extent="10"] {
+tei-gap[data-tei-quantity="10"] {
   --gap-letters: 10;
 }
 
