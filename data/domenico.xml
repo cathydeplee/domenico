@@ -17,6 +17,18 @@
 						<settlement/>
 						<repository>Bibliothèque nationale de France (BnF)</repository>
 						<idno>BnF. Département des Manuscrits. italien 972</idno>
+						<altIdentifier type="former">
+							<idno type="shelfmark">MMCCCCXVI</idno>
+							<note>Cote ancienne en chiffres romains en haut du f. 1r, biffée.</note>
+						</altIdentifier>
+						<altIdentifier type="former">
+							<idno type="shelfmark">923</idno>
+							<note>Cote ancienne en haut à droite du f. 1r.</note>
+						</altIdentifier>
+						<altIdentifier type="former">
+							<idno type="shelfmark">7747</idno>
+							<note>Cote ancienne en haut à droite du f. 1r, sous la précédente.</note>
+						</altIdentifier>
 					</msIdentifier>
 					<physDesc>
 						<handDesc hands="5">
@@ -343,10 +355,11 @@
 	</facsimile>
 	<sourceDoc xml:id="transcription_diplomatique">
 		<surface facs="#f006">
+			<line><fw type="shelfmark" place="top"><del rend="strikethrough">MMCCCCXVI</del></fw></line>
 			<line rend="indent(3)"><add><hi/></add></line>
 			<line><lb/></line>
-			<line rend="indent(3)"><add><hi>De la arte di ballare et danzare</hi></add>.</line>
-			<line><lb/></line>
+			<line rend="indent(3)"><add><hi>De la arte di ballare et danzare</hi></add>. <fw type="shelfmark" place="right">923</fw></line>
+			<line><fw type="shelfmark" place="right">7747</fw></line>
 			<line><lb/></line>
 			<line><lb/></line>
 			<line><lb/></line>
@@ -1986,6 +1999,9 @@
 		<body>
 			<div>
 				<head><pb facs="#f006"/></head>
+				<fw type="shelfmark" place="top"><del rend="strikethrough">MMCCCCXVI</del></fw>
+				<fw type="shelfmark" place="right">923</fw>
+				<fw type="shelfmark" place="right">7747</fw>
 				<head>De arte saltandi &amp; choreas ducendi.</head>
 				<head>De la arte di ballare et danzare.<note xml:id="note_f1_01">Titre bilingue ajouté probablement au XVIe s. par le possesseur du ms. ou un bibliothécaire.</note></head>
 				<p><lb/></p>

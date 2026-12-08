@@ -135,6 +135,21 @@ tei-ex::after {
   content: "}";
 }
 
+/* Forme work: what a library wrote on the page, such as shelfmarks, in
+   grey at the size of the text. A cancelled one stays grey, struck
+   through, rather than red as a deletion of the text is. Outside a line or
+   a paragraph (between the headings of the annotated transcription, which
+   EditionCrafter puts in a plain div), each stands on a line of its own. */
+tei-fw {
+  color: #999;
+}
+.editioncrafter tei-fw tei-del {
+  color: inherit;
+}
+:is(div, tei-div) > tei-fw {
+  display: block;
+}
+
 /* Corrected text (editorial corrections) */
 tei-corr {
   color: #4a5568;
