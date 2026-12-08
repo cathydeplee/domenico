@@ -127,6 +127,14 @@ tei-supplied {
   color: #4a5568;
 }
 
+/* Letters supplied in expanding an abbreviation */
+tei-ex::before {
+  content: "{";
+}
+tei-ex::after {
+  content: "}";
+}
+
 /* Corrected text (editorial corrections) */
 tei-corr {
   color: #4a5568;

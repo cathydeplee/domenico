@@ -40,6 +40,10 @@
       "meaning": "Text supplied by the editor"
     },
     {
+      "example": "p<tei-ex>er</tei-ex>",
+      "meaning": "Expansion of an abbreviation: letters supplied by the editor"
+    },
+    {
       "example": "<tei-unclear>parola</tei-unclear>",
       "meaning": "Uncertain reading"
     },
