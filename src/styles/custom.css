@@ -300,6 +300,13 @@ tei-metamark {
   color: blue;
 }
 
+/* Line fillers (`<metamark function="fill">`), which only fill out the end
+   of a line: in a light pale yellow, still legible on the white page. */
+tei-metamark[function="fill"],
+tei-metamark[data-tei-function="fill"] {
+  color: #e0c860;
+}
+
 /* Sequence marks (`//`, `<metamark function="sequence">`), which begin a
    new choreographic sequence: not additions, so in the colour of the text,
    but placed in the left margin as a left-margin addition is, at the same

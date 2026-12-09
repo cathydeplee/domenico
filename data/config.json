@@ -32,6 +32,10 @@
       "meaning": "Mark in the manuscript showing where an addition goes"
     },
     {
+      "example": "<tei-metamark function=\"fill\">y</tei-metamark>",
+      "meaning": "Line filler: mark filling out the end of a line in the manuscript"
+    },
+    {
       "example": "<tei-corr>parola</tei-corr>",
       "meaning": "Editorial correction"
     },
