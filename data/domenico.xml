@@ -355,11 +355,10 @@
 	</facsimile>
 	<sourceDoc xml:id="transcription_diplomatique">
 		<surface facs="#f006">
-			<line rend="indent(8)"><fw type="shelfmark" place="top"><del rend="strikethrough">MMCCCCXVI</del></fw></line>
-			<line rend="indent(3)"><add><hi/></add></line>
+			<line rend="indent(9)"><del><fw type="shelfmark" place="top">MMCCCCXVI</fw></del></line>
 			<line><lb/></line>
-			<line rend="indent(3)"><add>De arte saltandi et choreas ducendj </add>. </line>
-			<line rend="indent(3)"><add>De la arte di ballare et danzare /.</add> <add place="margin right"><fw type="shelfmark" place="margin right">923</fw></add></line>
+			<line rend="indent(3)"><add><title>De arte saltandi et choreas ducendj </title></add>. </line>
+			<line rend="indent(3)"><add><title>De la arte di ballare et danzare /.</title></add> <add place="margin right"><fw type="shelfmark" place="margin right">923</fw></add></line>
 			<line rend="indent(10)"><add place="margin right"><fw type="shelfmark" place="right">7747</fw></add></line>
 			<line><lb/></line>
 			<line><lb/></line>
@@ -1999,11 +1998,10 @@
 	<text xml:id="transcription_annotee">
 		<body>
 			<div>
-				<head><pb facs="#f006"/></head>
-				<fw type="shelfmark" place="top">MMCCCCXVI</fw><note xml:id="note_f006_0010-copy">Ce chiffre correspond à la cote attribuée au ms. dans le "Receuil de catalogues de la bibliothèque du roi" du début du XVIIe s. (Ms. fr. 5685 de la BNF), rédigé pour la partie dans laquelle il figure par Nocolas Rigault. https://gallica.bnf.fr/ark:/12148/btv1b90592695/f111.item.r=fran%C3%A7ais%205685.zoom </note>
-				
-				<head>De arte saltandi &amp; choreas ducendi. <add place="margin right"><fw type="shelfmark" place="right">923</fw></add><note xml:id="note_f006_0009">Ce chiffre correspond à la cote attribuée au ms. dans le "Catalogue des manuscrits de la bibliothèque du roi en 1645" (Ms. Latin 9353 de la BNF), rédigé pour cette partie par les bibliothécaires Dupuy père et fils.https://gallica.bnf.fr/ark:/12148/btv1b9067800w/f91.item  </note></head>
-				<head>De la arte di ballare et danzare.<note xml:id="note_f1_01">Titre bilingue ajouté probablement au XVIe s. par le possesseur du ms. ou un bibliothécaire.</note><add place="margin right"><fw type="shelfmark" place="right">7747</fw></add><note xml:id="note_f006_0008">Ce chiffre correspond à la cote attribuée au ms. dans les "Anciens catalogues de la Bibliothèque du Roi et de différentes collections qui sont venues l'accroître aux XVIIe, XVIIIe et XIXe siècle", réalisé par le bibliothécaire François Clément en 1682 (BNF: NAF 5402). https://gallica.bnf.fr/ark:/12148/btv1b8452804g/f559.item.r=NAF%205402.zoom</note></head>
+				<p><pb facs="#f006"/></p>
+				<p rend="indent(9)"><fw type="shelfmark" place="top">MMCCCCXVI</fw><note xml:id="note_f006_0010-copy">Ce chiffre correspond à la cote attribuée au ms. dans le "Receuil de catalogues de la bibliothèque du roi" du début du XVIIe s. (Ms. fr. 5685 de la BNF), rédigé pour la partie dans laquelle il figure par Nocolas Rigault. https://gallica.bnf.fr/ark:/12148/btv1b90592695/f111.item.r=fran%C3%A7ais%205685.zoom </note></p>
+				<p rend="indent(3)"><title rend="bold">De arte saltandi &amp; choreas ducendi.</title><add place="margin right"><fw type="shelfmark" place="right">923</fw><note xml:id="note_f006_0009">Ce chiffre correspond à la cote attribuée au ms. dans le "Catalogue des manuscrits de la bibliothèque du roi en 1645" (Ms. Latin 9353 de la BNF), rédigé pour cette partie par les bibliothécaires Dupuy père et fils.https://gallica.bnf.fr/ark:/12148/btv1b9067800w/f91.item  </note></add></p>
+				<p rend="indent(3)"><title rend="bold">De la arte di ballare et danzare.</title><note xml:id="note_f1_01">Titre bilingue ajouté probablement au XVIe s. par le possesseur du ms. ou un bibliothécaire.</note><add place="margin right"><fw type="shelfmark" place="right">7747</fw><note xml:id="note_f006_0008">Ce chiffre correspond à la cote attribuée au ms. dans les "Anciens catalogues de la Bibliothèque du Roi et de différentes collections qui sont venues l'accroître aux XVIIe, XVIIIe et XIXe siècle", réalisé par le bibliothécaire François Clément en 1682 (BNF: NAF 5402). https://gallica.bnf.fr/ark:/12148/btv1b8452804g/f559.item.r=NAF%205402.zoom</note></add></p>
 				<p><lb/></p>
 				<p><lb/></p>
 				<p><lb/></p>
