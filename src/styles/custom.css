@@ -5,6 +5,12 @@ tei-del[data-tei-rend*="strikethrough"] {
   text-decoration: line-through;
 }
 
+/* Any element whose rend holds "bold", such as the titles of f. 1r. */
+[rend~="bold"],
+[data-tei-rend~="bold"] {
+  font-weight: bold;
+}
+
 /*
  * The indentation of a line or paragraph, which a margin note inside it
  * subtracts to stay in the margin (see the marginal additions below).
