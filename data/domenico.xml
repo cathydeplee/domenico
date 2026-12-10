@@ -358,8 +358,9 @@
 			<line rend="indent(8)"><fw type="shelfmark" place="top"><del rend="strikethrough">MMCCCCXVI</del></fw></line>
 			<line rend="indent(3)"><add><hi/></add></line>
 			<line><lb/></line>
-			<line rend="indent(3)"><add><hi>De la arte di ballare et danzare</hi></add>. <fw type="shelfmark" place="right">923</fw></line>
-			<line rend="indent(10)"><fw type="shelfmark" place="right">7747</fw></line>
+			<line rend="indent(3)"><add>De arte saltandi et choreas ducendj </add>. </line>
+			<line rend="indent(3)"><add>De la arte di ballare et danzare /.</add> <add place="margin right"><fw type="shelfmark" place="margin right">923</fw></add></line>
+			<line rend="indent(10)"><add place="margin right"><fw type="shelfmark" place="right">7747</fw></add></line>
 			<line><lb/></line>
 			<line><lb/></line>
 			<line><lb/></line>
@@ -385,7 +386,7 @@
 			<line>luoco aluoco cu<seg><ex>m</ex></seg>, mexura, memoria, agilitade, e mainera: Mexura de</line>
 			<line>terreno - porzando aiuto - spira<seg><ex>n</ex></seg>do el corpo p<seg><ex>er</ex></seg> fantaxmata - dicendo lui e</line>
 			<line>opponendo p<seg><ex>er</ex></seg> argumenti boni e ueri ess<seg><ex>ere</ex></seg> questa arte e demostratio<seg><ex>n</ex></seg>e zentille</line>
-			<line>de tanto intelecto e fatica quanto ritrouar<seg><ex>e</ex></seg> se possa. E nota ti <gap quantity="7" unit="letter"/>  ch<seg><ex>e</ex></seg></line>
+			<line>de tanto intelecto e fatica quanto ritrouar<seg><ex>e</ex></seg> se possa. E nota ti <del>galante</del>    ch<seg><ex>e</ex></seg></line>
 			<line>uogliando operar<seg><ex>e</ex></seg> q<seg><ex>ue</ex></seg>sto motto p<seg><ex>er</ex></seg> modo che tu nolcondugi p<seg><ex>er</ex></seg> li extremi, dico</line>
 		</surface>
 		<surface facs="#f007">
@@ -393,9 +394,9 @@
 			<line>insua operatione.</line>
 			<line><lb/></line>
 			<line rend="indent"><add place="margin left" rend="small">2</add> Ota che niuna creatura creata che habia inse de natura man</line>
-			<line>camento, de questo motto zentille capace sia <gap quantity="3" unit="letter"/> : Digando lui che</line>
+			<line>camento, de questo motto zentille <del>che</del> capace sia : Digando lui che</line>
 			<line>zopi gobi guerci, de tutti li ministerij aprensiui sono : saluo che de</line>
-			<line>questo <gap quantity="3" unit="letter"/> operandose seria frusta : Adomque li bisogna prosperita</line>
+			<line>questo <del>che</del> operandose seria frusta : Adomque li bisogna prosperita</line>
 			<line>de fortuna che e beleza :- impero dice el prouerbio, chi idio fece</line>
 			<line>bello non fece tutto pouero : Adomque bisogna che la natura</line>
 			<line>habia adoptado e scolpido lo operante de questo mestiero da li</line>
@@ -429,7 +430,7 @@
 			<line>fa tenire el mezo del tuo motto dal capo a li piedi el quale non e</line>
 			<line>ni tropo ni poco e fate fugir<seg><ex>e</ex></seg> li extremi segondo ha dicto lui qui disop<seg><ex>ra</ex></seg>.</line>
 			<line><lb/></line>
-			<line rend="indent"><add place="margin left">5°</add> Oltra dico ati <gap quantity="7" unit="letter"/> chi del mestiero uole imparare <del>el</del> biso-</line>
+			<line rend="indent"><add place="margin left">5°</add> Oltra dico ati <del>galante</del> chi del mestiero uole imparare <del>el</del> biso-</line>
 			<line>gna danzare p<seg><ex>er</ex></seg> fantasmata : e nota ch<seg><ex>e</ex></seg> fantasmata e una p<seg><ex>re</ex></seg>steza</line>
 			<line>corporalle laquale e mossa cum lo intellecto de la mexura dicta</line>
 			<line>imprima disopra facendo requia a cadauno tempo, che pari ha</line>
@@ -439,14 +440,14 @@
 			<line>cioe operando mexura, memoria, mainera cum mexura de</line>
 			<line>terreno e daiare.</line>
 			<line><lb/></line>
-			<line rend="indent"><add place="margin left">6 a</add> Presso e neccessario a ti <gap quantity="7" unit="letter"/> operando questa causa ch<seg><ex>e</ex></seg></line>
+			<line rend="indent"><add place="margin left">6 a</add> Presso e neccessario a ti <del>galante</del> operando questa causa ch<seg><ex>e</ex></seg></line>
 			<line>segondo motto sij buono p<seg><ex>er</ex></seg> ti e p<seg><ex>er</ex></seg> altri, cioe ch<seg><ex>e</ex></seg> concordantia de terre<add place="right">no</add></line>
 			<line>ge sia, ch<seg><ex>e</ex></seg> sempre ue retrouiati segondo lo ess<seg><ex>er</ex></seg> compo<seg><ex>e</ex>s</seg>ito cioe luno</line>
 			<line>cum laltro porzendose aiuto fa<add place="below">ç</add>ando fine a le dançe secondo lo esser suo.</line>
 			<line><lb/></line>
 			<line rend="indent"><add place="margin left">7° o</add>R nocta che uoiando prouar<seg><ex>e</ex></seg> ch<seg><ex>e</ex></seg> questo misterio e virtude p<seg><ex>er</ex></seg></line>
 			<line>acidentia : El sauio Aristotele dice in lo X° ch<seg><ex>e</ex></seg> in tutte le cosse, e</line>
-			<line>alcuna buntade naturalmente, e inteldilecto, e alcuno bene, y</line>
+			<line>alcuna buntade naturalmente, e inteldilecto, e alcuno bene, <metamark function="fill">y</metamark></line>
 			<line>adomq<seg><ex>ue</ex></seg> fuçando li extremi e malitia donque, e questa uirtu ; façando</line>
 			<line>ricordo che Aristotle in lo 2° lauda lautrope<add place="above">l</add>ia laquale del mezo</line>
 			<line>tene la uirtu fuçando li estremi de lo forstiero campestre, e</line>
@@ -464,7 +465,7 @@
 			<line>ch<seg><ex>e</ex></seg> de molte parte e adoptato. E <del rend="strikethrough">per</del><add place="top">p<seg><ex>er</ex></seg></add> la mediocritade da te</line>
 			<line>galante sia conducta questa virtù singulare.</line>
 			<line><lb/></line>
-			<line rend="indent"><add place="margin left">8 o</add>R nota ch<seg><ex>e</ex></seg> p<seg><ex>er</ex></seg> satisfare ati <gap quantity="7" unit="letter"/> lo ess<seg><ex>er</ex></seg> de questo moto</line>
+			<line rend="indent"><add place="margin left">8 o</add>R nota ch<seg><ex>e</ex></seg> p<seg><ex>er</ex></seg> satisfare ati <del>galante</del>  lo ess<seg><ex>er</ex></seg> de questo moto</line>
 			<line>lui dice ch<seg><ex>e</ex></seg> dodice motti sono in loperar<seg><ex>e</ex></seg> de questa arte, deli</line>
 			<line>quali ne caua noue naturalli e tri acidentalli. Li noue</line>
 			<line>naturalli operati sono in lo pino, e li tri acidentalli operati</line>
@@ -661,7 +662,7 @@
 		</surface>
 		<surface facs="#f015">
 			<line>metter<seg><ex>e</ex></seg> una grande p<seg><ex>re</ex></seg>steza e tardeza a quilli motti li quali no hanno</line>
-			<line>suo ordine p<seg><ex>er</ex></seg>che lo intelecto li caua fuora del suo ess<seg><ex>er</ex></seg>// E nota</line>
+			<line>suo ordine p<seg><ex>er</ex></seg>che lo intelecto li caua fuora del suo ess<seg><ex>er</ex></seg>./ E nota</line>
 			<line>che quilli dui che hanno suo ordine p<seg><ex>er</ex></seg> motto de danzar<seg><ex>e</ex></seg>/. lo p<seg><ex>ri</ex></seg>mo ordi<seg><ex>n</ex></seg>e</line>
 			<line>de motto sie lo suo ess<seg><ex>er</ex></seg>, cioe che la bassadanza e de mazor imperfecto</line>
 			<line>questo non se po negar<seg><ex>e</ex></seg>./ lo segondo ordine p<seg><ex>er</ex></seg> motto si e la mexura</line>
@@ -676,7 +677,7 @@
 			<line>voglio diffinir<seg><ex>e</ex></seg> li altri motti tri, liquali sono difficili p<seg><ex>er</ex></seg>ch<seg><ex>e</ex></seg> non hanno</line>
 			<line>suo ordin<seg><ex>e</ex></seg>: el primo chiamato motto quadernario posse danzare</line>
 			<line>su la bassadanza, el quale motto quadernario ge consiste in suo</line>
-			<line>compimento uno dopio cum uno frapamento in uno tempo y</line>
+			<line>compimento uno dopio cum uno frapamento in uno tempo <metamark function="fill">y</metamark></line>
 			<line>e ti galante poi metter<seg><ex>e</ex></seg> questo motto in uno tempo de bassadanza,</line>
 			<line>ma sera alquanto un poco largo  como dico disopra in lo capitollo</line>
 			<line>XI°, esser<seg><ex>e</ex></seg> piu strecta uno sexto la quadernaria de la bassadanza. M</line>
@@ -718,7 +719,7 @@
 			<line>dansando tu bassadanza su la quadernaria seria la bassadanza</line>
 			<line>alquanto p<seg><ex>re</ex></seg>sta, e pero non ha suo ordine de motto /. ma p<seg><ex>er</ex></seg>che</line>
 			<line>se muda prolatione, e bello a qui el sa fare : ma no<seg><ex>n</ex></seg> e biaua</line>
-			<line>da bagoni : El modo terzo posse danzar<seg><ex>e</ex></seg> saltarello, cioe y</line>
+			<line>da bagoni : El modo terzo posse danzar<seg><ex>e</ex></seg> saltarello, cioe <metamark function="fill">y</metamark></line>
 			<line>mettere uno tempo per motto de saltarello in uno tempo de </line>
 			<line>quadernaria/. ma sera lo saltarello alquanto largo p<seg><ex>er</ex></seg>che lo</line>
 			<line>saltarello in lo cap<seg><ex>itol</ex></seg>lo XI° dico ess<seg><ex>er</ex></seg> piu strecto de la quaderna<add place="inline">r</add>ia</line>
@@ -728,7 +729,7 @@
 		<surface facs="#f017">
 			<line>quadernaria, e uno dopio cum uno frapamento che piu lungo, co-</line>
 			<line>mo e dicto disopra in lo cap<seg><ex>itol</ex></seg>lo XIII° // El modo quarto se pò dan-</line>
-			<line>zar su la quadernaria el motto de la piua, cioe che tu poni dui y</line>
+			<line>zar su la quadernaria el motto de la piua, cioe che tu poni dui <metamark function="fill">y</metamark></line>
 			<line>motti de tempo de piua in uno de quadernario, ma seranno</line>
 			<line>alquanto p<seg><ex>re</ex></seg>sti p<seg><ex>er</ex></seg>ch<seg><ex>m</ex></seg> la piua p<seg><ex>er</ex></seg> motto ritroua el mezo de la</line>
 			<line>bassadanza : e p<seg><ex>er</ex></seg>che la quadernaria e piu strecta de la bassada<seg><ex>n</ex></seg>za</line>
@@ -810,7 +811,7 @@
 			<line>drito, cum due represe, comenzando sul pe sinistro : e poi fano</line>
 			<line>tempi cinq<seg><ex>ue</ex></seg> de bassadanza, cioe passi dui sempii comeza<seg><ex>n</ex></seg>do dal pe</line>
 			<line>sinistro et uno dopio suso dicto pe cu<seg><ex>m</ex></seg> uno poco di reverentia</line>
-			<line>et una represa suso el pe drito, e continentie due comenzando y</line>
+			<line>et una represa suso el pe drito, e continentie due comenzando <metamark function="fill">y</metamark></line>
 			<line>dal pe sinistro et una reverentia suso dicto pe, doue consiste uno</line>
 			<line>tempo de bassadanza. fine.</line>
 		</surface>
@@ -1999,11 +2000,10 @@
 		<body>
 			<div>
 				<head><pb facs="#f006"/></head>
-				<fw type="shelfmark" place="top"><del rend="strikethrough">MMCCCCXVI</del></fw>
-				<fw type="shelfmark" place="right">923</fw>
-				<fw type="shelfmark" place="right">7747</fw>
-				<head>De arte saltandi &amp; choreas ducendi.</head>
-				<head>De la arte di ballare et danzare.<note xml:id="note_f1_01">Titre bilingue ajouté probablement au XVIe s. par le possesseur du ms. ou un bibliothécaire.</note></head>
+				<fw type="shelfmark" place="top">MMCCCCXVI</fw><note xml:id="note_f006_0010-copy">Ce chiffre correspond à la cote attribuée au ms. dans le "Receuil de catalogues de la bibliothèque du roi" du début du XVIIe s. (Ms. fr. 5685 de la BNF), rédigé pour la partie dans laquelle il figure par Nocolas Rigault. https://gallica.bnf.fr/ark:/12148/btv1b90592695/f111.item.r=fran%C3%A7ais%205685.zoom </note>
+				
+				<head>De arte saltandi &amp; choreas ducendi. <add place="margin right"><fw type="shelfmark" place="right">923</fw></add><note xml:id="note_f006_0009">Ce chiffre correspond à la cote attribuée au ms. dans le "Catalogue des manuscrits de la bibliothèque du roi en 1645" (Ms. Latin 9353 de la BNF), rédigé pour cette partie par les bibliothécaires Dupuy père et fils.https://gallica.bnf.fr/ark:/12148/btv1b9067800w/f91.item  </note></head>
+				<head>De la arte di ballare et danzare.<note xml:id="note_f1_01">Titre bilingue ajouté probablement au XVIe s. par le possesseur du ms. ou un bibliothécaire.</note><add place="margin right"><fw type="shelfmark" place="right">7747</fw></add><note xml:id="note_f006_0008">Ce chiffre correspond à la cote attribuée au ms. dans les "Anciens catalogues de la Bibliothèque du Roi et de différentes collections qui sont venues l'accroître aux XVIIe, XVIIIe et XIXe siècle", réalisé par le bibliothécaire François Clément en 1682 (BNF: NAF 5402). https://gallica.bnf.fr/ark:/12148/btv1b8452804g/f559.item.r=NAF%205402.zoom</note></head>
 				<p><lb/></p>
 				<p><lb/></p>
 				<p><lb/></p>
@@ -2035,9 +2035,9 @@
 				<p>in sua operatione.</p>
 				<p><lb/></p>
 				<p rend="indent(2)">2.<note xml:id="note_f01v_a">Ms. Numéro de paragraphe original en marge de gauche</note> <supplied cert="high" reason="editorial">N</supplied>ota<note xml:id="note_26a145b309864ce886cd7a684cbd51b8">Ms. Initiale d'attente (assurément un "N") omise comme dans le reste du ms, mais place laissée; Ms. Au-dessus du "O" première moitié d'un autre "O", le copiste ayant probablement oublié le saut de ligne.</note> che niuna creatura creata che habia in sé de natura man-</p>
-				<p>camento, de questo motto zentille capace sia; digando lui che</p>
+				<p>camento, de questo motto zentille<note xml:id="note_f007_0002">Ms. suivi de "che" gratté</note> capace sia; digando lui che</p>
 				<p>zopi, gobi, guerci, de tutti li ministerii aprensivi sono, salvo che de</p>
-				<p>questo <supplied>che</supplied><note xml:id="note_d80b305461dc463cbb8c998c2a6877d3-copy">Ms. che effacé à tort (mais lisible) ; rétabli ici; id. <ref target="#Procopio2014">Procopio</ref>.</note> operandose seria frusta; adomque li bisogna prosperità</p>
+				<p>questo <supplied>che</supplied><note xml:id="note_d80b305461dc463cbb8c998c2a6877d3-copy">Ms. "che" effacé à tort ; rétabli ici; id. <ref target="#Procopio2014">Procopio</ref>.</note> operandose seria frusta; adomque li bisogna prosperità</p>
 				<p>de fortuna che è beleza, imperò dice el proverbio, chi Idio fece</p>
 				<p>bello non fece tutto povero; adomque bisogna che la natura</p>
 				<p>habia adoptado e scolpido lo operante de questo mestiero da li</p>
@@ -3750,7 +3750,7 @@
 				<p>Fin - <term>Bassadanza</term></p>
 			</div>
 			<div>
-				<p><pb facs="#f014"/>12. Note et écoute afin que tu ne me blâmes pas d'ignorance. T'avertissant que ceci est très subtil à comprendre, lui veut que tu connaisses et puisses intervertir toutes les mesures à ta manière de raison, par nature ou par accident. Saches par nature donner à chaque mesure son ordre [à partir] de sa <term>distance</term> à savoir de sa longueur et de sa rapidité de temps ; par accident, diviser toutes les mesures, à savoir de deux temps de <term>piva</term><note xml:id="note_f014_0003">Ndtr. "tempo de piva" (ou de bassadanza, saltarello...) cette formulation sera déclinée de différentes manières dans les § suivants. Ici il s'agit de la formulation "classique", raccourcie, pour désigner un "temps de mouvement" de piva (une unité chorégraphie qui lie une durée et un mouvement)</note> en faire un de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> deux temps de <term>piva</term>, et de deux temps de <term>saltarello</term> un de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> deux de <term>saltarello,</term> et d'un temps de <term>saltarello</term> un temps de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> un temps de <term>saltarello</term>. Saches aussi mettre la <term>quadernaria</term> dans la <term>bassadanza</term> et la <term>bassadanza</term> dans la <term>quadernaria</term>, le <term>saltarello</term> dans la <term>quadernaria</term> et la <term>quadernaria</term> dans le <term>saltarello</term>, mettre la <term>piva</term> avec la <term>quadernaria</term> et la <term>quadernaria</term> avec la <term>piva</term>. Autrement il est vain à tous ceux qui se mêlent de ce métier de vouloir être bons et meilleurs si leur intellect n'est pas capable de toutes ces opérations : parce qu'il est nécessaire aux praticiens d'avoir la mesure de toutes les mesures; et ceci est le premier fondement de ce métier, comme il est dit plus haut dans le chapitre trois. Lui voulant d'abord traiter de la mesure de <term>bassadanza</term>, laquelle est de majeur imparfait, combien de mesures on peut y opérer dans le mouvement corporel, lesquelles [de ces] mesures ont leur ordre par <term>distance</term> et [les]quelles n'ont pas leur ordre mais par accident, on peut les opérer grâce à l'intellect, comme il est dit ici plus haut.</p>
+				<p><pb facs="#f014"/>12. Note et écoute afin que tu ne me blâmes pas d'ignorance. T'avertissant que ceci est très subtil à comprendre, lui veut que tu connaisses et puisses intervertir toutes les mesures à ta manière de raison, par nature ou par accident. Saches par nature donner à chaque mesure son ordre [à partir] de sa <term>distance</term> à savoir de sa longueur et de sa rapidité de temps ; par accident, diviser toutes les mesures, à savoir de deux temps de <term>piva</term><note xml:id="note_f014_0003">Ndtr. "tempo de piva" (ou de bassadaza, saltarello...) cette formulation sera déclinée de différentes manières dans les § suivants. Ici il s'agit de la formulation "classique", raccourcie, pour désigner un "temps de mouvement" de piva (une unité chorégraphie qui lie une durée et un mouvement)</note> en faire un de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> deux temps de <term>piva</term>, et de deux temps de <term>saltarello</term> un de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> deux de <term>saltarello,</term> et d'un temps de <term>saltarello</term> un temps de <term>bassadanza</term> et d'un temps de <term>bassadanza</term> un temps de <term>saltarello</term>. Saches aussi mettre la <term>quadernaria</term> dans la <term>bassadanza</term> et la <term>bassadanza</term> dans la <term>quadernaria</term>, le <term>saltarello</term> dans la <term>quadernaria</term> et la <term>quadernaria</term> dans le <term>saltarello</term>, mettre la <term>piva</term> avec la <term>quadernaria</term> et la <term>quadernaria</term> avec la <term>piva</term>. Autrement il est vain à tous ceux qui se mêlent de ce métier de vouloir être bons et meilleurs si leur intellect n'est pas capable de toutes ces opérations : parce qu'il est nécessaire aux praticiens d'avoir la mesure de toutes les mesures; et ceci est le premier fondement de ce métier, comme il est dit plus haut dans le chapitre trois. Lui voulant d'abord traiter de la mesure de <term>bassadanza</term>, laquelle est de majeur imparfait, combien de mesures on peut y opérer dans le mouvement corporel, lesquelles [de ces] mesures ont leur ordre par <term>distance</term> et [les]quelles n'ont pas leur ordre mais par accident, on peut les opérer grâce à l'intellect, comme il est dit ici plus haut.</p>
 				<p>13. Note que la <term>bassadanza</term>, dis-je, qui est de majeur imparfait, peut se danser en cinq modes. Des cinq, deux ont leur ordre pour le mouvement [issu] de <note xml:id="note_f014_0001">Ndtrad. "per motto de": trad. conjecturelle. Construction de phrase alambiquée dans le ms. , nous ajoutons le "issu" dans l'idée que le "de" indique ici l'origine, ce qui est possible (dérivé du latin)</note> la division du temps; les trois autres, par accident, l'intellect peut les diviser et les danser. Mais ces trois autres mouvements<note xml:id="note_f014_0002">Il s’agit des types de mouvement relatifs à telle ou telle mesure ; le § commence en parlant des 5 modes (ou manières) de danser la mesure de bassadanza (modi cinque), et se poursuit en parlant de leur actualisation en 5 mouvements concrets (5 motti).</note> sont plus difficiles que les deux susdits puisqu'il faut</p>
 			</div>
 			<div>
@@ -3953,20 +3953,22 @@ La deuxième question concerne la position à la fin / à l’arrêt du saltarel
 	<text xml:id="bibliography">
 		<body>
 			<div type="bibliography">
-				<head>Liste bibliographique</head>
+				<head>Bibliographie</head>
 				<listBibl>
 					<bibl xml:id="Acone2019" type="book"><author><surname>Acone</surname><forename>Ludmilla</forename></author><title level="m">Danser entre ciel et terre. Le maître à danser du Quattrocento, sa technique, son art.</title>, <publisher>Paris, Classique Garnier</publisher><date when="2019">2019</date>.</bibl>
-					<bibl xml:id="Garnero2010" type="bookSection"><author><surname>Garnero</surname><forename>Sylvie</forename></author><title level="a">Les premiers traités de danse au XVe siècle en Italie</title>, In <title level="m">Techniques &amp; Culture, n°54-55</title>, <publisher>Editeur</publisher><date when="2010">2010</date>, <biblScope unit="page" from="567" to="585">p.567-585.</biblScope>.</bibl>
+					<bibl xml:id="Garnero2010" type="bookSection"><author><surname>Garnero</surname><forename>Sylvie</forename></author><title level="a">Les premiers traités de danse au XVe siècle en Italie</title>, In <title level="m">Techniques &amp; Culture, n°54-55</title>, <publisher/><date when="2010">2010</date>, <biblScope unit="page" from="567" to="585">p.567-585.</biblScope>.</bibl>
 					<bibl xml:id="Inglehearn2011" type="book"><author><surname>Inglehearn</surname><forename>Madeleine</forename></author><title level="m">Antonio Cornazzano, "Libro dell'arte del danzare - the book on the art of dancing translated by Madeleine Inglehearn and Peggy Forsyth"</title>,<publisher>Binsted: Noverre</publisher><date when="2011">2011</date>.</bibl>
 					<bibl xml:id="LoMonaco2024" type="book"><author><surname>Lo Monaco</surname><forename>Mauro</forename></author><title level="m">Danzare con misura. Indicazioni per un'esecuzione consapevole di musiche e coreografie dei balli di Domenico da Piacenza</title>,<publisher>Piretti Editore</publisher><date when="2024">2024</date>.</bibl>
 					<bibl xml:id="Neville2004" type="book"><author><surname>Neville</surname><forename>Jennifer</forename></author><title level="m">The Eloquent Body, Dance and Humanist culture in Fifteenth-Century Italy</title>, <publisher>Bloomington: Indiana University Press</publisher><date when="2004">2004</date>. </bibl>
+					<bibl xml:id="Nocilli_2019" type="bookSection"><author><surname>Nocilli </surname><forename>Cecilia</forename></author><title level="a">« De arte saltandi et choreas ducendi/De la arte di ballare et danzare » (1454-1455 ca) di Domenico da Piacenza : compositione et ricezione</title>, In <title level="m">Le Verger </title>, <publisher>bouquet XVI</publisher><date when="2019">septembre 2019</date>, <biblScope unit="page" from="1" to="18">p.1-18</biblScope>.</bibl>
 					<bibl xml:id="Procopio2014" type="book"><author><surname>Procopio</surname><forename>Patrizia</forename></author><title level="m">Il «De arte saltandi et choreas ducendi» di Domenico da Piacenza. Edizione e commento</title>, <publisher>Ravenna: Longo Angelo</publisher><date when="2014">2014</date>.</bibl>
 					<bibl xml:id="Sparti2014" type="book"><author><surname>Sparti</surname><forename>Patrizia</forename></author><title level="m">Il «De arte saltandi et choreas ducendi» di Domenico da Piacenza. Edizione e commento</title>, <publisher>Longo Angelo</publisher><date when="2014">2014</date>.</bibl>
 					<bibl xml:id="Nom2025" type="webPage"><author><surname>NOM</surname><forename>Prénom</forename></author><date when="2025-12-17">2025, 17 décembre</date>, <title level="a">Titre de l'article</title>, In <title level="m">Nom du site Internet</title>. En ligne &lt;<ref target="http://adresse_du_site">http://adresse_du_site</ref>&gt;. Consulté le <date type="access" when="2026-10-23">23 octobre 2026</date>.</bibl>
 					<bibl xml:id="NomChapitre" type="bookSection"><author><surname>NOM</surname><forename>Prénom</forename></author><title level="a">Titre chapitre</title> in <editor><surname>NOM</surname><forename>Prénom</forename></editor> (dir.), <title level="m">Titre du livre</title>, <publisher>Editeur</publisher><date>date</date>, <biblScope unit="page">pp.</biblScope></bibl>
-					<bibl xml:id="Nocilli2019" type="bookSection"><author><surname>Nocilli</surname><forename>Cecilia</forename></author><title level="a">De arte saltandi et choreas ducendi/De la arte di ballare et danzare (1454-1455) di Domenico da Piacenza: composizione e recezione</title>, In <title level="m">Le Verger</title>, <publisher>bouquet XVI</publisher><date when="2019">2019</date>, <biblScope unit="page" from="1" to="18">p.1-18</biblScope>.</bibl>
 					<bibl xml:id="Nordera2008" type="bookSection"><author><surname>Nordera</surname><forename>Marina</forename></author><title level="a">La réduction de la danse en art</title>, In <title level="m">Dubourg Glatiny Pascal et Vérin Hélène (dir.), Réduire en art, la technologie de la Renaissance aux Lumières Verger</title>, <publisher>Maison des Sciences de l’Homme,</publisher><date when="2008">2008</date>, <biblScope unit="page" from="269" to="291">p.269-291</biblScope>.</bibl>
 					<bibl xml:id="Pontremoli2006" type="bookSection"><author><surname>Pontremoli</surname><forename>Alessandro</forename></author><title level="a">La danza di Domenico da Piacenza tra Medioevo e Rinascimento</title>, In <title level="m">Il castello di Elsinore</title>, <publisher>XIX, 53</publisher><date when="2006">2006</date>, <biblScope unit="page" from="5" to="16">p.5-16</biblScope>.</bibl>
+					<bibl xml:id="Smith_M_2001" type="bookSection"><author><surname>Smith</surname><forename>Marc H.</forename></author><title level="a">Conseils pour l'édition des documents en langue italienne (XIVe-XVIIe siècle).</title>, In <title level="m">Bibliothèque de l'école des
+chartes.</title>, <publisher>tome 159, livraison 2.</publisher><date when="2001">2001</date>, <biblScope unit="page" from="541" to="578">p.541-578</biblScope>.</bibl>
 					<bibl xml:id="Smith1995" type="book"><author><surname>Smith</surname><forename>William A.</forename></author><title level="m">Fifteenth-century dance and Music. Twelve Transcribed Italian Treatises and Collection in the Tradition of Domenico da Piacenza, translated and annotated by A.William Smith Domenico da Piacenza. Edizione e commento</title>, <publisher>New York : Pendragon Press, Stuyvesant.</publisher><date when="1995">1995</date>.</bibl>
 					<bibl xml:id="Smith1995b" type="book"><author><surname>Smith</surname><forename>William A.</forename></author><title level="m">Fifteenth-century dance and Music. Twelve Transcribed Italian Treatises and Collection in the Tradition of Domenico da Piacenza, translated and annotated by A.William Smith Domenico da Piacenza. Edizione e commento</title>, <publisher>New York : Pendragon Press, Stuyvesant.</publisher><date when="1995">1995</date>.</bibl>
 					<bibl xml:id="Sparti1993" type="book"><author><surname>Sparti</surname><forename>Barbara</forename></author><title level="m">Guglielmo Ebreo of Pesaro, De practica seu Arte Tripudii. On the practice or Art of Dancing. Edited by Barbara Sparti</title>, <publisher>New York: Oxford University Press</publisher></bibl>
