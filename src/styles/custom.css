@@ -380,9 +380,10 @@ tei-div[type="bibliography"] tei-listbibl > tei-bibl {
 }
 /* The commas between the parts of a work are the stylesheet's, not the
    text's: after the surname when a forename follows, after the author and
-   after the publisher, unless the work ends there. */
+   after the publisher, unless the work ends there. Not after the author of a
+   manuscript, given in parentheses after its shelfmark. */
 tei-bibl tei-surname + tei-forename::before,
-tei-bibl > tei-author:not(:last-child)::after,
+tei-bibl:not([type="manuscript"]) > tei-author:not(:last-child)::after,
 tei-bibl > tei-publisher:not(:last-child)::after {
   content: ", ";
 }
