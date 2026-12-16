@@ -10,6 +10,7 @@
   },
   "viewerUrl": "/domenico",
   "glossaryURL": "https://cathydeplee.github.io/domenico/glossary.json",
+  "glossaryDescription": "<p>La liste ci-après reprend les termes techniques relatifs à la danse et à la musique ou issus de la culture humaniste tels qu'apparaissant dans le traité. Les définitions associées ne sont ni absolues ni exhaustives. Elles découlent de l'interprétation de l'éditeur et valent à l'intérieur des limites et de l'usage du manuscrit en lien, le cas échéant, avec d'autres manuscrits du même groupe.</p>",
   "readingGuide": [
     {
       "example": "<tei-del>parola</tei-del>",
