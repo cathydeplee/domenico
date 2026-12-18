@@ -247,12 +247,13 @@ tei-term {
 
 /* References (`<ref target>`), which EditionCrafter makes links: always
    underlined, as a link of a web page, rather than only while hovered;
-   a little bluer while hovered or focused. */
-.editioncrafter tei-ref.ref-link {
+   a little bluer while hovered or focused. Not limited to `.editioncrafter`:
+   a note's box is drawn outside it. */
+tei-ref.ref-link {
   text-decoration: underline;
 }
-.editioncrafter tei-ref.ref-link:hover,
-.editioncrafter tei-ref.ref-link:focus-visible {
+tei-ref.ref-link:hover,
+tei-ref.ref-link:focus-visible {
   color: #1a5fb4;
 }
 
