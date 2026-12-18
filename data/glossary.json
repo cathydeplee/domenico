@@ -54,7 +54,7 @@
       },
       "bassadanza": {
          "headWord": "bassadanza",
-         "alternateSpellings": "bassedanza, bassadanze, bassedanze, bassadança, basadanza, basadança",
+         "alternateSpellings": "bassedanza, bassadanze, bassedanze",
          "meanings": [
             {
                "partOfSpeech": "n.(f)",
@@ -688,7 +688,7 @@
          "meanings": [
             {
                "partOfSpeech": "n.(f)",
-               "meaning": "\"distance de temps\". Concept important dans la théorie musicale et chorégraphique de Domenico, signifiant tantôt l'espace entre les temps (ou les bote/pulsations), en ce sens il est proche de la notion d'\"intervalle\" (terme d'origine grecque que nous évitons pour rester dans l'esprit latiniste du traité); tantôt la longueur du temps, c'est à dire sa durée mais aussi, visuellement sur papier sa longueur mathématique/géométrique (cf le f.4v, la tableau). ",
+               "meaning": "\"distance de temps\". Concept important dans la théorie musicale et chorégraphique de Domenico, signifiant tantôt l'espace entre les temps (ou les bote/pulsations), en ce sens il est proche de la notion d'intervalle rythmique (termes d'origine grecque que nous évitons pour rester dans l'esprit latiniste du traité); tantôt la longueur du temps, c'est à dire sa durée mais aussi, visuellement sur papier sa longueur mathématique/géométrique (cf le f.4v, la tableau). ",
                "references": ""
             }
          ],
@@ -765,6 +765,21 @@
                "partOfSpeech": "n.(f)",
                "meaning": "chor.: concept crée par Domenico; désigne l'organisation et la mensuration précise du mouvement en lien avec la --> mesure (\"mexura\") musicale sur laquelle il s'accomplit et à laquelle il correspond (son être). ",
                "references": "voir aussi: Lo Monaco, 2024"
+            }
+         ],
+         "modernSpelling": "",
+         "antonym": "",
+         "synonym": "",
+         "seeAlso": ""
+      },
+      "intellecti": {
+         "headWord": "intellecti",
+         "alternateSpellings": "intellects, intelecti",
+         "meanings": [
+            {
+               "partOfSpeech": "n.(m)",
+               "meaning": "La notion d'intellects (au pluriel) est issue de la théorie aristotélicienne qui distingue les différentes formes d'intellects (agent et patient). L'ouverture du traité par l'évocation et l'invocation du Dieu des intellects pourrait en outre être un écho au débat sur l'unité de l'intellect qui au XIIIe s. qui opposa les partisans du  monopsychisme d'Averroes (l'idée d'un intellect unique, séparé, commun à tous les hommes, avec la conséquence théologique de détruire la possibilité d'une âme individuelle immortelle) à Thomas d'Aquin (ce dernier considère l'intellect comme une partie de l'âme unie au corps individuel à titre de forme, rendant possible son immortalité). Or ce débat resurgit au début du XVe s. dans le sillage du philosophe Gaetano de Thiene et l'école de Padoue. Il est possible que l'école de philosophie humaniste dirigée par Guarino da Verone à Ferrare, en ait été le théâtre également, se rengeant, à la différence de l'école padouane, du côté de la position de l'aquinate, contre l'averroisme. ",
+               "references": "Sur l'unité de l'intellect, voir Alain De Libera, \"l'Unité de l'intellect de Thomas d'Aquin\", Vrin, 2004."
             }
          ],
          "modernSpelling": "",
