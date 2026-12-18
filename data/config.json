@@ -3,9 +3,9 @@
   "documentName": "Trattato De la arte di ballare et danzare di Domenico da Piacenza",
   "iiifManifest": "/domenico/domenico/iiif/manifest.json",
   "transcriptionTypes": {
-    "traduction": "Traduction",
-    "transcription_diplomatique": "Transcription diplomatique",
     "transcription_annotee": "Transcription annotée",
+    "transcription_diplomatique": "Transcription diplomatique",
+    "traduction": "Traduction",
     "bibliography": "Bibliographie"
   },
   "viewerUrl": "/domenico",
